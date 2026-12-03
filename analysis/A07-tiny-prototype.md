@@ -223,7 +223,7 @@ save/load. Those belong to the Chapter 1 demo.
     AI characters can also meet and deal with each other, [AI_CHARACTERS.md §5.5](../AI_CHARACTERS.md).)
 3. ~~**Choice 3:** watch and poke (3B), or another option?~~ **Answered: watch and poke (3B).**
 4. ~~**Personality traits:** may Claude write simple **prototype-only** rules for about 10 personality traits?~~
-   **Answered: yes, try it** (§5.7).
+   **Answered: yes, try it. Use all 69 traits** (§5.7).
 5. **The cast:** should Claude invent the 10 characters and their starting tensions, or do you want to give
    some of them yourself?
 
@@ -265,25 +265,42 @@ The steps in §5.3 change (proposal):
   characters with rules, [PLAN.md §6.3](../PLAN.md)). Fewer calls. It also tests whether you can **feel the
   difference** between AI and rule characters. (Claude's recommendation.)
 
-### 5.7 Prototype-only personality traits (proposal, added 2026-12-03)
+### 5.7 Traits in the prototype (updated 2026-12-03: the owner wants all 69)
 
-All are taken from the **candidates** in [TRAITS.md §3](../TRAITS.md). Their rules are simple and **for the
-prototype only**. They go into TRAITS.md only if the owner agrees after seeing them work.
+**The owner's answer:** use **all 69 traits** that the documents mention: the **19 defined** ones
+([TRAITS.md §2](../TRAITS.md)) and the **50 candidates** ([TRAITS.md §3](../TRAITS.md)).
 
-| Trait | Opposite | Simple prototype rule (proposal) |
-|---|---|---|
-| **Kind** | Cruel | More chance to `help` and comfort; gets Sad when seeing someone hurt |
-| **Cruel** | Kind | More chance to insult and mock; less Ashamed after hurting someone |
-| **Honest** | Deceitful | Rarely lies; gossip from him is believed more |
-| **Deceitful** | Honest | Lies and spreads false rumours more; hides his emotions better |
-| **Brave** | Craven | Less Afraid; more chance to stand up in a quarrel |
-| **Craven** | Brave | More Afraid; more chance to give in or avoid |
-| **Generous** | Greedy | More chance to give gifts; Joyful when giving |
-| **Greedy** | Generous | Wants money; more chance to get Jealous of the rich |
-| **Gregarious** | Shy | Chats much more; Sad when alone for long |
-| **Shy** | Gregarious | Chats less; more easily Ashamed |
-| **Proud** | (Humble) | Stronger Joy at his own success; hurt more by shame; slow to forgive an insult (decision 13 in TRAITS.md) |
-| **Vengeful** | — | Stays Angry longer; more chance to start an idea for revenge |
+- The **19 defined traits** use their rules from TRAITS.md (emotions with level, target and reason; body status;
+  senses and mind).
+- The **50 candidates** have no rules yet. Claude writes a simple rule for each, **for the prototype only**. They go
+  into TRAITS.md only if the owner agrees after seeing them work.
+- The prototype has no jobs with skills, no fighting, no long story. So the traits that belong to those systems
+  (education, lifestyle, health, fame) work **through what the prototype has** (proposal):
+
+| Group | How it works in the prototype (proposal) |
+|---|---|
+| **Personality (23)** | Changes the **chance of each action** and of each **emotion** (e.g. Vengeful stays Angry longer) |
+| **Education (5)** | Changes **how others see him** and **what he talks about** (a Scholar is asked for advice; a Schemer is better at spreading rumours) |
+| **Lifestyle (7)** | Gives a **job or habit** in the daily routine (a Blacksmith works at the smithy, a Hunter leaves town by day) and **respect** from others |
+| **Body and health (8)** | Changes the **body status** and emotions (Ill and Wounded get Tired and Sad faster; Comely gets a better first opinion) |
+| **Fame and infamy (7)** | Changes **first opinions** and **gossip**: people talk about a Kinslayer or a Hero of a battle, and fear or admire him |
+| **Senses and mind (8)** | As defined: how far he sees and hears, how well he understands, how fast he forgets |
+| **Emotions (7)** | As defined, with 3 levels, a target and a reason |
+| **Body status (4)** | As proposed in TRAITS.md §2.3. Hot, Cold and Thirsty need **weather and water**, so the prototype gets a simple **day and night temperature** and **the well** |
+
+- **The AI-played characters** get all their traits in the text sent to Claude, so the AI can use every trait,
+  even one with only a simple rule.
+- **10 characters × 69 traits:** not every character has every trait. Each character gets about **4–8 lasting
+  traits**, and the cast is chosen so that **every one of the 69 appears at least once** (proposal).
+- **Two things the prototype must pick (proposal, prototype only):** *Cynical* is used as the **opposite of
+  Zealous** (little faith), as [TRAITS.md §3](../TRAITS.md) proposes; *Proud* has the opposite **Humble**.
+
+**Good and bad of using all 69:**
+- Good: tests the **whole trait idea at once**; more variety among only 10 people; more surprising stories.
+- Bad: much more to build and to check. When something strange happens, it is **harder to see which trait caused
+  it**. So the story log and the character cards must always show **which traits changed a chance**.
+
+The rule for each of the 50 candidates is written in a table for the owner to check before building (next step).
 
 ## 6. The owner's decision (filled in when Final)
 
@@ -298,6 +315,7 @@ prototype only**. They go into TRAITS.md only if the owner agrees after seeing t
 | 5 | **Choice 2: AI from the start** (2B). Reason: AI playing important characters is the core of the game, the most important part to test | 2026-12-03 |
 | 6 | **Only 1 or 2 of the 10 characters are AI-played**; the others run on rules only. This is enough to verify the concept | 2026-12-03 |
 | 7 | **Choice 3: watch and poke** (3B), to start with | 2026-12-03 |
-| 8 | **Claude writes prototype-only personality traits** ("try it") (§5.7) | 2026-12-03 |
+| 8 | **Claude writes prototype-only rules** for traits that have none ("try it") (§5.7) | 2026-12-03 |
+| 9 | **Use all 69 traits** in the prototype: the 19 defined and the 50 candidates (§5.7) | 2026-12-03 |
 
 ## 7. Changes made to the plan documents (filled in when Final)
