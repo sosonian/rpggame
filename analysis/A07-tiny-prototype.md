@@ -140,6 +140,17 @@ try ideas and change them.
 | **5X. 2D sprites** | Looks like a classic 2D game. Very light to run | **Needs art:** every character needs 4–8 pictures, plus walking frames. In the prototype these would be simple drawn shapes (e.g. a face on the front, hair on the back) |
 | **5Y. Simple 3D** | Front and back show **for free**. One model fits all directions. The camera angle can be tried and changed in seconds, so **both 5A and 5B can be tested with the same prototype**. Close to how Godot makes 2.5D games | A bit more work to set up. Simple shapes look like toys, not like the final art. A little heavier on old phones |
 
+**Which is quicker and simpler to build? (asked by the owner, 2026-12-03)** For this prototype, **5Y simple 3D**
+is quicker:
+- **Front and back:** in 3D they come for free. In 2D, every character needs 4–8 drawings, and more for walking.
+- **Who is in front of whom:** in an isometric view, a character behind a house must be hidden by it. In 3D the
+  computer does this by itself. In 2D the code must sort every picture by its depth, which is a common source of
+  bugs.
+- **Houses:** in 3D a house is a box with a roof. In 2D each house must be drawn at the right isometric angle.
+
+2D is only simpler if ready-made isometric character pictures are used, and then they must have a free licence.
+It is lighter to run, but with 10 characters that does not matter.
+
 **Note:** Godot also supports both ways. So what we learn about the view carries over, even though the code does not.
 
 ## 5. Recommendation (proposal)
@@ -204,8 +215,8 @@ save/load. Those belong to the Chapter 1 demo.
 ### 5.5 Questions for the owner
 
 1. ~~**Choice 1:** web page (1A), Godot (1B), or text only (1C)?~~ **Answered: web page** (see §6).
-1b. **Choice 5:** which 45-degree view (5A isometric, 5B tilted top-down, or try both), and 2D sprites (5X) or
-    simple 3D (5Y)?
+1b. ~~**Choice 5:** which 45-degree view?~~ **Answered: isometric (5A).** Still open: 2D sprites (5X) or
+    simple 3D (5Y)? Claude recommends 5Y as the quickest (§4, Choice 5).
 2. **Choice 2:** rules first and AI later (2C), or AI from the start (2B)?
 3. **Choice 3:** watch and poke (3B), or another option?
 4. **Personality traits:** may Claude write simple **prototype-only** rules for about 10 personality traits?
@@ -221,5 +232,6 @@ save/load. Those belong to the Chapter 1 demo.
 |---|---|---|
 | 1 | **Choice 1: a web page** (1A) | 2026-12-03 |
 | 2 | The prototype should **also test the map**, with a **45-degree view**, so the **front and back** of characters can be seen. Details are Choice 5 | 2026-12-03 |
+| 3 | **Choice 5: the isometric (diamond) view** (5A) | 2026-12-03 |
 
 ## 7. Changes made to the plan documents (filled in when Final)
