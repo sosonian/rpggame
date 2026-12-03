@@ -1,6 +1,7 @@
-# Planning stage: only the planning documents are tracked.
+# Planning stage: only the planning documents (and the throwaway web prototype, analysis A07) are tracked.
 # Everything else (draft code, Godot files) stays local for now.
 /*
 !/.gitignore
 !/*.md
 !/analysis/
+!/prototype/

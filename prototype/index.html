@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wrenford prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Alegreya+SC:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a quiet observation tool for a game designer: the village is the hero, the log is the notebook.
+   IDEA: a toy village on a table, watched from above, with a chronicle written beside it.
+   PICTURE: the isometric 3D village fills most of the screen; people are little painted pegs.
+   COLOUR and TYPE: moss-green bar, white or near-black paper, madder red for big moments; Alegreya SC + Alegreya Sans.
+   LAYOUT: bar on top, village left, chronicle right; on a phone the chronicle goes under the village. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#121513);--ink:light-dark(#1b1f1c,#e8ece8);--mute:light-dark(#5d665f,#9aa39c);
+ --line:light-dark(#e3e7e3,#2a302c);--bar:#1f3a2b;--barink:#f3f6f2;--red:light-dark(#b3362b,#ef6a5c);
+ --chip:light-dark(#f1f4f1,#1d221f);--gold:#d9a521}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+header{background:var(--bar);color:var(--barink);display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:8px max(2vw,10px)}
+h1{font:700 22px/1.05 "Alegreya SC",serif;margin:0;letter-spacing:.01em}
+h1 small{font:500 14px "Alegreya Sans",sans-serif;opacity:.75;margin-left:6px}
+#clock{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:17px}
+.spd{display:flex;gap:4px}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid transparent}
+.spd button{min-height:36px;min-width:44px;padding:0 10px;background:#2f5240;color:#fff;font-weight:700}
+.spd button.on{background:#f3f6f2;color:#1f3a2b}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#aist{font-size:14px;opacity:.9;white-space:nowrap;margin-left:auto}
+#aist b{color:var(--gold)}
+main{flex:1;display:flex;min-height:0}
+#stage{position:relative;flex:1;min-height:0;overflow:hidden;background:#a9c7d8;touch-action:none}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.lab{position:absolute;left:0;top:0;transform:translate(-50%,-100%);pointer-events:none;white-space:nowrap;font:700 13px/1.1 "Alegreya Sans",sans-serif;color:#13201a;background:rgba(255,255,255,.86);padding:2px 6px 2px;border-radius:6px;display:flex;gap:4px;align-items:center}
+.lab.ai{box-shadow:0 0 0 2px var(--gold)}
+.lab.sel{background:#1f3a2b;color:#fff}
+.lab i{font-style:normal;font-weight:800;font-size:11px;padding:0 4px;border-radius:4px;color:#fff}
+.lab.dim{opacity:.55}
+.bub{position:absolute;left:0;top:0;transform:translate(-50%,-100%);pointer-events:none;max-width:220px;white-space:normal;font:500 13px/1.25 "Alegreya Sans",sans-serif;background:#fff;color:#13201a;padding:5px 8px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.bub.ai{border:2px solid var(--gold)}
+.zoom{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px}
+.zoom button{width:44px;height:44px;background:rgba(255,255,255,.9);color:#1f3a2b;font-weight:800;font-size:20px;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+aside{width:min(420px,40vw);border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+.flt{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);align-items:center}
+.flt button{min-height:34px;padding:0 12px;background:var(--chip);color:var(--ink);font-weight:600;font-size:15px}
+.flt button.on{background:var(--ink);color:var(--bg)}
+#who{font-size:14px;color:var(--mute)}
+#log{flex:1;overflow-y:auto;padding:4px 12px 20px}
+.e{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}
+.e .t{color:var(--mute);font-variant-numeric:tabular-nums;font-size:13px;margin-right:6px;white-space:nowrap}
+.e.i3 .x{font-weight:700;color:var(--red)}
+.e.i1{color:var(--mute)}
+.e .why{display:block;color:var(--mute);font-size:13.5px;margin-top:2px}
+.e.ai{background:linear-gradient(90deg,rgba(217,165,33,.14),transparent 70%);padding-left:8px;margin-left:-8px}
+.e q{font-style:italic}
+.n{font-weight:700}
+#start{position:absolute;inset:0;display:grid;place-items:center;background:rgba(18,28,22,.55);padding:16px;z-index:5}
+#start .card{background:var(--bg);color:var(--ink);max-width:520px;border-radius:14px;padding:22px 22px 18px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+#start h2{font:700 30px/1.05 "Alegreya SC",serif;margin:0 0 8px}
+#start p{margin:0 0 10px}
+#start .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+#start button{min-height:46px;padding:0 18px;font-weight:700;font-size:17px}
+#go{background:var(--bar);color:#fff}
+#goNo{background:var(--chip);color:var(--ink);border-color:var(--line)}
+#start .fine{font-size:14px;color:var(--mute)}
+@media(max-width:800px){
+ main{flex-direction:column}
+ #stage{flex:none;height:54vh}
+ aside{width:auto;border-left:0;border-top:1px solid var(--line);flex:1}
+ #aist{margin-left:0;width:100%}
+ h1 small{display:none}
+}
+@media(prefers-reduced-motion:reduce){.bub{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <h1>Wrenford <small>tiny prototype · step P1</small></h1>
+ <span id="clock">Day 1 · 06:00</span>
+ <div class="spd" role="group" aria-label="Speed">
+  <button data-s="0" id="s0">Pause</button><button data-s="1" id="s1">×1</button><button data-s="10" id="s10" class="on">×10</button><button data-s="60" id="s60">×60</button>
+ </div>
+ <span id="aist">AI: not started</span>
+</header>
+<main>
+ <div id="stage">
+  <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button></div>
+  <div id="start"><div class="card">
+   <h2>Wrenford</h2>
+   <p>A small frontier village with 10 people. <b>Aldric</b> and <b>Mira</b> (gold ring) are played by Claude. The other 8 run on simple rules.</p>
+   <p>Everyone has traits, emotions, opinions of each other and memories that fade at night. Watch what they do. The chronicle on the side says what happened and <b>why</b>.</p>
+   <p class="fine">Drag to move the view, pinch or use + and − to zoom, tap a person to follow only their story. Starting with AI asks you once for permission, and the AI uses your Claude usage.</p>
+   <div class="row"><button id="go">Start with AI</button><button id="goNo">Start without AI</button></div>
+  </div></div>
+ </div>
+ <aside>
+  <div class="flt" role="group" aria-label="Filter the chronicle">
+   <button data-f="all" class="on">All</button><button data-f="imp">Important</button><button data-f="ai">AI</button><span id="who"></span>
+  </div>
+  <div id="log" aria-live="polite"></div>
+ </aside>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script>
+{
+// ---------- helpers ----------
+let seed=20261203;
+const rnd=()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const pick=a=>a[Math.floor(rnd()*a.length)];
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+// ---------- the world ----------
+const PLACES={
+ well:{x:0,z:0,name:'the well',open:true,water:true},
+ inn:{x:-9,z:-6,w:7,d:5,h:3,name:'the Tilted Cup',warm:true,water:true,col:0xb98a5e,roof:0x7a3b2a},
+ smithy:{x:9,z:-6,w:5,d:4,h:2.6,name:'the smithy',warm:true,col:0x8d8a84,roof:0x4a4c52},
+ chapel:{x:0,z:-13,w:5,d:7,h:3.4,name:'the chapel',warm:true,col:0xe6e0d2,roof:0x5b6a7a,tower:true},
+ stall:{x:7,z:6,name:'the market stall',stall:true},
+ forest:{x:18,z:15,name:'the forest edge',open:true},
+ fields:{x:-17,z:14,name:'the fields',open:true},
+ h_aldric:{x:-15,z:0,w:4,d:4,h:2.4,name:'the watch house',warm:true,water:true,col:0xa79c86,roof:0x5f4630},
+ h_ashby:{x:15,z:-1,w:4.5,d:4,h:2.4,name:'the Ashby house',warm:true,water:true,col:0xc9b48f,roof:0x7a5a33},
+ h_corin:{x:-5,z:13,w:3.5,d:3.5,h:2.2,name:"Corin's hut",warm:true,water:true,col:0x9b8462,roof:0x6b5a3a},
+ h_brann:{x:-12,z:9,w:5,d:4,h:2.8,name:"Brann's barn",warm:true,water:true,col:0x8e5b3d,roof:0x5a3522},
+ h_hedda:{x:3,z:14,w:4,d:3.5,h:2.3,name:"Hedda's house",warm:true,water:true,col:0xd2c2a2,roof:0x7f4b3b},
+ h_wat:{x:-16,z:-11,w:3,d:3,h:2,name:"Wat's shack",warm:true,water:false,col:0x7c7466,roof:0x4f4a40},
+ h_elsbeth:{x:13,z:10,w:5,d:4.5,h:2.7,name:"the reeve's house",warm:true,water:true,col:0xd8cdb5,roof:0x3f5a4a}
+};
+for(const k in PLACES){const p=PLACES[k];p.key=k;const L=Math.hypot(p.x,p.z)||1;const ux=-p.x/L,uz=-p.z/L;
+ p.rot=Math.atan2(ux,uz);const off=p.w?(p.d/2+1.4):p.stall?2:0;p.sx=p.x+ux*off;p.sz=p.z+uz*off;if(k==='well'){p.sx=0;p.sz=2.2}}
+
+const CAST=[
+ {id:'aldric',name:'Aldric',sex:'M',age:38,job:'sergeant of the village watch',home:'h_aldric',ai:true,col:0x8a1c1c,hair:0x3a2a1e,money:6,
+  traits:['Brave','Proud','Ambitious','Commander','Blademaster','Hero of a battle','Scarred','Hawk Eye'],intent:'Be named captain when the lord\'s soldiers come'},
+ {id:'mira',name:'Mira',sex:'F',age:34,job:'widow, keeper of the Tilted Cup inn',home:'inn',ai:true,col:0x2e6f6a,hair:0x8a3b1d,money:20,
+  traits:['Greedy','Diligent','Gregarious','Schemer','Comely','Observant','Fox Ear'],intent:'Get rich: take over the market stall too'},
+ {id:'tobin',name:'Tobin',sex:'M',age:47,job:'blacksmith',home:'h_ashby',col:0x4b4b4b,hair:0x6b6b6b,money:3,
+  traits:['Blacksmith','Strong','Honest','Content','Patient','Hard of Hearing'],intent:'Pay his debt to Mira and keep his daughter safe'},
+ {id:'lise',name:'Lise',sex:'F',age:19,job:"Tobin's daughter",home:'h_ashby',col:0x6b8f3a,hair:0xd8b45a,money:1,
+  traits:['Kind','Shy','Trusting','Mystic','Fey-touched','Good Memory'],intent:'Learn healing and see the world'},
+ {id:'corin',name:'Corin',sex:'M',age:23,job:'hunter',home:'h_corin',col:0x5b4a2a,hair:0x1e1a16,money:2,
+  traits:['Hunter','Quick','Deceitful','Swindler','Lazy','Cynical','Bandit-born'],intent:'Marry Lise and keep his past hidden'},
+ {id:'brann',name:'Brann',sex:'M',age:29,job:'farmhand',home:'h_brann',col:0x7a5c3c,hair:0x5a2d16,money:2,
+  traits:['Brawler','Duelist','Cruel','Vengeful','Oathbreaker','Wounded'],intent:'Take revenge on Aldric'},
+ {id:'osric',name:'Osric',sex:'M',age:61,job:'village priest',home:'chapel',col:0x2a2a3a,hair:0xd9d9d9,money:4,
+  traits:['Zealous','Scholar','Fair','Generous','Sickly','Poor Sight'],intent:'Find out who steals from the poor box'},
+ {id:'hedda',name:'Hedda',sex:'F',age:52,job:'keeper of the market stall',home:'h_hedda',col:0x8a5a8a,hair:0x9a8f80,money:9,
+  traits:['Paranoid','Cautious','Craven','Administrator','Oblivious'],intent:'Keep her stall and catch the thief she believes in'},
+ {id:'wat',name:'Wat',sex:'M',age:68,job:'old drunk, once a soldier',home:'h_wat',col:0x6d6a52,hair:0xeeeeee,money:0,
+  traits:['Dragonslayer','Kinslayer','Maimed','Ill','Gregarious','Forgetful'],intent:'Be believed, and drink for free'},
+ {id:'elsbeth',name:'Elsbeth',sex:'F',age:41,job:'the village reeve (headwoman)',home:'h_elsbeth',col:0x2f4f8a,hair:0x2b1d14,money:10,
+  traits:['Strategist','Diplomat','Ambitious','Cautious','Observant'],intent:'Lead the village in the coming danger, trusted by the lord'}
+];
+const C={};CAST.forEach((c,i)=>{c.i=i;c.T=new Set(c.traits);C[c.id]=c});
+const has=(c,t)=>c.T.has(t);
+const byName=n=>{if(!n)return null;n=String(n).toLowerCase().replace(/^(father|old)\s+/,'').trim();return CAST.find(c=>c.name.toLowerCase()===n||c.id===n)||null};
+const placeBy=n=>{if(!n)return null;n=String(n).toLowerCase().trim();if(PLACES[n])return n;
+ for(const k in PLACES){const nm=PLACES[k].name.toLowerCase();if(nm===n||nm.replace(/^the /,'')===n.replace(/^the /,''))return k}
+ const own=CAST.find(c=>n.includes(c.name.toLowerCase())&&(n.includes('home')||n.includes('house')));return own?own.home:null};
+
+// Trait rules (prototype only, analysis A07 §5.8). Text is also sent to the AI.
+const TXT={Brave:'less Afraid; stands up in quarrels',Craven:'easily Afraid; gives in or avoids',Honest:'rarely lies; believed more',Deceitful:'lies and spreads false rumours; hides feelings',
+Ambitious:'wants rank or wealth; jealous of those above',Content:'few new plans; rarely jealous',Kind:'helps and comforts; sad to see others hurt',Cruel:'insults and mocks; little shame',
+Generous:'gives gifts; joyful when giving',Greedy:'wants money; asks for debts; jealous of the rich',Diligent:'works longer',Lazy:'works less, rests and drinks more',
+Zealous:'prays often; dislikes the faithless and the fey',Cynical:'little faith; mocks the priest and tall tales',Paranoid:'believes bad rumours; fears strangers',Trusting:'believes what he is told',
+Gregarious:'chats a lot; sad when alone',Shy:'chats little; easily ashamed',Vengeful:'stays angry long; plans revenge',Cautious:'avoids risky quarrels',Patient:'slow to anger',Fair:'sides with whoever is right; dislikes cheats',
+Proud:'strong joy at own success; hurt more by shame; slow to forgive',Strategist:'plans further ahead',Schemer:'rumours and persuasion work better',Administrator:'keeps accounts; notices missing money',
+Diplomat:'calms quarrels',Scholar:'reads; others ask for advice',Blademaster:'great swordsman; respected by fighters',Hunter:'hunts in the forest by day',Commander:'others obey his orders more',
+Duelist:'likes to challenge people',Mystic:'goes to quiet places, sees signs',Brawler:'quarrels turn rough; others fear him',Blacksmith:'works at the forge',Wounded:'tires fast; a bit irritable',
+Maimed:'cannot do hard work; a bit sad',Scarred:'looks tough',Ill:'tires and gets cold fast',Strong:'works hard, tires slowly',Comely:'good-looking; good first impression',Quick:'walks fast',Sickly:'often ill; tires fast',
+'Hero of a battle':'admired for a past victory',Dragonslayer:'claims to have killed a dragon',Kinslayer:'people whisper he killed his brother',Oathbreaker:'deserted the army; not trusted',
+'Bandit-born':'SECRET: once rode with bandits',"Fey-touched":'strange luck and strange words',Swindler:'cheats in trade',
+'Hawk Eye':'sees far','Poor Sight':'sees poorly','Fox Ear':'hears far','Hard of Hearing':'hears poorly',Observant:'understands people and things',Oblivious:'misses what goes on',
+'Good Memory':'remembers long',Forgetful:'forgets fast'};
+
+// action chances changed by lasting traits
+const AFX={Brave:{quarrel:1.6},Craven:{quarrel:.3,insult:.5,avoid:1.8},Honest:{gossip:.7},Deceitful:{gossip:1.6},Ambitious:{praise:1.2},
+Kind:{help:2.5,comfort:2.5,insult:.3,quarrel:.6,gift:1.4},Cruel:{insult:2.5,help:.3,comfort:.2,praise:.6},Generous:{gift:3,help:1.4},Greedy:{gift:.2,ask_debt:2.5},
+Paranoid:{avoid:1.4,chat:.8},Trusting:{chat:1.2},Gregarious:{chat:2.2,gossip:1.5},Shy:{chat:.5,gossip:.5,insult:.5,quarrel:.5},
+Vengeful:{insult:1.3,quarrel:1.3},Cautious:{quarrel:.5,insult:.6},Patient:{quarrel:.6,insult:.7},Proud:{quarrel:1.3,praise:.7},Schemer:{gossip:1.6},
+Diplomat:{insult:.4,quarrel:.4,comfort:1.3},Scholar:{chat:1.2},Duelist:{quarrel:1.5},Mystic:{chat:.8},Brawler:{quarrel:1.8,insult:1.3},Ill:{chat:.8},Cynical:{insult:1.2},Commander:{praise:1.1}};
+// emotion gain changed by lasting traits
+const EFX={Brave:{Afraid:.5},Craven:{Afraid:1.6},Proud:{Ashamed:1.5,Angry:1.2,Joyful:1.3},Shy:{Ashamed:1.4},Content:{Jealous:.5,Comforted:1.2},Greedy:{Jealous:1.4},Ambitious:{Jealous:1.3},
+Patient:{Angry:.6},Vengeful:{Angry:1.2},Kind:{Sad:1.2},Cruel:{Ashamed:.5},Paranoid:{Afraid:1.3},Generous:{Joyful:1.1},Cautious:{Afraid:1.2},Wounded:{Angry:1.2},Maimed:{Sad:1.2},Zealous:{Comforted:1.4}};
+const EMOS=['Angry','Afraid','Ashamed','Sad','Comforted','Joyful','Jealous'];
+const ECOL={Angry:'#c0392b',Afraid:'#7d3c98',Ashamed:'#c2185b',Sad:'#2e6da4',Comforted:'#2e8b57',Joyful:'#c99400',Jealous:'#6b7a1f'};
+const DECAY={Angry:.25,Afraid:.4,Ashamed:.12,Sad:.06,Comforted:.3,Joyful:.2,Jealous:.05};
+const lvl=v=>v>=80?3:v>=50?2:v>=20?1:0;
+const OPP=[['Brave','Craven'],['Honest','Deceitful'],['Ambitious','Content'],['Kind','Cruel'],['Generous','Greedy'],['Diligent','Lazy'],['Zealous','Cynical'],['Paranoid','Trusting'],['Gregarious','Shy']];
+const PERS=new Set(OPP.flat().concat(['Vengeful','Cautious','Patient','Fair','Proud']));
+
+// daily routines: [from hour, to hour, place, activity]
+const ROUT={
+ aldric:[[6,7,'home','eat'],[7,12,'patrol','patrol'],[12,13,'inn','eat'],[13,18,'patrol','patrol'],[18,22,'inn','rest'],[22,30,'home','sleep']],
+ mira:[[6,9,'inn','work'],[9,10,'stall','errand'],[10,23,'inn','work'],[23,30,'inn','sleep']],
+ tobin:[[6,7,'home','eat'],[7,12,'smithy','work'],[12,13,'home','eat'],[13,18,'smithy','work'],[18,20,'inn','rest'],[20,30,'home','sleep']],
+ lise:[[6,8,'home','eat'],[8,10,'well','errand'],[10,11,'stall','errand'],[11,13,'home','eat'],[13,16,'forest','herbs'],[16,17,'chapel','learn'],[17,21,'home','rest'],[21,30,'home','sleep']],
+ corin:[[6,8,'home','eat'],[8,14,'forest','hunt'],[14,15,'stall','sell'],[15,18,'well','idle'],[18,24,'inn','rest'],[24,30,'home','sleep']],
+ brann:[[6,7,'home','eat'],[7,12,'fields','work'],[12,13,'inn','eat'],[13,17,'fields','work'],[17,23,'inn','rest'],[23,30,'home','sleep']],
+ osric:[[6,8,'chapel','pray'],[8,12,'chapel','work'],[12,13,'chapel','eat'],[13,17,'visit','visit'],[17,21,'chapel','pray'],[21,30,'chapel','sleep']],
+ hedda:[[6,7,'home','eat'],[7,18,'stall','work'],[18,20,'home','eat'],[20,30,'home','sleep']],
+ wat:[[7,8,'home','eat'],[8,12,'inn','rest'],[12,14,'well','idle'],[14,23,'inn','rest'],[23,32,'home','sleep']],
+ elsbeth:[[6,8,'home','eat'],[8,12,'home','work'],[12,13,'inn','eat'],[13,17,'visit','visit'],[17,21,'home','rest'],[21,30,'home','sleep']]
+};
+const PATROL=['well','chapel','forest','stall','smithy','fields','inn','well'];
+const VISIT=['well','stall','smithy','inn'];
+const WORKS=new Set(['work','patrol','visit','herbs']);const WAGE={aldric:.3,tobin:.3,hedda:.2,brann:.25,elsbeth:.35,osric:.08,mira:.15,lise:0};
+
+// ---------- game state ----------
+const NEG=new Set(['insult','quarrel']);const G={cool:{},min:6*60,speed:10,acc:0,log:[],filter:'all',sel:null,box:6,boxSeen:6,stallShort:0,stallVisitors:new Set(),chapelVisitors:new Set(),revealed:false,newsDone:false,debt:{tobin:{to:'mira',amt:8,due:4}}};
+const day=()=>Math.floor(G.min/1440)+1, hour=()=>(G.min%1440)/60;
+const hh=m=>{m=m%1440;return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
+const stamp=()=>'D'+day()+' '+hh(G.min);
+const airTemp=()=>Math.round(12+8*Math.sin((hour()-9)/24*2*Math.PI));
+
+for(const c of CAST){
+ const p=PLACES[c.home];
+ Object.assign(c,{x:p.sx+Math.cos(c.i)*.9,z:p.sz+Math.sin(c.i)*.9,path:[],face:0,hunger:15+rnd()*20,thirst:10+rnd()*20,fatigue:5,emo:{},op:{},mem:[],busy:0,doing:'',with:null,plan:[],place:c.home,
+  aiBusy:false,aiLast:-1e9,aiNeed:null,lastThink:-1e9,meat:0,sleeping:false,loves:null,thought:''});
+ for(const e of EMOS)c.emo[e]={v:0,tg:null,r:''};
+ for(const o of CAST)if(o!==c)c.op[o.id]=[];
+}
+// ---------- opinions ----------
+const opv=(a,b)=>clamp(Math.round(a.op[b.id].reduce((s,m)=>s+m.v,0)),-100,100);
+function addOp(a,b,v,r,perm){if(a===b||!b)return;const L=a.op[b.id];const m=L.find(x=>x.r===r);if(m){m.v+=v;if(!m.perm)m.v=clamp(m.v,-35,35)}else L.push({v,r,perm:!!perm})}
+function perceives(a,b,t){if(t==='Bandit-born')return G.revealed;if(has(b,'Deceitful')&&['Deceitful','Swindler','Cruel','Schemer'].includes(t))return has(a,'Observant');return true}
+for(const a of CAST)for(const b of CAST){if(a===b)continue;
+ for(const [x,y] of OPP){if(has(a,x)&&has(b,y)||has(a,y)&&has(b,x))if(perceives(a,b,has(b,x)?x:y))addOp(a,b,-8,'opposite natures ('+(has(a,x)?x:y)+' / '+(has(b,x)?x:y)+')',1)}
+ const same=[...a.T].filter(t=>PERS.has(t)&&has(b,t)&&perceives(a,b,t));if(same.length)addOp(a,b,5*same.length,'alike: '+same.join(', '),1);
+ if(has(b,'Comely'))addOp(a,b,10,'good-looking',1);
+ if(has(b,'Hero of a battle'))addOp(a,b,10,'a hero of a battle',1);
+ if(has(b,'Dragonslayer'))addOp(a,b,has(a,'Cynical')?-6:5,has(a,'Cynical')?'tells tall tales about a dragon':'says he killed a dragon',1);
+ if(has(b,'Kinslayer'))addOp(a,b,has(a,'Zealous')?-20:-10,'they say he killed his brother',1);
+ if(has(b,'Oathbreaker'))addOp(a,b,has(a,'Commander')?-20:-10,'a deserter',1);
+ if(has(b,'Fey-touched')){if(has(a,'Zealous')||has(a,'Paranoid'))addOp(a,b,-12,'strange, fey-touched',1);}
+ if(has(b,'Scarred')&&has(a,'Brawler'))addOp(a,b,3,'looks tough',1);
+ if(has(b,'Kind'))addOp(a,b,4,'kind',1);
+}
+const SEEDS=[['brann','aldric',-45,'reported me as a deserter'],['aldric','brann',-30,'a deserter and a brute'],['aldric','mira',35,'fond of her'],['mira','aldric',10,'useful: the watch drinks where he drinks'],
+ ['tobin','mira',-5,'I owe her 8 silver'],['mira','tobin',-5,'owes me 8 silver'],['corin','lise',40,'in love with her'],['brann','lise',30,'wants her'],['lise','corin',20,'he makes me laugh'],['lise','brann',-10,'he frightens me'],
+ ['tobin','corin',-25,'a liar, not good enough for Lise'],['corin','tobin',-10,'stands between me and Lise'],['elsbeth','aldric',-15,'wants to lead, as I do'],['aldric','elsbeth',-15,'a reeve who thinks she can command'],
+ ['wat','corin',-10,'I know that face from somewhere'],['lise','wat',20,'his stories'],['osric','wat',10,'a poor soul'],['tobin','lise',60,'my daughter'],['lise','tobin',50,'my father'],['hedda','corin',-5,'sells me meat; I watch him']];
+for(const [a,b,v,r] of SEEDS)addOp(C[a],C[b],v,r,1);
+C.corin.loves='lise';C.brann.loves='lise';C.aldric.loves='mira';
+function remember(c,m){m.s=m.s||100;m.day=day();m.at=G.min;if(m.key&&c.mem.some(x=>x.key===m.key&&!x.faded)){const x=c.mem.find(x=>x.key===m.key);x.s=100;return false}c.mem.push(m);if(c.mem.length>60)c.mem.splice(c.mem.findIndex(x=>x.imp===1),1);return true}
+const M0=[['brann','Aldric reported me as a deserter, two years ago','Aldric reported Brann as a deserter','aldric',-2,3,'desert'],['aldric','Brann deserted my unit before a battle','Brann deserted Aldric\'s unit before a battle','brann',-2,2,'desert2'],
+ ['wat',"I have seen Corin's face among the hill bandits",'Corin once rode with the hill bandits','corin',-2,2,'secret-corin'],['tobin','I owe Mira 8 silver, due on day 4',null,'mira',0,2,'debt'],['mira','Tobin owes me 8 silver, due on day 4','Tobin owes Mira 8 silver','tobin',-1,2,'debt'],
+ ['lise',"Wat's tale of the dragon he killed",'Wat killed a dragon in his youth','wat',1,1,'dragon'],['hedda','Someone has been cheating me at the stall',null,null,0,2,'cheat0'],['osric','The poor box has been short lately',null,null,0,2,'box0'],
+ ['corin','Old Wat looks at me as if he knows me',null,'wat',-1,1,'watlook'],['elsbeth','The lord may send soldiers here if trouble comes',null,null,0,2,'lord']];
+for(const [w,t,g,ab,val,imp,key] of M0)remember(C[w],{t,g,about:ab,val,imp,src:'did',key});
+
+// ---------- the chronicle ----------
+const logEl=$('log');
+const N=c=>'<span class="n" style="color:#'+c.col.toString(16).padStart(6,'0')+'">'+(c.ai?'★ ':'')+c.name+'</span>';
+function log(html,o={}){const e={t:stamp(),html,imp:o.imp||1,who:o.who||[],why:o.why||'',ai:!!o.ai};G.log.push(e);if(G.log.length>600)G.log.shift();if(show(e))logEl.prepend(row(e));while(logEl.childElementCount>300)logEl.lastChild.remove()}
+function show(e){const f=G.filter;return f==='all'||(f==='imp'&&e.imp>=2)||(f==='ai'&&e.ai)||(C[f]&&e.who.includes(f))}
+function row(e){const d=document.createElement('div');d.className='e i'+e.imp+(e.ai?' ai':'');d.innerHTML='<span class="t">'+e.t+'</span><span class="x">'+e.html+'</span>'+(e.why?'<span class="why">'+e.why+'</span>':'');return d}
+function relog(){logEl.innerHTML='';const L=G.log.filter(show).slice(-300).reverse();for(const e of L)logEl.appendChild(row(e))}
+
+// ---------- emotions and body ----------
+function gain(c,e,amt,tg,r){if(amt<=0)return;let m=1;for(const t of c.T)if(EFX[t]&&EFX[t][e])m*=EFX[t][e];
+ if(e==='Angry'){if(lvlB(c,'Hungry')>=2)m*=1.5;if(lvlB(c,'Cold')>=2)m*=1.2;if(lvlB(c,'Tired')>=2)m*=1.2}
+ if(['Angry','Afraid','Sad'].includes(e)&&c.emo.Comforted.v>=20)m*=.6;
+ const E=c.emo[e],before=lvl(E.v);E.v=clamp(E.v+amt*m,0,100);if(amt*m>=5||!E.r){E.tg=tg?tg.id:null;E.r=r}
+ const L=lvl(E.v);if(L>before&&L>=2)log(N(c)+' is now <b>'+e+(E.tg?' at '+C[E.tg].name:'')+'</b> (level '+L+'), because '+esc(E.r)+'.',{imp:L===3?3:2,who:[c.id].concat(E.tg?[E.tg]:[])});
+ if(c.ai&&L>before&&L>=2)need(c,'you became '+e+' (level '+L+'): '+E.r)}
+function lower(c,e,amt){c.emo[e].v=Math.max(0,c.emo[e].v-amt)}
+function lvlB(c,s){const v=s==='Hungry'?c.hunger:s==='Thirsty'?c.thirst:s==='Tired'?c.fatigue:s==='Cold'?coldness(c):s==='Hot'?hotness(c):0;return s==='Cold'||s==='Hot'?v:v>=85?3:v>=65?2:v>=40?1:0}
+function coldness(c){if(PLACES[c.place]&&PLACES[c.place].warm&&!c.path.length)return 0;const t=airTemp();let v=t<4?3:t<7?2:t<10?1:0;if((has(c,'Ill')||has(c,'Sickly'))&&v)v=Math.min(3,v+1);return v}
+function hotness(c){if(c.doing==='work'&&has(c,'Blacksmith'))return 2;return airTemp()>=19&&!(PLACES[c.place]&&PLACES[c.place].warm)?1:0}
+function body(c){const B=[];for(const s of ['Hungry','Thirsty','Tired','Cold','Hot']){const l=lvlB(c,s);if(l)B.push(s+' '+l)}return B}
+function topEmo(c){let b=null;for(const e of EMOS){const v=c.emo[e].v;if(lvl(v)&&(!b||v>c.emo[b].v))b=e}return b}
+
+// ---------- seeing and hearing ----------
+const sight=c=>has(c,'Hawk Eye')?13:has(c,'Poor Sight')?5:9, hearing=c=>has(c,'Fox Ear')?6:has(c,'Hard of Hearing')?2:4;
+const dist=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z);
+function witnesses(a,b,heard){return CAST.filter(w=>w!==a&&w!==b&&!w.sleeping&&dist(w,a)<=(heard?hearing(w):sight(w)))}
+
+// ---------- moving ----------
+function ringPt(x,z){const L=Math.hypot(x,z)||1;return{x:x/L*5.2,z:z/L*5.2}}
+function route(c,tx,tz){const P=[];const far=(x,z)=>Math.hypot(x,z)>5.6;
+ if(far(c.x,c.z)&&far(tx,tz)){const a=ringPt(c.x,c.z),b=ringPt(tx,tz);P.push(a);let a1=Math.atan2(a.z,a.x),a2=Math.atan2(b.z,b.x),d=a2-a1;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;
+  const n=Math.floor(Math.abs(d)/1.0);for(let i=1;i<=n;i++){const an=a1+d*i/(n+1);P.push({x:Math.cos(an)*5.2,z:Math.sin(an)*5.2})}P.push(b)}
+ P.push({x:tx,z:tz});c.path=P}
+function goPlace(c,k){const p=PLACES[k];c.place=null;c.dest=k;route(c,p.sx+Math.cos(c.i*.63)*1.1,p.sz+Math.sin(c.i*.63)*1.1)}
+const atPlace=(c,k)=>c.place===k&&!c.path.length;
+const speedOf=c=>1.3*(has(c,'Quick')?1.3:1)*(has(c,'Maimed')||has(c,'Ill')?.8:1);
+
+// ---------- social actions ----------
+const WORD={chat:'chats with',praise:'praises',insult:'insults',quarrel:'quarrels with',help:'helps',gift:'gives a gift to',comfort:'comforts',avoid:'avoids',ask_debt:'asks for the money from',gossip:'gossips with'};
+const SAY={chat:['Good day to you.','Fine weather, is it not?','Heard any news?','How is the work?'],praise:['Well done!','You have a good hand for this.','The village is lucky to have you.'],
+ insult:['Out of my way, fool.','You are a disgrace.','Nobody wants you here.'],quarrel:['Say that again!','You lie!','I have had enough of you!'],help:['Here, take this.','Let me help you.'],gift:['A little something for you.'],
+ comfort:['It will be all right.','Come, sit with me.'],ask_debt:['Where is my silver?','The debt is due, Tobin.'],gossip:['Have you heard...?','Between us...'],avoid:['...']};
+function need(c,why){if(!c.ai)return;if(!c.aiNeed||why.length>c.aiNeed.length/2)c.aiNeed=why}
+function busyPair(a,b,m){a.busy=b.busy=m;a.with=b.id;b.with=a.id;a.face=Math.atan2(b.x-a.x,b.z-a.z);b.face=Math.atan2(a.x-b.x,a.z-b.z);a.path=[];b.path=[]}
+function jealousy(a,t,amt,what){for(const w of witnesses(a,t,false)){
+  if(w.loves===t.id&&a!==w&&a.sex===w.sex&&a.age<60)gain(w,'Jealous',amt,a,'fears losing '+t.name+' to '+a.name+' ('+what+')');
+  if(w.loves===a.id&&t!==w&&t.sex===w.sex&&t.age<60)gain(w,'Jealous',amt,t,'fears losing '+a.name+' to '+t.name+' ('+what+')');}}
+function memAll(list,m){for(const w of list)remember(w,Object.assign({},m,{src:'saw'}))}
+
+const FX={
+ chat(a,t){addOp(a,t,2,'friendly chats');addOp(t,a,2,'friendly chats');if(opv(a,t)>30)gain(a,'Comforted',10,t,'a chat with a friend');if(opv(t,a)>30)gain(t,'Comforted',10,a,'a chat with a friend');
+  jealousy(a,t,6,'chatting');if(has(a,'Gregarious')&&rnd()<.35)FX.gossip(a,t,{},true);return 'chats with '+N(t)},
+ praise(a,t){gain(t,'Joyful',25,a,a.name+' praised me');addOp(t,a,6,'praised me');jealousy(a,t,25,'praise');
+  for(const w of witnesses(a,t,true))if(has(w,'Ambitious')&&opv(w,t)<0)gain(w,'Jealous',12,t,'wants the praise '+t.name+' gets');return 'praises '+N(t)},
+ insult(a,t,o={}){addOp(t,a,-15,'insulted me');gain(t,'Angry',40,a,a.name+' insulted me at '+pname(a));if(has(t,'Proud'))gain(t,'Ashamed',22,a,'insulted in front of others');
+  if(has(t,'Craven')||has(t,'Shy'))gain(t,'Afraid',20,a,a.name+' insulted me');
+  const W=witnesses(a,t,false);for(const w of W){if(has(w,'Kind')||has(w,'Fair'))addOp(w,a,-5,'insulted '+t.name);if(has(w,'Cruel'))addOp(w,a,2,'put '+t.name+' in their place');if(has(w,'Kind')&&opv(w,t)>20)gain(w,'Sad',12,t,t.name+' was insulted');if(w.ai)need(w,'you saw '+a.name+' insult '+t.name)}
+  memAll(W,{t:'Saw '+a.name+' insult '+t.name,g:a.name+' insulted '+t.name+' at '+pname(a),about:a.id,val:-1,imp:2,key:'ins-'+a.id+t.id+day()});
+  remember(t,{t:a.name+' insulted me at '+pname(a),g:a.name+' insulted '+t.name+' for no reason',about:a.id,val:-1,imp:2,src:'did',key:'ins-'+a.id+t.id+day()});
+  if(t.ai)need(t,a.name+' insulted you');if(!o.reaction)later(()=>react(t,a),1);return 'insults '+N(t)+(W.length?' (seen by '+W.map(w=>w.name).join(', ')+')':'')},
+ quarrel(a,t){gain(a,'Angry',25,t,'a quarrel with '+t.name);gain(t,'Angry',30,a,'a quarrel with '+a.name);addOp(a,t,-10,'quarrelled');addOp(t,a,-10,'quarrelled');
+  const W=witnesses(a,t,false);let extra='';
+  const dip=W.find(w=>has(w,'Diplomat')&&rnd()<.6);
+  if(dip){lower(a,'Angry',30);lower(t,'Angry',30);addOp(a,dip,4,'calmed a quarrel');addOp(t,dip,4,'calmed a quarrel');extra=' '+N(dip)+' steps in and calms them (Diplomat).'}
+  else if(has(a,'Brawler')&&lvl(a.emo.Angry.v)>=3){gain(t,'Afraid',30,a,a.name+' shoved me');for(const w of W)addOp(w,a,-8,'shoved '+t.name);extra=' <b>'+a.name+' shoves '+t.name+'</b> (Brawler, Angry 3).';
+   const com=W.find(w=>has(w,'Commander'));if(com){gain(a,'Ashamed',10,com,com.name+' ordered me to stop');extra+=' '+N(com)+' orders him to stop (Commander).'}}
+  else if(has(a,'Duelist')&&lvl(a.emo.Angry.v)>=2){extra=' '+a.name+' challenges '+t.name+' to fight (Duelist). ';if(has(t,'Brave')){gain(t,'Angry',10,a,'challenged me');extra+=t.name+' accepts, but nobody draws a blade today.'}else{gain(t,'Afraid',25,a,'challenged me');gain(t,'Ashamed',15,a,'backed down from a challenge');extra+=t.name+' backs down.'}}
+  for(const w of W){if(has(w,'Craven'))gain(w,'Afraid',10,a,'a quarrel near me');if(w.ai)need(w,'you saw '+a.name+' quarrel with '+t.name)}
+  memAll(W,{t:'Saw '+a.name+' quarrel with '+t.name,g:a.name+' started a quarrel with '+t.name,about:a.id,val:-1,imp:2,key:'q-'+a.id+t.id+day()});
+  if(t.ai)need(t,a.name+' quarrelled with you');return 'quarrels with '+N(t)+'.'+extra},
+ help(a,t){let what='';if(lvlB(t,'Hungry')>=1&&a.money>=1){a.money-=1;t.hunger=Math.max(0,t.hunger-45);what='buys food for'}else{lower(t,'Sad',20);lower(t,'Afraid',20);what='helps'}
+  gain(t,'Joyful',20,a,a.name+' helped me');addOp(t,a,12,'helped me when I needed it');if(has(a,'Kind'))gain(a,'Joyful',10,t,'helped '+t.name);
+  memAll(witnesses(a,t,false),{t:'Saw '+a.name+' help '+t.name,g:a.name+' helped '+t.name+' out of kindness',about:a.id,val:1,imp:1,key:'help-'+a.id+t.id+day()});if(t.ai)need(t,a.name+' helped you');return what+' '+N(t)},
+ gift(a,t){if(a.money<2)return null;const v=a.money>=6?2:1;a.money-=v;t.money+=v;gain(t,'Joyful',has(t,'Greedy')?40:28,a,a.name+' gave me '+v+' silver');addOp(t,a,12,'gave me a gift');if(has(a,'Generous'))gain(a,'Joyful',12,t,'gave a gift');
+  jealousy(a,t,30,'a gift');for(const w of witnesses(a,t,false))if(has(w,'Greedy'))gain(w,'Jealous',10,t,'wants what '+t.name+' got');if(t.ai)need(t,a.name+' gave you a gift');return 'gives '+N(t)+' '+v+' silver'},
+ comfort(a,t){const before=Math.max(t.emo.Sad.v,t.emo.Afraid.v,t.emo.Ashamed.v);lower(t,'Sad',30);lower(t,'Afraid',30);lower(t,'Ashamed',25);gain(t,'Comforted',40,a,a.name+' comforted me');addOp(t,a,8,'comforted me');
+  return 'comforts '+N(t)+(before<20?' (who was fine anyway)':'')},
+ avoid(a,t){const k=pick(['home','well','inn']);goPlace(a,k==='home'?a.home:k);return 'avoids '+N(t)+' and walks away'},
+ ask_debt(a,t){const d=G.debt[t.id];if(!d||d.to!==a.id||d.amt<=0)return null;
+  if(t.money>=d.amt){t.money-=d.amt;a.money+=d.amt;const v=d.amt;d.amt=0;gain(a,'Joyful',30,t,t.name+' paid his debt');addOp(a,t,15,'paid his debt');addOp(t,a,5,'the debt is cleared');lower(t,'Ashamed',40);return 'asks '+N(t)+' for the money. <b>He pays all '+v+' silver.</b>'}
+  if(t.money>=1){const p=Math.floor(t.money);t.money-=p;a.money+=p;d.amt-=p;gain(t,'Ashamed',15,a,'can only pay part of my debt');return 'asks '+N(t)+' for the money. He pays '+p+' silver; '+d.amt+' still owed.'}
+  gain(t,'Ashamed',30,a,'I cannot pay Mira');if(day()>d.due){gain(a,'Angry',20,t,t.name+' has not paid; the debt was due on day '+d.due);addOp(a,t,-8,'did not pay on time')}
+  if(t.ai)need(t,a.name+' asked for the debt');return 'asks '+N(t)+' for the money. He has nothing to give.'},
+ gossip(a,t,o={},quiet){let r;
+  if(o.claim){const ab=byName(o.about);r={g:String(o.claim).slice(0,160),about:ab?ab.id:null,val:clamp(Math.round(+o.valence||0),-2,2),key:'ai-'+a.id+'-'+G.min,lie:o.true===false,imp:2}}
+  else r=chooseRumour(a,t);
+  if(!r)return quiet?null:FX.chat(a,t);
+  const ab=r.about?C[r.about]:null;let p=.55;
+  if(has(t,'Trusting'))p+=.3;if(has(t,'Paranoid'))p+=r.val<0?.2:-.2;if(has(t,'Cynical'))p-=.1;if(has(a,'Honest'))p+=.15;if(has(a,'Schemer'))p+=.15;p+=opv(t,a)/200;
+  if(ab&&r.val<0&&opv(t,ab)>40)p-=.25;if(has(t,'Observant')&&has(a,'Deceitful'))p-=.25;if(ab===t)p=0;
+  const known=r.key&&t.mem.some(m=>m.key===r.key&&!m.faded);const ok=known||rnd()<p;
+  if(ok){if(!known&&remember(t,{t:'Heard from '+a.name+': '+r.g,g:r.g,about:r.about,val:r.val,imp:r.imp||Math.max(1,Math.abs(r.val)),src:'told',from:a.id,key:r.key,news:r.news,lie:r.lie})){
+    if(ab&&r.val)addOp(t,ab,r.val*6,'heard: '+r.g.slice(0,60));if(r.news)gain(t,'Afraid',22,null,'news: '+r.g);}
+   if(r.key==='secret-corin')checkReveal()}
+  else addOp(t,a,-2,'tells stories I do not believe');
+  if(ab===t){gain(t,'Angry',25,a,a.name+' said '+r.g);addOp(t,a,-10,'spread a story about me')}
+  if(t.ai&&(r.val<=-1||r.news))need(t,a.name+' told you: '+r.g);
+  const txt='tells '+N(t)+' that <q>'+esc(r.g)+'</q> — '+(known?'already known':ok?'<b>believed</b>':'not believed')+(r.lie?' (a lie)':'');
+  if(quiet)log(N(a)+' '+txt,{imp:r.val<=-2||r.news?2:1,who:[a.id,t.id].concat(r.about?[r.about]:[])});return quiet?null:txt}
+};
+function chooseRumour(a,t){const W=[];for(const m of a.mem){if(m.faded||!m.g||m.s<15)continue;if(m.about===t.id||m.about===a.id&&m.val<0)continue;
+ let w=(Math.abs(m.val)+(m.news?3:0))*m.imp*m.s/100;if(!w)continue;if(m.val<0){let b=1;if(has(a,'Cruel'))b+=1;if(has(a,'Deceitful'))b+=.5;if(m.about&&opv(a,C[m.about])<0)b+=1;if(m.about&&a.emo.Jealous.tg===m.about)b+=2;if(m.key==='secret-corin'&&has(a,'Forgetful'))b*=.6;w*=b}
+ if(m.told&&m.told.includes(t.id))w*=.05;else if(t.mem.some(x=>x.key===m.key&&!x.faded))w*=.15;W.push([w,m])}
+ if(has(a,'Deceitful')&&rnd()<.25){const foes=CAST.filter(o=>o!==a&&o!==t&&opv(a,o)<-15);if(foes.length){const f=pick(foes);
+  const lie=pick([f.name+' cheats at dice',f.name+' talks with strangers near the river at night',f.name+' takes coins from the poor box',f.name+' laughs at you behind your back']);return{g:lie,about:f.id,val:-2,key:'lie-'+a.id+'-'+f.id+'-'+lie.length,lie:true,imp:2}}}
+ if(!W.length)return null;let s=W.reduce((x,y)=>x+y[0],0)*rnd();const told=m=>{m.s=Math.min(100,m.s+15);(m.told=m.told||[]).push(t.id);return m};for(const [w,m] of W){s-=w;if(s<=0)return told(m)}return told(W[W.length-1][1])}
+function checkReveal(){if(G.revealed)return;const n=CAST.filter(c=>c.mem.some(m=>m.key==='secret-corin'&&!m.faded)).length;if(n>=3){G.revealed=true;
+ for(const c of CAST)if(c!==C.corin&&c.mem.some(m=>m.key==='secret-corin')){addOp(c,C.corin,-15,'an outlaw past');if(has(c,'Paranoid'))gain(c,'Afraid',20,C.corin,'Corin rode with bandits')}
+ gain(C.corin,'Afraid',40,null,'my past is out');gain(C.corin,'Ashamed',30,null,'everyone knows I rode with bandits');
+ log('<b>Corin\'s secret is out:</b> enough people now believe he once rode with the hill bandits (Bandit-born is no longer hidden).',{imp:3,who:['corin']})}}
+const pname=c=>PLACES[c.place]?PLACES[c.place].name:'the road';
+const Q=[];function later(f,m){Q.push({at:G.min+m,f})}
+
+function react(t,a){if(t.sleeping||dist(t,a)>4)return;const L=lvl(t.emo.Angry.v);const W={back:L*1.5*(has(t,'Proud')?1.5:1)*(has(t,'Brave')?1.3:1)*(has(t,'Cruel')?1.3:1),
+ quarrel:(L>=2?1:0)*((has(t,'Brawler')?2:0)+(has(t,'Duelist')?1.5:0)+(has(t,'Vengeful')?1:0)+(has(t,'Brave')?.8:0)),ignore:1+(has(t,'Patient')?2:0)+(has(t,'Content')?1:0),
+ leave:(has(t,'Craven')?2.5:0)+(has(t,'Shy')?2:0)+lvl(t.emo.Afraid.v)};
+ let s=Object.values(W).reduce((x,y)=>x+y,0)*rnd(),ch='ignore';for(const k in W){s-=W[k];if(s<=0){ch=k;break}}
+ const why='why: Angry '+L+(has(t,'Proud')?', Proud':'')+(has(t,'Patient')?', Patient':'')+(has(t,'Craven')?', Craven':'')+(has(t,'Shy')?', Shy':'')+(has(t,'Brawler')?', Brawler':'');
+ if(ch==='back'){t.busy=0;doSocial(t,a,'insult',{why:'reaction: '+why,reaction:true})}else if(ch==='quarrel'){t.busy=0;doSocial(t,a,'quarrel',{why:'reaction: '+why})}
+ else if(ch==='leave'){goPlace(t,t.home);t.busy=0;log(N(t)+' says nothing and leaves.',{who:[t.id,a.id],why})}else log(N(t)+' ignores the insult.',{who:[t.id,a.id],why})}
+
+function doSocial(a,t,act,o={}){const res=FX[act](a,t,o);G.cool[a.id+t.id+(NEG.has(act)?'n':act)]=G.min+(NEG.has(act)?150:act==='chat'?45:90);if(res===null)return false;busyPair(a,t,{chat:10,praise:5,insult:5,quarrel:20,help:15,gift:5,comfort:15,avoid:1,ask_debt:10,gossip:10}[act]||10);
+ if(act==='avoid'){a.busy=0;t.busy=0;a.with=t.with=null}
+ const line=o.say||pick(SAY[act]||['...']);bubble(a,line,!!o.say);
+ const imp=act==='insult'||act==='quarrel'||act==='gift'?2:act==='chat'?1:act==='ask_debt'?2:1;
+ log(N(a)+' '+res+(o.say?' <q>'+esc(o.say)+'</q>':''),{imp:o.ai?2:imp,who:[a.id,t.id],why:o.why||'',ai:o.ai});return true}
+
+// rule choice of a social action, with the reasons
+function socialRoll(c){if(c.busy||c.sleeping||c.path.length)return;const near=CAST.filter(o=>o!==c&&!o.sleeping&&!o.busy&&!o.path.length&&dist(c,o)<3.6);if(!near.length){if(has(c,'Gregarious'))gain(c,'Sad',.6,null,'alone too long');return}
+ const opts=[];
+ for(const t of near){const op=opv(c,t);const base={chat:3,praise:.6,insult:.07,quarrel:0,help:0,gift:.15,comfort:0,avoid:0,ask_debt:0,gossip:.9};
+  if(op<-30||c.emo.Angry.tg===t.id&&lvl(c.emo.Angry.v)>=1)base.quarrel=.25;if(lvlB(t,'Hungry')>=2||lvl(t.emo.Sad.v)>=2)base.help=1;if(Math.max(t.emo.Sad.v,t.emo.Afraid.v,t.emo.Ashamed.v)>=20)base.comfort=1;
+  if(op<-40)base.avoid=1.2;const d=G.debt[t.id];if(d&&d.to===c.id&&d.amt>0)base.ask_debt=day()>=d.due?2.5:.6;if(c.money<2)base.gift=0;
+  for(const act in base){let w=base[act];if(!w)continue;if((G.cool[c.id+t.id+(NEG.has(act)?'n':act)]||0)>G.min)continue;const why=[];
+   for(const tr of c.T){const f=AFX[tr]&&AFX[tr][act];if(f){w*=f;why.push([f,tr])}}
+   for(const e of EMOS){const E=c.emo[e],L=lvl(E.v);if(!L)continue;const at=!E.tg||E.tg===t.id;let f=1;
+    if(e==='Angry'&&at)f={insult:1+1.3*L,quarrel:1+1.2*L,praise:.5,chat:1-.2*L,gift:.3}[act]||1;
+    if(e==='Afraid'&&at)f={avoid:1+1.5*L,quarrel:.3,insult:.4}[act]||1;
+    if(e==='Jealous'&&at)f={gossip:1+L,insult:1+.6*L,chat:.7}[act]||1;
+    if(e==='Joyful')f={chat:1.4,gift:1.5,praise:1.4,insult:.6}[act]||1;
+    if(e==='Sad')f={chat:.6,gossip:.6,praise:.6}[act]||1;
+    if(e==='Ashamed')f={chat:.5,avoid:1+L}[act]||1;
+    if(e==='Comforted')f={chat:1.2,insult:.6}[act]||1;
+    if(f!==1){w*=f;why.push([f,e+' '+L+(E.tg&&E.tg===t.id?' at '+t.name:'')])}}
+   const pos=['chat','praise','help','gift','comfort'].includes(act),neg=['insult','quarrel','avoid'].includes(act);
+   if(pos||neg){const f=pos?clamp(1+op/80,.1,2.5):clamp(1-op/70,.1,2);w*=f;if(Math.abs(Math.log(f))>.2)why.push([f,'opinion '+(op>0?'+':'')+op])}
+   if(lvlB(c,'Tired')>=2){w*=.7}
+   opts.push({act,t,w,why})}}
+ const idle=(c.doing==='work'?12:6)*(has(c,'Shy')?1.6:1);const tot=opts.reduce((s,o)=>s+o.w,0);if(rnd()*(tot+idle)<idle)return;
+ let s=rnd()*tot,ch=opts[0];for(const o of opts){s-=o.w;if(s<=0){ch=o;break}}
+ const why=ch.why.sort((x,y)=>Math.abs(Math.log(y[0]))-Math.abs(Math.log(x[0]))).slice(0,4).map(([f,n])=>n+' ×'+(Math.round(f*10)/10)).join(', ');
+ doSocial(c,ch.t,ch.act,{why:why?'why: '+why:''})}
+
+// ---------- AI (Claude plays Aldric and Mira) ----------
+const AI={on:false,sample:null,state:'off',calls:0,fails:0,backoff:0};
+const AI_ACTS=['go','chat','praise','insult','quarrel','help','gift','comfort','ask_debt','gossip','avoid','work','rest','pray','wait'];
+function aiStatus(){const busy=CAST.filter(c=>c.aiBusy).map(c=>c.name);$('aist').innerHTML=!AI.on?'AI: '+esc(AI.state):busy.length?'AI: <b>'+busy.join(' and ')+' thinking…</b>':'AI: on · '+AI.calls+' plans'}
+function sheet(c){const op=CAST.filter(o=>o!==c).map(o=>{const rs=c.op[o.id].filter(m=>Math.abs(m.v)>=3).sort((x,y)=>Math.abs(y.v)-Math.abs(x.v)).slice(0,3).map(m=>m.r+' ('+(m.v>0?'+':'')+Math.round(m.v)+')');
+  const seen=dist(c,o)<=sight(c)&&!o.sleeping?'at '+pname(o)+(o.busy&&o.with?' busy with '+C[o.with].name:''):o.sleeping?'asleep':'not in sight';
+  return '- '+o.name+' ('+o.age+', '+o.job+'): opinion '+opv(c,o)+(rs.length?' because '+rs.join('; '):'')+'. Known traits: '+o.traits.filter(t=>perceives(c,o,t)).join(', ')+'. Now: '+seen}).join('\n');
+ const mem=c.mem.filter(m=>!m.faded).sort((x,y)=>y.imp*y.s-x.imp*x.s).slice(0,14).map(m=>'- '+m.t+' (day '+m.day+(m.s<50?', fading':'')+')').join('\n');
+ const emo=EMOS.filter(e=>lvl(c.emo[e].v)).map(e=>e+' '+lvl(c.emo[e].v)+(c.emo[e].tg?' at '+C[c.emo[e].tg].name:'')+' because '+c.emo[e].r).join('; ')||'calm';
+ const d=Object.entries(G.debt).filter(([k,v])=>v.amt>0&&(k===c.id||v.to===c.id)).map(([k,v])=>C[k].name+' owes '+C[v.to].name+' '+v.amt+' silver, due day '+v.due).join('; ');
+ return {op,mem,emo,d}}
+function prompt(c,why){const s=sheet(c);
+ return 'You are playing '+c.name+' in a small simulation of a medieval frontier village called Wrenford (a game prototype). Decide '+c.name+'\'s next short plan. Stay true to the character: let the traits, emotions, memories and opinions drive the choice. You only know what '+c.name+' knows. The game rules decide whether each action works.\n\n'+
+ 'TIME: day '+day()+', '+hh(G.min)+'. Air temperature '+airTemp()+'°C. '+c.name+' is at '+pname(c)+'.\n'+
+ 'WHO YOU ARE: '+c.name+', '+c.age+', '+c.job+'. Money: '+Math.floor(c.money)+' silver.\nTRAITS: '+c.traits.map(t=>t+' ('+TXT[t]+')').join('; ')+'\nINTENT: '+c.intent+'\n'+
+ 'BODY: '+(body(c).join(', ')||'fine')+'\nEMOTIONS: '+s.emo+'\n'+(s.d?'DEBTS: '+s.d+'\n':'')+(c.loves?'YOU LOVE: '+C[c.loves].name+'\n':'')+
+ 'PEOPLE (your opinion from -100 to +100):\n'+s.op+'\nYOUR MEMORIES (strongest first):\n'+s.mem+'\n'+(c.thought?'YOUR LAST THOUGHT: '+c.thought+'\n':'')+
+ 'WHY YOU ARE THINKING NOW: '+why+'\n\n'+
+ 'ACTIONS (one per step): "go" (needs "place"); "chat","praise","insult","quarrel","help","gift","comfort","ask_debt","avoid" (need "target", a person); "gossip" (needs "target" = the listener, "about" = the person it is about, "claim" = what you tell them in third person, "valence" from -2 very bad to 2 very good for that person, "true" = false if you know it is a lie); "work","rest","pray","wait" (optional "minutes" 10-120). To act on a person, the game first walks you to them. '+
+ 'PLACES: '+Object.keys(PLACES).map(k=>k+' = '+PLACES[k].name).join(', ')+'. Your home is '+c.home+'. Daily life (eating, sleeping, your normal work) happens by itself; plan only what you want to do on purpose.\n\n'+
+ 'Answer ONLY with JSON: {"thought":"one or two sentences of inner thought, first person","intent":"your intent, changed only if it really changed","plan":[{"action":"...","target":"Name","place":"key","say":"what you say aloud, max 15 words","about":"","claim":"","valence":0,"true":true,"minutes":30}]} with 1 to 4 steps.'}
+async function think(c,why){if(!AI.on||!AI.sample||c.aiBusy||c.sleeping)return;c.aiBusy=true;c.aiLast=performance.now();c.lastThink=G.min;c.aiNeed=null;aiStatus();
+ try{const v=await AI.sample.json(prompt(c,why),{modelTier:'default'});AI.calls++;applyPlan(c,v,why)}
+ catch(e){AI.fails++;const code=e&&e.code;if(code==='not_granted'){AI.on=false;AI.state='permission not given — rules only';log('AI permission was not given. Aldric and Mira now run on rules only.',{imp:2,ai:true})}
+  else if(code==='rate_limited'){AI.backoff=performance.now()+60000;log('AI is busy (rate limited). '+N(c)+' follows the rules for a minute.',{imp:1,ai:true,who:[c.id]})}
+  else log('AI could not answer for '+N(c)+' ('+esc(e&&e.message||e)+'). Rules take over for now.',{imp:1,ai:true,who:[c.id]})}
+ finally{c.aiBusy=false;aiStatus()}}
+function applyPlan(c,v,why){if(!v||typeof v!=='object'){log('AI answer for '+N(c)+' was not readable. Rules take over.',{ai:true,who:[c.id]});return}
+ const steps=[],bad=[];for(const s of (Array.isArray(v.plan)?v.plan:[]).slice(0,5)){const a=String(s.action||'').toLowerCase();if(!AI_ACTS.includes(a)){bad.push(a+' (no such action)');continue}
+  const st={action:a,say:s.say?String(s.say).slice(0,120):'',minutes:clamp(+s.minutes||30,10,120),ai:true,tries:0};
+  if(a==='go'){st.place=placeBy(s.place);if(!st.place){bad.push('go to '+s.place+' (no such place)');continue}}
+  if(['chat','praise','insult','quarrel','help','gift','comfort','ask_debt','gossip','avoid'].includes(a)){const t=byName(s.target);if(!t||t===c){bad.push(a+' '+(s.target||'?')+' (no such person)');continue}st.target=t.id}
+  if(a==='gossip'){st.about=s.about;st.claim=s.claim;st.valence=s.valence;st.true=s.true}
+  steps.push(st)}
+ c.thought=String(v.thought||'').slice(0,300);if(v.intent&&String(v.intent).length>4&&String(v.intent)!==c.intent){c.intent=String(v.intent).slice(0,160);log(N(c)+' has a new intent: <q>'+esc(c.intent)+'</q>',{imp:3,ai:true,who:[c.id]})}
+ c.plan=steps;
+ const desc=steps.map((s,i)=>(i+1)+'. '+s.action+(s.target?' '+C[s.target].name:'')+(s.place?' '+PLACES[s.place].name:'')+(s.claim?' (“'+esc(s.claim)+'”)':'')).join(' · ');
+ log(N(c)+' thinks: <q>'+esc(c.thought)+'</q>',{imp:2,ai:true,who:[c.id].concat(steps.filter(s=>s.target).map(s=>s.target)),why:'trigger: '+esc(why)+'<br>plan: '+(desc||'(nothing)')+(bad.length?'<br>rules refused: '+esc(bad.join('; ')):'')})}
+function failStep(c,r){log('Rules: '+N(c)+'\'s plan step fails — '+esc(r)+'.',{imp:c.ai?2:1,ai:c.ai,who:[c.id]});c.plan=[];if(c.ai)need(c,'your plan failed: '+r)}
+function runStep(c){const s=c.plan[0];const done=()=>{c.plan.shift();if(!c.plan.length&&c.ai)need(c,'your plan is finished')};
+ if(s.action==='go'){if(atPlace(c,s.place))done();else goPlace(c,s.place);return}
+ if(['work','rest','pray','wait'].includes(s.action)){if(s.action==='pray'&&!atPlace(c,'chapel')){goPlace(c,'chapel');return}c.doing=s.action;c.busy=s.minutes;if(s.say)bubble(c,s.say,true);
+  if(s.action==='pray')gain(c,'Comforted',has(c,'Zealous')?40:25,null,'prayed at the chapel');if(s.ai)log(N(c)+' '+s.action+(s.action==='wait'?'s':s.action==='rest'?'s':s.action==='pray'?'s':'s')+' at '+pname(c)+' ('+s.minutes+' min)'+(s.say?' <q>'+esc(s.say)+'</q>':''),{ai:true,who:[c.id]});done();return}
+ if(s.action==='steal'){if(!atPlace(c,'chapel')){goPlace(c,'chapel');return}done();steal(c);return}
+ const t=C[s.target];if(t.sleeping){failStep(c,t.name+' is asleep');return}
+ if(dist(c,t)<2.4&&!t.path.length){if(t.busy&&t.with&&t.with!==c.id){if(++s.tries>8){failStep(c,t.name+' is busy for too long');return}c.busy=5;return}
+  if(!doSocial(c,t,s.action,{say:s.say,about:s.about,claim:s.claim,valence:s.valence,true:s.true,ai:s.ai,why:s.ai?'AI plan step':''})){failStep(c,s.action==='gift'?'not enough money for a gift':'the rules do not allow '+s.action+' with '+t.name+' now');return}
+  done();return}
+ if(++s.tries>14){failStep(c,'could not reach '+t.name);return}
+ c.place=null;route(c,t.x+(c.x>t.x?1.2:-1.2),t.z+(c.z>t.z?.6:-.6));c.busy=0}
+
+// ---------- secret deeds: cheating and the poor box ----------
+function steal(c){const W=witnesses(c,c,false).filter(w=>dist(w,c)<6);if(G.box<1){log(N(c)+' finds the poor box empty.',{who:[c.id]});return}const v=Math.min(2,Math.floor(G.box));G.box-=v;c.money+=v;
+ G.chapelVisitors.add(c.id);if(has(c,'Greedy')||has(c,'Lazy'))gain(c,'Joyful',8,null,'easy silver');
+ memAll(W,{t:'Saw '+c.name+' take coins from the poor box',g:c.name+' takes coins from the poor box',about:c.id,val:-2,imp:3,key:'steal-'+c.id+day()});
+ for(const w of W){addOp(w,c,-20,'stole from the poor box');if(has(w,'Fair')||has(w,'Zealous'))gain(w,'Angry',25,c,c.name+' stole from the poor box');if(w.ai)need(w,'you saw '+c.name+' steal from the poor box')}
+ log(N(c)+' quietly takes '+v+' silver from the poor box. '+(W.length?'<b>Seen by '+W.map(w=>w.name).join(', ')+'.</b>':'No one sees it.'),{imp:2,who:[c.id].concat(W.map(w=>w.id)),why:'why: Deceitful, Lazy, only '+Math.floor(c.money-v)+' silver'})}
+function suspect(c,pool,what){let L=[...pool].map(id=>C[id]).filter(o=>o&&o!==c);if(!L.length)L=CAST.filter(o=>o!==c);
+ if(has(c,'Oblivious'))return pick(L);return L.sort((a,b)=>opv(c,a)-opv(c,b)+(rnd()-.5)*30)[0]}
+function evening(){const h=hour();
+ if(h===18&&C.hedda.place==='stall'&&G.stallShort>0){const H=C.hedda;const p=has(H,'Administrator')?.85:.4;if(rnd()<p){const s=suspect(H,G.stallVisitors);const right=s===C.corin;
+   remember(H,{t:'The stall money was '+G.stallShort+' silver short. It must be '+s.name,g:s.name+' cheats Hedda at the market stall',about:s.id,val:-2,imp:2,key:'cheat-'+s.id});addOp(H,s,-15,'cheated me at the stall (I think)');gain(H,'Angry',30,s,s.name+' cheated me, I am sure');if(has(H,'Paranoid'))gain(H,'Afraid',10,s,'thieves about');
+   log(N(H)+' counts the day\'s money: <b>'+G.stallShort+' silver short</b>. She blames '+N(s)+(right?'.':' — <b>but it was not '+s.name+'</b>.'),{imp:right?2:3,who:['hedda',s.id,'corin'],why:'why: Administrator (notices), '+(has(H,'Oblivious')?'Oblivious (guesses at random)':'Paranoid, blames whom she likes least')})}G.stallShort=0;G.stallVisitors.clear()}
+ if(h===17&&C.osric.place==='chapel'&&G.box<G.boxSeen-.5){const O=C.osric;const miss=Math.round(G.boxSeen-G.box);const saw=O.mem.find(m=>m.key&&m.key.startsWith('steal-')&&!m.faded&&m.day===day());
+   const s=saw?C[saw.about]:suspect(O,G.chapelVisitors);remember(O,{t:miss+' silver missing from the poor box. '+(saw?'I saw who.':'I suspect '+s.name),g:s.name+' may be stealing from the poor box',about:s.id,val:-2,imp:3,key:'box-'+s.id});
+   addOp(O,s,saw?-20:-10,'stealing from the poor box'+(saw?'':' (I suspect)'));gain(O,'Angry',25,s,'someone robs the poor');
+   log(N(O)+' finds <b>'+miss+' silver missing</b> from the poor box and suspects '+N(s)+(s===C.corin?'.':' — <b>wrongly</b>.'),{imp:3,who:['osric',s.id],why:'why: Fair, Poor Sight; suspects those who came to the chapel today or whom he trusts least'})}
+ if(h===17)G.boxSeen=G.box;if(h===0)G.chapelVisitors.clear()}
+
+// ---------- each game minute ----------
+function routineOf(c){const h=hour();for(const [a,b,p,act] of ROUT[c.id]){if(h>=a&&h<b||h+24>=a&&h+24<b){let pl=p==='home'?c.home:p;
+  if(p==='patrol')pl=PATROL[Math.floor(G.min/60)%PATROL.length];if(p==='visit')pl=VISIT[(Math.floor(G.min/60)+c.i)%VISIT.length];return{pl,act}}}return{pl:c.home,act:'rest'}}
+function tick(c){
+ c.hunger=Math.min(100,c.hunger+.11);c.thirst=Math.min(100,c.thirst+(hotness(c)>=2?.3:.17));c.fatigue=clamp(c.fatigue+(c.sleeping?-.3:.065*(has(c,'Sickly')||has(c,'Wounded')||has(c,'Ill')?1.3:1)*(has(c,'Strong')?.8:1)),0,100);
+ for(const e of EMOS){let d=DECAY[e];if(e==='Angry'){if(has(c,'Vengeful'))d*=.4;if(has(c,'Patient'))d*=1.6}if(e==='Ashamed'&&has(c,'Proud'))d*=.6;if(e==='Jealous'&&has(c,'Content'))d*=2;c.emo[e].v=Math.max(0,c.emo[e].v-d)}
+ if(c.emo.Comforted.v>=20)for(const e of ['Angry','Afraid','Sad'])lower(c,e,.15);
+ if(lvlB(c,'Hungry')>=2)gain(c,'Angry',.05,null,'hungry');
+ if(c.busy>0){c.busy--;if(!c.busy)c.with=null;if(WORKS.has(c.doing)&&WAGE[c.id])c.money+=WAGE[c.id]/60;return}
+ if(c.path.length)return;
+ if((G.min+c.i)%10)return;
+ decide(c)}
+function decide(c){const h=hour(),r=routineOf(c);
+ if(c.sleeping){if(r.act!=='sleep'||c.fatigue<5&&h>=5&&h<12){c.sleeping=false;c.doing=''}else return}
+ if(c.ai&&c.aiNeed&&AI.on&&performance.now()-c.aiLast>20000&&performance.now()>AI.backoff&&r.act!=='sleep')think(c,c.aiNeed);
+ if(c.ai&&AI.on&&G.min-c.lastThink>240&&!c.aiBusy&&r.act!=='sleep'&&!c.plan.length)need(c,'regular review: what do you want to do now?');
+ if(lvlB(c,'Thirsty')>=2&&!(PLACES[c.place]&&PLACES[c.place].water)){goPlace(c,'well');return}
+ if(lvlB(c,'Thirsty')>=1&&PLACES[c.place]&&PLACES[c.place].water){c.thirst=0;c.busy=5;c.doing='drink';return}
+ if(c.plan.length&&r.act!=='sleep'&&lvlB(c,'Hungry')<3){runStep(c);return}
+ if(c.id==='corin'&&r.act==='idle'&&c.money<3&&has(c,'Deceitful')&&C.osric.place!=='chapel'&&rnd()<.12){c.plan=[{action:'go',place:'chapel'},{action:'steal'}];log(N(c)+' gets an idea: the chapel is empty…',{who:['corin'],why:'why: Deceitful, Lazy, only '+Math.floor(c.money)+' silver, Osric away'});return}
+ if(!atPlace(c,r.pl)){goPlace(c,r.pl);return}
+ if(r.act==='sleep'){if(c.fatigue>20||h>=22||h<5){c.sleeping=true;c.doing='sleep'}return}
+ if(r.act==='eat'||lvlB(c,'Hungry')>=2&&(c.place===c.home||c.place==='inn')){if(c.hunger>25){eat(c);return}}
+ if(r.act==='sell'&&c.meat>0&&C.hedda.money>=2){c.meat=Math.min(c.meat,Math.floor(C.hedda.money/1.5));const v=c.meat*1.5;c.money+=v;C.hedda.money-=v;let cheat=has(c,'Swindler')&&rnd()<.5&&C.hedda.money>=1;if(cheat){c.money+=1;C.hedda.money-=1;G.stallShort+=1;if(has(c,'Greedy')||has(c,'Lazy'))gain(c,'Joyful',8,null,'cheated Hedda')}
+  log(N(c)+' sells '+c.meat+' meat to '+N(C.hedda)+(cheat?' and <b>short-changes her by 1 silver</b> (Swindler). '+(has(C.hedda,'Oblivious')?'She does not notice.':''):'.'),{imp:cheat?2:1,who:['corin','hedda'],why:cheat?'why: Swindler':''});c.meat=0}
+ if(c.place==='stall')G.stallVisitors.add(c.id);if(c.place==='chapel')G.chapelVisitors.add(c.id);
+ if(r.act==='hunt'&&rnd()<.12)c.meat++;
+ if(r.act==='pray'&&rnd()<.3){gain(c,'Comforted',15,null,'prayer');G.box+=.15}
+ if(r.act==='rest'&&c.place==='inn'&&c.id!=='mira'&&rnd()<.15&&c.money>=1){c.money-=1;C.mira.money+=1;gain(c,'Joyful',8,null,'ale at the Tilted Cup');if(has(c,'Lazy'))gain(c,'Comforted',8,null,'ale')}
+ if(r.act==='rest'&&c.id==='wat'&&rnd()<.03&&C.mira.place==='inn'){const g=CAST.find(o=>o!==c&&o.place==='inn'&&(has(o,'Kind')||has(o,'Generous'))&&o.money>=1);if(g){g.money-=1;gain(c,'Joyful',15,g,g.name+' bought me an ale');addOp(c,g,6,'bought me an ale');log(N(g)+' buys old '+N(c)+' an ale.',{who:[g.id,'wat'],why:'why: '+[...g.T].filter(t=>t==='Kind'||t==='Generous').join(', ')})}}
+ c.doing=r.act;if(WORKS.has(r.act)&&WAGE[c.id])c.money+=WAGE[c.id]/6;socialRoll(c)}
+function eat(c){const atInn=c.place==='inn';if(atInn&&c.id!=='mira'){if(c.money>=1){c.money-=1;C.mira.money+=1;gain(c,'Comforted',8,null,'a warm meal')}else if(c.id==='wat'){gain(c,'Sad',2,null,'no money for food');return}}
+ c.hunger=0;c.busy=25;c.doing='eat';if(lvlB(c,'Thirsty')>=1)c.thirst=0}
+
+function minute(){G.min++;const h=G.min%1440;
+ for(let i=Q.length-1;i>=0;i--)if(Q[i].at<=G.min){const q=Q.splice(i,1)[0];q.f()}
+ for(const c of CAST)tick(c);
+ if(h%60===0)evening();
+ if(h===120)night();
+ if(!G.newsDone&&day()===2&&h===9*60){G.newsDone=true;news()}
+ if(h===6*60)log('<b>Day '+day()+' begins.</b>',{imp:2})}
+function night(){let faded=0;const notes=[];for(const c of CAST){for(const m of c.mem){if(m.faded)continue;let d={1:40,2:18,3:6}[m.imp];if(has(c,'Forgetful'))d*=1.7;if(has(c,'Good Memory'))d*=.5;m.s-=d;
+   if(m.s<=0){m.faded=true;faded++;if(m.imp>=2)notes.push(c.name+' forgot: “'+m.t+'”')}}
+  for(const o in c.op)for(const m of c.op[o])if(!m.perm)m.v*=.85}
+ log('Night: '+faded+' memories faded.'+(notes.length?' '+esc(notes.slice(0,4).join(' · ')):''),{imp:notes.length?2:1,why:'Memories fade at night; important ones last longer. Forgetful fades faster, Good Memory slower.'})}
+function news(){const W=CAST.filter(c=>!c.sleeping&&Math.hypot(c.x,c.z)<12);const g='enemy scouts were seen across the river';
+ for(const c of W){remember(c,{t:'A rider said '+g,g:'a rider says '+g,about:null,val:0,imp:3,src:'heard',key:'news-scouts',news:true});gain(c,'Afraid',22,null,'enemy scouts across the river');
+  if(has(c,'Ambitious'))gain(c,'Joyful',10,null,'a chance to rise in the danger');if(c.ai)need(c,'A rider rode through the village shouting that '+g+'.')}
+ log('<b>A rider gallops through Wrenford shouting that enemy scouts were seen across the river.</b> Heard by: '+(W.map(c=>c.name).join(', ')||'nobody')+'.',{imp:3,who:W.map(c=>c.id),why:'A prototype stimulus. The news now spreads by gossip.'})}
+
+// ---------- 3D: the isometric village ----------
+const stage=$('stage'),R=new THREE.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(2,devicePixelRatio));R.shadowMap.enabled=true;stage.prepend(R.domElement);
+const S=new THREE.Scene();let zoom=14;const cam=new THREE.OrthographicCamera(-1,1,1,-1,.1,400);const tgt=new THREE.Vector3(0,0,0);
+function placeCam(){cam.position.set(tgt.x+40,tgt.y+40,tgt.z+40);cam.lookAt(tgt);const w=stage.clientWidth,h=stage.clientHeight,a=w/h;cam.left=-zoom*a;cam.right=zoom*a;cam.top=zoom;cam.bottom=-zoom;cam.updateProjectionMatrix();R.setSize(w,h,false)}
+const amb=new THREE.HemisphereLight(0xffffff,0x587048,.6);S.add(amb);const sun=new THREE.DirectionalLight(0xfff2d8,.9);sun.position.set(-20,35,12);sun.castShadow=true;
+Object.assign(sun.shadow.camera,{left:-30,right:30,top:30,bottom:-30});sun.shadow.mapSize.set(1024,1024);S.add(sun);
+const mat=c=>new THREE.MeshLambertMaterial({color:c});const box=(w,h,d,c)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat(c));m.castShadow=m.receiveShadow=true;return m};
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(60,60),mat(0x6c9150));ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;S.add(ground);
+const plaza=new THREE.Mesh(new THREE.CircleGeometry(6.5,40),mat(0xcdb98b));plaza.rotation.x=-Math.PI/2;plaza.position.y=.01;plaza.receiveShadow=true;S.add(plaza);
+const lamps=[];
+for(const k in PLACES){const p=PLACES[k];
+ const L=Math.hypot(p.sx,p.sz);if(L>6){const path=new THREE.Mesh(new THREE.PlaneGeometry(1.4,L-5),mat(0xc8b283));path.rotation.x=-Math.PI/2;path.rotation.z=Math.atan2(p.sx,p.sz)+Math.PI;path.position.set(p.sx/2+p.sx/L*2.5,.012,p.sz/2+p.sz/L*2.5);path.receiveShadow=true;S.add(path)}
+ if(p.w){const g=new THREE.Group();const wall=box(p.w,p.h,p.d,p.col);wall.position.y=p.h/2;g.add(wall);
+  const roof=new THREE.Mesh(new THREE.ConeGeometry(.72,1,4,1),mat(p.roof));roof.rotation.y=Math.PI/4;roof.scale.set(p.w*1.05,p.h*.75,p.d*1.05);roof.position.y=p.h+p.h*.375;roof.castShadow=true;g.add(roof);
+  const door=box(.9,1.5,.12,0x3b2a1c);door.position.set(0,.75,p.d/2+.03);g.add(door);
+  for(const s of [-1,1]){if(p.w<4)continue;const win=new THREE.Mesh(new THREE.BoxGeometry(.7,.6,.1),new THREE.MeshLambertMaterial({color:0x2a3340,emissive:0xffb347,emissiveIntensity:0}));win.position.set(s*p.w*.3,p.h*.6,p.d/2+.04);g.add(win);lamps.push(win)}
+  if(p.tower){const tw=box(1.6,3,1.6,p.col);tw.position.set(0,p.h+1.5,-p.d*.25);g.add(tw);const sp=new THREE.Mesh(new THREE.ConeGeometry(1.2,2.2,4),mat(p.roof));sp.rotation.y=Math.PI/4;sp.position.set(0,p.h+4.1,-p.d*.25);sp.castShadow=true;g.add(sp)}
+  if(k==='smithy'){const ch=box(.7,1.8,.7,0x5a5550);ch.position.set(p.w*.3,p.h+1,-.5);g.add(ch)}
+  if(k==='inn'){const sign=box(.9,.6,.08,0x7a3b2a);sign.position.set(p.w*.38,p.h*.55,p.d/2+.6);g.add(sign)}
+  g.position.set(p.x,0,p.z);g.rotation.y=p.rot;S.add(g)}
+ if(p.stall){const g=new THREE.Group();for(const [x,z] of [[-1.3,-.8],[1.3,-.8],[-1.3,.8],[1.3,.8]]){const post=box(.15,1.8,.15,0x5a4330);post.position.set(x,.9,z);g.add(post)}
+  for(let i=0;i<4;i++){const s=box(.75,.08,2,i%2?0xf2efe6:0xb3362b);s.position.set(-1.1+i*.73,1.95,0);s.rotation.x=.1;g.add(s)}
+  const tab=box(2.6,.8,1.2,0x8b6a45);tab.position.y=.4;g.add(tab);g.position.set(p.x,0,p.z);g.rotation.y=p.rot;S.add(g)}
+}
+{const w=new THREE.Mesh(new THREE.CylinderGeometry(.9,.9,.8,16),mat(0x9a9a92));w.position.y=.4;w.castShadow=true;S.add(w);const wr=new THREE.Mesh(new THREE.ConeGeometry(1.2,.7,4),mat(0x7a3b2a));wr.position.y=2.2;wr.rotation.y=Math.PI/4;S.add(wr);
+ for(const s of [-1,1]){const p=box(.12,1.8,.12,0x5a4330);p.position.set(s*.8,1.1,0);S.add(p)}}
+const tree=(x,z,s)=>{const t=box(.3,1,.3,0x5a4330);t.position.set(x,.5,z);S.add(t);const c=new THREE.Mesh(new THREE.ConeGeometry(1.1*s,2.6*s,7),mat(rnd()<.5?0x2f6b3a:0x3d7a3f));c.position.set(x,1+1.2*s,z);c.castShadow=true;S.add(c)};
+for(let i=0;i<46;i++){const a=rnd()*Math.PI*.6+Math.PI*.15,r=20+rnd()*9;const x=Math.cos(a)*r+2,z=Math.sin(a)*r;if(Math.hypot(x-18,z-15)>3.2)tree(x,z,.8+rnd()*.5)}
+for(let i=0;i<14;i++){const x=-28+rnd()*56,z=-29+rnd()*8;tree(x,z,.7+rnd()*.5)}
+for(let i=0;i<7;i++){const r=box(7,.25,.5,0x6f8f3a);r.position.set(-17,.12,11+i*1.1);S.add(r)}
+{const f=new THREE.Mesh(new THREE.PlaneGeometry(8,8),mat(0x8b6b45));f.rotation.x=-Math.PI/2;f.position.set(-17,.011,14);S.add(f)}
+
+// people as painted pegs: face on the front, hair on the back
+const rings=[];
+for(const c of CAST){const g=new THREE.Group();const skin=0xe1b48e;
+ const bodyM=new THREE.Mesh(c.sex==='F'?new THREE.ConeGeometry(.42,1.05,14):new THREE.CylinderGeometry(.3,.36,1,14),mat(c.col));bodyM.position.y=.52;bodyM.castShadow=true;g.add(bodyM);
+ const head=new THREE.Mesh(new THREE.SphereGeometry(.27,16,12),mat(skin));head.position.y=1.28;head.castShadow=true;g.add(head);
+ const hair=new THREE.Mesh(new THREE.SphereGeometry(.29,16,12,0,Math.PI*2,0,Math.PI*.62),mat(c.hair));hair.position.set(0,1.31,-.05);hair.rotation.x=-.5;g.add(hair);
+ if(c.sex==='F'){const long=box(.42,.5,.12,c.hair);long.position.set(0,1.05,-.2);g.add(long)}
+ for(const s of [-1,1]){const eye=new THREE.Mesh(new THREE.SphereGeometry(.045,8,6),mat(0x1a1a1a));eye.position.set(s*.1,1.31,.24);g.add(eye)}
+ const nose=new THREE.Mesh(new THREE.ConeGeometry(.05,.12,6),mat(0xd39a74));nose.rotation.x=Math.PI/2;nose.position.set(0,1.24,.29);g.add(nose);
+ const belt=box(.5,.08,.5,0x3b2a1c);belt.position.y=.62;if(c.sex==='M')g.add(belt);
+ const ring=new THREE.Mesh(new THREE.RingGeometry(.48,.62,24),new THREE.MeshBasicMaterial({color:c.ai?0xd9a521:0xffffff,transparent:true,opacity:c.ai?.95:0}));ring.rotation.x=-Math.PI/2;ring.position.y=.03;g.add(ring);rings.push(ring);
+ g.traverse(o=>o.userData.cid=c.id);c.g=g;S.add(g);
+ const lab=document.createElement('div');lab.className='lab'+(c.ai?' ai':'');stage.appendChild(lab);c.lab=lab;
+ const bub=document.createElement('div');bub.className='bub'+(c.ai?' ai':'');bub.style.display='none';stage.appendChild(bub);c.bub=bub;c.bubT=0}
+function bubble(c,t,ai){c.bub.textContent=t;c.bub.classList.toggle('ai',!!ai);c.bub.style.display='block';c.bubT=performance.now()+(ai?7000:3500)}
+
+// ---------- view controls ----------
+let drag=null;const pts=new Map();
+stage.addEventListener('pointerdown',e=>{if(e.target.closest('button,#start'))return;stage.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});drag={x:e.clientX,y:e.clientY,moved:0,d0:null,z0:zoom}});
+stage.addEventListener('pointermove',e=>{if(!drag||!pts.has(e.pointerId))return;const p=pts.get(e.pointerId);const dx=e.clientX-p.x,dy=e.clientY-p.y;p.x=e.clientX;p.y=e.clientY;
+ if(pts.size===2){const [a,b]=[...pts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);if(!drag.d0)drag.d0=d;zoom=clamp(drag.z0*drag.d0/d,6,32);drag.moved=99;placeCam();return}
+ drag.moved+=Math.abs(dx)+Math.abs(dy);const s=2*zoom/stage.clientHeight;const r=new THREE.Vector3(1,0,-1).normalize(),f=new THREE.Vector3(-1,0,-1).normalize();
+ tgt.addScaledVector(r,-dx*s).addScaledVector(f,dy*s*1.73);tgt.x=clamp(tgt.x,-22,22);tgt.z=clamp(tgt.z,-22,22);placeCam()});
+const up=e=>{if(!drag)return;pts.delete(e.pointerId);if(!pts.size){if(drag.moved<8)tap(e);drag=null}};
+stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',e=>{pts.delete(e.pointerId);if(!pts.size)drag=null});
+stage.addEventListener('wheel',e=>{e.preventDefault();zoom=clamp(zoom*(e.deltaY>0?1.1:.9),6,32);placeCam()},{passive:false});
+$('zin').onclick=()=>{zoom=clamp(zoom*.85,6,32);placeCam()};$('zout').onclick=()=>{zoom=clamp(zoom*1.18,6,32);placeCam()};
+const ray=new THREE.Raycaster();
+function tap(e){const r=stage.getBoundingClientRect();ray.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:-(e.clientY-r.top)/r.height*2+1},cam);
+ const hit=ray.intersectObjects(CAST.map(c=>c.g),true)[0];setSel(hit?hit.object.userData.cid:null)}
+function setSel(id){G.sel=id;G.filter=id||'all';document.querySelectorAll('.flt button').forEach(b=>b.classList.toggle('on',b.dataset.f===G.filter));
+ $('who').textContent=id?'Showing '+C[id].name+'’s story · tap the ground to clear':'';CAST.forEach((c,i)=>{rings[i].material.opacity=c.id===id?1:c.ai?.95:0;if(c.id===id&&!c.ai)rings[i].material.color.set(0xffffff)});relog()}
+document.querySelectorAll('.flt button').forEach(b=>b.onclick=()=>{G.sel=null;G.filter=b.dataset.f;$('who').textContent='';document.querySelectorAll('.flt button').forEach(x=>x.classList.toggle('on',x===b));CAST.forEach((c,i)=>rings[i].material.opacity=c.ai?.95:0);relog()});
+document.querySelectorAll('.spd button').forEach(b=>b.onclick=()=>{G.speed=+b.dataset.s;document.querySelectorAll('.spd button').forEach(x=>x.classList.toggle('on',x===b))});
+
+// ---------- main loop ----------
+const v3=new THREE.Vector3();let last=performance.now(),running=false;
+function sky(){const h=hour();const d=clamp(Math.sin((h-6)/12*Math.PI),0,1);const night=new THREE.Color(0x1d2740),dayc=new THREE.Color(0xa9c7d8);S.background=night.clone().lerp(dayc,Math.min(1,d*1.6));
+ amb.intensity=.25+.5*d;sun.intensity=.15+.85*d;for(const w of lamps)w.material.emissiveIntensity=d<.25?.9:0}
+function frame(now){const dt=Math.min(.1,(now-last)/1000);last=now;
+ if(running&&G.speed){G.acc+=dt*2*G.speed;let n=0;while(G.acc>=1&&n<240){G.acc--;minute();n++}if(n>=240)G.acc=0;
+  const gm=dt*2*G.speed;for(const c of CAST){if(!c.path.length)continue;let step=speedOf(c)*gm;while(step>0&&c.path.length){const p=c.path[0];const dx=p.x-c.x,dz=p.z-c.z,L=Math.hypot(dx,dz);
+   c.face=Math.atan2(dx,dz);if(L<=step){c.x=p.x;c.z=p.z;step-=L;c.path.shift();if(!c.path.length&&c.dest){c.place=c.dest;c.dest=null}}else{c.x+=dx/L*step;c.z+=dz/L*step;step=0}}}}
+ sky();$('clock').textContent='Day '+day()+' · '+hh(G.min);
+ const W=stage.clientWidth,H=stage.clientHeight;
+ for(const c of CAST){const walking=c.path.length&&running&&G.speed;c.g.position.set(c.x,walking?Math.abs(Math.sin(now/120))*.08:0,c.z);
+  let d=c.face-c.g.rotation.y;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;c.g.rotation.y+=d*Math.min(1,dt*10);c.g.scale.y=c.sleeping?.25:1;c.g.visible=!(c.sleeping&&PLACES[c.place]&&PLACES[c.place].w);
+  v3.set(c.x,2.05,c.z).project(cam);const sx=(v3.x+1)/2*W,sy=(1-v3.y)/2*H;const vis=c.g.visible&&sx>-50&&sx<W+50&&sy>-20&&sy<H+40;
+  c.lab.style.display=vis?'flex':'none';if(vis){c.lab.style.transform='translate('+sx+'px,'+sy+'px) translate(-50%,-100%)';const e=topEmo(c);
+   const key=c.name+(e||'')+(e?lvl(c.emo[e].v):'')+(c.aiBusy?'t':'')+(G.sel===c.id?'s':'');if(c.lab.dataset.k!==key){c.lab.dataset.k=key;c.lab.innerHTML=(c.ai?'★ ':'')+c.name+(c.aiBusy?' …':'')+(e?'<i style="background:'+ECOL[e]+'">'+e+' '+lvl(c.emo[e].v)+'</i>':'');c.lab.classList.toggle('sel',G.sel===c.id)}
+   c.lab.classList.toggle('dim',!!G.sel&&G.sel!==c.id)}
+  if(c.bub.style.display==='block'){if(now>c.bubT||!vis)c.bub.style.display='none';else c.bub.style.transform='translate('+sx+'px,'+(sy-24)+'px) translate(-50%,-100%)'}}
+ R.render(S,cam);requestAnimationFrame(frame)}
+new ResizeObserver(placeCam).observe(stage);placeCam();requestAnimationFrame(frame);
+
+// ---------- start ----------
+async function start(withAI){$('start').style.display='none';running=true;
+ log('<b>Wrenford, day 1.</b> Ten people wake up. ★ Aldric and ★ Mira are played by Claude; the others follow simple rules. Their seeds: a grudge (Brann and Aldric), a debt (Tobin owes Mira 8 silver, due day 4), two suitors for Lise (Corin, Brann), a stall that loses money, a poor box that grows lighter, and an old man who knows a face.',{imp:3});
+ if(!withAI){AI.state='off (rules only)';aiStatus();return}
+ AI.state='connecting…';aiStatus();
+ try{AI.sample=window.claude&&window.claude.use?await window.claude.use('sample'):null}catch(e){AI.sample=null}
+ if(!AI.sample){AI.state='not available here — rules only';aiStatus();log('AI is not available in this view, so Aldric and Mira run on rules only. Open the page on claude.ai to use AI.',{imp:2,ai:true});return}
+ AI.on=true;aiStatus();think(C.aldric,'The day begins. You wake up in the watch house.');think(C.mira,'The day begins. You open the Tilted Cup.')}
+$('go').onclick=()=>start(true);$('goNo').onclick=()=>start(false);
+window.__G={G,C,CAST,minute,FX,AI,applyPlan,think};
+}
+</script>
+</body>
+</html>
