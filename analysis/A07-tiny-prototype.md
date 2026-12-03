@@ -215,7 +215,7 @@ save/load. Those belong to the Chapter 1 demo.
 ### 5.5 Questions for the owner
 
 1. ~~**Choice 1:** web page (1A), Godot (1B), or text only (1C)?~~ **Answered: web page** (see §6).
-1b. ~~**Choice 5:** which 45-degree view?~~ **Answered: isometric (5A).** **Answered: simple 3D shapes (5Y).**
+1b. ~~**Choice 5:** which 45-degree view?~~ **Answered: isometric (5A).** **Answered: simple 3D shapes (5Y), for this prototype only.**
 2. **Choice 2:** rules first and AI later (2C), or AI from the start (2B)?
 3. **Choice 3:** watch and poke (3B), or another option?
 4. **Personality traits:** may Claude write simple **prototype-only** rules for about 10 personality traits?
@@ -232,6 +232,6 @@ save/load. Those belong to the Chapter 1 demo.
 | 1 | **Choice 1: a web page** (1A) | 2026-12-03 |
 | 2 | The prototype should **also test the map**, with a **45-degree view**, so the **front and back** of characters can be seen. Details are Choice 5 | 2026-12-03 |
 | 3 | **Choice 5: the isometric (diamond) view** (5A) | 2026-12-03 |
-| 4 | **Choice 5: simple 3D shapes** (5Y), seen through a fixed isometric camera | 2026-12-03 |
+| 4 | **Choice 5: simple 3D shapes** (5Y), seen through a fixed isometric camera. **Only for this tiny prototype.** It does not decide how the final game is drawn; that stays open ([PLAN.md §7](../PLAN.md): 2.5D, style TBD) | 2026-12-03 |
 
 ## 7. Changes made to the plan documents (filled in when Final)
