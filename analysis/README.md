@@ -31,7 +31,7 @@ WARFARE.md, ITEMS.md) hold only the **agreed design**.
 | A04 | [Performance of event checks](A04-event-check-performance.md) | 2026-11-27 | Final | EVENTS.md §5.7, AI_CHARACTERS.md §2.3 |
 | A05 | [Storing faded memories: mark, don't delete](A05-memory-storage.md) | 2026-11-27 | **Draft** | — |
 | A06 | [The size of the town, and how long walking takes](A06-town-size-and-walking.md) | 2026-11-27 | **Draft** | — |
-| A07 | [A tiny prototype: 10 characters reacting to each other](A07-tiny-prototype.md) | 2026-12-03 | **Draft** | — |
+| A07 | [A tiny prototype: 10 characters reacting to each other](A07-tiny-prototype.md) | 2026-12-03 | Final | PLAN.md §8, §9; CLAUDE.md |
 
 ## Template for a new report
 

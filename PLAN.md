@@ -292,6 +292,20 @@ Items have their own design document: [ITEMS.md](ITEMS.md) (**design in progress
 Built step by step. Each milestone should end with something you can run and play.
 The order and scope are **TBD**.
 
+### Phase 0: Tiny prototype (decided 2026-12-03, [analysis/A07](analysis/A07-tiny-prototype.md))
+
+A very small test, made to learn from and then thrown away. **10 characters** in one tiny village (Wrenford),
+seen from an **isometric view** with simple 3D shapes, as a **web page**. **2 characters are AI-played** from the
+start; the others run on rules. All 69 traits mentioned so far are used, with **prototype-only** rules. The owner
+**watches and pokes**. Code: [prototype/](prototype/).
+
+| # | Step | Focus |
+|---|------|-------|
+| P1 | Village and minds | The village, the 10 characters, rules, AI plans for 2 characters, story log, speed buttons |
+| P2 | Reading minds | Character cards and the relationship web |
+| P3 | Poking | Buttons to start stimuli: insult, rumour, food runs out, invasion news |
+| P4 | Voices | Short spoken lines from the AI characters |
+
 ### Phase 1: Chapter 1 demo (one county, enemy invasion)
 
 | # | Milestone | Focus |
@@ -329,6 +343,8 @@ The order and scope are **TBD**.
 - The draft war system (`scripts/systems/war_system.gd`) moves abstract armies between provinces. It may
   later serve realm-scale war, but it does **not** fit the real-time, individual-soldier battle
   planned for Chapter 1, which will be new code (see [WARFARE.md §6](WARFARE.md)).
+- **A tiny prototype is being built** (Phase 0, [analysis/A07](analysis/A07-tiny-prototype.md)) to test the
+  core idea: characters made of traits, emotions, opinions and memories, with 2 of them played by AI.
 - The full trait and relationship systems, the player character, dialogue and the AI-character layer have not
   been started.
 

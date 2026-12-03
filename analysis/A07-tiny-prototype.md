@@ -1,7 +1,7 @@
 # A07 — A tiny prototype: 10 characters reacting to each other
 
-> **Status:** Draft
-> **Date:** 2026-12-03 (updated 2026-12-03: the owner's answers so far are in §6)
+> **Status:** Final
+> **Date:** 2026-12-03 (Final 2026-12-03: the owner approved the plan)
 > **Asked by the owner:** "I would like to build a small, very small scale prototype. For example, a demo which has
 > 10 characters, and I would like to see how they react to each other, to verify (验证) the idea of this project."
 > **Related plan documents:** [PLAN.md §6.2, §6.3, §7](../PLAN.md), [TRAITS.md](../TRAITS.md),
@@ -421,7 +421,9 @@ we can see **two AI characters dealing with each other** too ([AI_CHARACTERS.md 
 
 ## 6. The owner's decision (filled in when Final)
 
-**Answers so far (the report is still a Draft):**
+**The owner approved A07 on 2026-12-03** and asked Claude to start step **P1**.
+
+The owner's answers:
 
 | # | Answer | Date |
 |---|---|---|
@@ -438,3 +440,10 @@ we can see **two AI characters dealing with each other** too ([AI_CHARACTERS.md 
 | 11 | **2 AI-played characters** (§5.9) | 2026-12-03 |
 
 ## 7. Changes made to the plan documents (filled in when Final)
+
+- [PLAN.md §8](../PLAN.md): a new **Phase 0: tiny prototype** before Phase 1, with a link to this report.
+- [PLAN.md §9](../PLAN.md): current status mentions the prototype.
+- [CLAUDE.md](../CLAUDE.md): the `prototype/` folder is listed (prototype code is kept in the repository, apart
+  from the plan documents).
+- **Not changed:** [TRAITS.md](../TRAITS.md). The trait rules in §5.8 are **prototype only**; they go into
+  TRAITS.md only if the owner agrees later.

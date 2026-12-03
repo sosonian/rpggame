@@ -2,8 +2,8 @@
 
 This repository holds the **planning documents** for a game called *Crowns of Ashvale*. This is **only a
 working title and will be changed later**: a book has almost the same name (PLAN.md open question 12).
-It will be made in Godot 4 with GDScript. The project is in the **planning stage**: only the design documents
-are tracked here. Draft code exists on the owner's laptop but is not in this repository.
+It will be made in Godot 4 with GDScript. The project is in the **planning stage**: the design documents
+are tracked here, plus a throwaway **web prototype** in `prototype/` (approved in analysis A07). Draft code exists on the owner's laptop but is not in this repository.
 
 ## The game in one paragraph
 You play one person in an original medieval-fantasy world, starting as a commoner or low officer and rising
@@ -28,6 +28,7 @@ demo**: a frontier town in one county, facing an enemy invasion.
 | [MAP.md](MAP.md) | Maps and places: the Chapter 1 frontier town, its places and surroundings (started) |
 | [MEMORIES.md](MEMORIES.md) | The memory (information storage) system: what is stored, forgetting, the memory inventory |
 | [analysis/](analysis/README.md) | **Analysis reports**, one per piece of analysis work, with an index and a template |
+| [prototype/](prototype/README.md) | **The tiny prototype** (web page) from [analysis/A07](analysis/A07-tiny-prototype.md). Throwaway test code, not game code |
 
 Each design document starts with a **"Decisions so far"** table and ends with **open questions**.
 
