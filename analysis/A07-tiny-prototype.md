@@ -219,7 +219,8 @@ save/load. Those belong to the Chapter 1 demo.
 1. ~~**Choice 1:** web page (1A), Godot (1B), or text only (1C)?~~ **Answered: web page** (see §6).
 1b. ~~**Choice 5:** which 45-degree view?~~ **Answered: isometric (5A).** **Answered: simple 3D shapes (5Y), for this prototype only.**
 2. ~~**Choice 2:** rules first and AI later (2C), or AI from the start (2B)?~~ **Answered: AI from the start (2B).**
-2b. All 10 characters AI-played, or only some (§5.6)?
+2b. ~~All 10 characters AI-played, or only some (§5.6)?~~ **Answered: only 1 or 2.** (Proposal: 2, so the two
+    AI characters can also meet and deal with each other, [AI_CHARACTERS.md §5.5](../AI_CHARACTERS.md).)
 3. **Choice 3:** watch and poke (3B), or another option?
 4. **Personality traits:** may Claude write simple **prototype-only** rules for about 10 personality traits?
    Or do you want to define some of them first?
@@ -275,5 +276,6 @@ The steps in §5.3 change (proposal):
 | 3 | **Choice 5: the isometric (diamond) view** (5A) | 2026-12-03 |
 | 4 | **Choice 5: simple 3D shapes** (5Y), seen through a fixed isometric camera. **Only for this tiny prototype.** It does not decide how the final game is drawn; that stays open ([PLAN.md §7](../PLAN.md): 2.5D, style TBD) | 2026-12-03 |
 | 5 | **Choice 2: AI from the start** (2B). Reason: AI playing important characters is the core of the game, the most important part to test | 2026-12-03 |
+| 6 | **Only 1 or 2 of the 10 characters are AI-played**; the others run on rules only. This is enough to verify the concept | 2026-12-03 |
 
 ## 7. Changes made to the plan documents (filled in when Final)
