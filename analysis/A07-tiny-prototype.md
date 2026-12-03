@@ -1,7 +1,7 @@
 # A07 — A tiny prototype: 10 characters reacting to each other
 
 > **Status:** Draft
-> **Date:** 2026-12-03 (updated 2026-12-03: the owner chose the web page and asked to test a 45-degree map)
+> **Date:** 2026-12-03 (updated 2026-12-03: the owner's answers so far are in §6)
 > **Asked by the owner:** "I would like to build a small, very small scale prototype. For example, a demo which has
 > 10 characters, and I would like to see how they react to each other, to verify (验证) the idea of this project."
 > **Related plan documents:** [PLAN.md §6.2, §6.3, §7](../PLAN.md), [TRAITS.md](../TRAITS.md),
@@ -158,6 +158,8 @@ It is lighter to run, but with 10 characters that does not matter.
 **1A Web page + 2C rules first, then AI + 3B watch and poke + 4B speed buttons + 5Y simple 3D with a
 45° camera that can switch between 5A and 5B.**
 
+> **Changed by the owner's answers (§6):** isometric view only (5A) and **AI from the start (2B)**. See §5.6.
+
 With 5Y, the owner can try both 45-degree views on the same village, and turn the camera, before deciding the look
 of the final game.
 
@@ -216,12 +218,51 @@ save/load. Those belong to the Chapter 1 demo.
 
 1. ~~**Choice 1:** web page (1A), Godot (1B), or text only (1C)?~~ **Answered: web page** (see §6).
 1b. ~~**Choice 5:** which 45-degree view?~~ **Answered: isometric (5A).** **Answered: simple 3D shapes (5Y), for this prototype only.**
-2. **Choice 2:** rules first and AI later (2C), or AI from the start (2B)?
+2. ~~**Choice 2:** rules first and AI later (2C), or AI from the start (2B)?~~ **Answered: AI from the start (2B).**
+2b. All 10 characters AI-played, or only some (§5.6)?
 3. **Choice 3:** watch and poke (3B), or another option?
 4. **Personality traits:** may Claude write simple **prototype-only** rules for about 10 personality traits?
    Or do you want to define some of them first?
 5. **The cast:** should Claude invent the 10 characters and their starting tensions, or do you want to give
    some of them yourself?
+
+### 5.6 AI from the start (added 2026-12-03, after the owner chose 2B)
+
+The owner chose **AI from the start**, because AI playing the important characters is **the most important part of
+this game**. So the prototype must test it from the first version.
+
+How it works in the web page (facts about the platform):
+- The page **asks Claude directly** (the artifact `sample` capability). **No API key** is stored anywhere.
+- The **first AI call asks you for permission** (consent). It uses **your own Claude usage**.
+- Too many calls in a short time can be **slowed down** (rate limited). The page must then wait, not retry again
+  and again.
+- Each AI call takes **a few seconds**. The design already allows this: the AI writes a **plan** (2–5 actions), and
+  the **rules carry it out** in real time ([AI_CHARACTERS.md §5.3](../AI_CHARACTERS.md)).
+
+What stays the same as the design (proposal):
+- **The AI proposes, the rules decide** ([AI_CHARACTERS.md §4.2](../AI_CHARACTERS.md)). The AI chooses only from
+  the prototype's ~12 actions, and the rules check each one.
+- **The rules still run everything else:** walking, daily routines, emotions rising and fading, memories fading,
+  who notices.
+- **Without AI it still runs** (e.g. no permission given, or slowed down): those characters fall back to simple
+  rules for a while. The story log shows when this happens.
+- **When the AI thinks** (the triggers in [AI_CHARACTERS.md §5.4](../AI_CHARACTERS.md)): its plan is finished or
+  failed, something important happens to it or near it, or a regular review.
+
+The steps in §5.3 change (proposal):
+
+| Step | What is built | What it tests |
+|---|---|---|
+| **P1** | The isometric village with 3D shapes, the 10 characters, the rules (routines, emotions, opinions, memories, who notices), **AI plans for the AI-played characters**, the story log, speed buttons | Does the AI make believable plans from traits, emotions and memories? Do the rules carry them out? Can we see why? |
+| **P2** | Character cards (including the AI's current plan and its reason) and the relationship web | Can you read a character's mind easily? |
+| **P3** | Poke buttons | Do AI and rule reactions match the traits? |
+| **P4** | Short spoken lines in each AI character's own voice, shown above their heads when they talk | Do the AI characters feel alive? |
+
+**A new question:** are **all 10** characters AI-played, or only some?
+- **All 10:** the most AI interaction, but about 10× more calls, so more waiting and more usage.
+- **Some (e.g. 4 AI-played, 6 rules only):** the same mix as the real game (story characters with AI, background
+  characters with rules, [PLAN.md §6.3](../PLAN.md)). Fewer calls. It also tests whether you can **feel the
+  difference** between AI and rule characters. (Claude's recommendation.)
 
 ## 6. The owner's decision (filled in when Final)
 
@@ -233,5 +274,6 @@ save/load. Those belong to the Chapter 1 demo.
 | 2 | The prototype should **also test the map**, with a **45-degree view**, so the **front and back** of characters can be seen. Details are Choice 5 | 2026-12-03 |
 | 3 | **Choice 5: the isometric (diamond) view** (5A) | 2026-12-03 |
 | 4 | **Choice 5: simple 3D shapes** (5Y), seen through a fixed isometric camera. **Only for this tiny prototype.** It does not decide how the final game is drawn; that stays open ([PLAN.md §7](../PLAN.md): 2.5D, style TBD) | 2026-12-03 |
+| 5 | **Choice 2: AI from the start** (2B). Reason: AI playing important characters is the core of the game, the most important part to test | 2026-12-03 |
 
 ## 7. Changes made to the plan documents (filled in when Final)
