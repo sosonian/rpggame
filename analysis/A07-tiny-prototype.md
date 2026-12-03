@@ -1,7 +1,7 @@
 # A07 — A tiny prototype: 10 characters reacting to each other
 
 > **Status:** Draft
-> **Date:** 2026-12-03
+> **Date:** 2026-12-03 (updated 2026-12-03: the owner chose the web page and asked to test a 45-degree map)
 > **Asked by the owner:** "I would like to build a small, very small scale prototype. For example, a demo which has
 > 10 characters, and I would like to see how they react to each other, to verify (验证) the idea of this project."
 > **Related plan documents:** [PLAN.md §6.2, §6.3, §7](../PLAN.md), [TRAITS.md](../TRAITS.md),
@@ -44,7 +44,7 @@ systems.
 
 ## 3. Options
 
-There are four choices to make.
+There are five choices to make. Choice 5 was added after the owner asked the prototype to **test the map too**.
 
 ### Choice 1: Where to build it
 
@@ -77,6 +77,29 @@ There are four choices to make.
 | **4A. Real game speed** | 10 game minutes = 5 real seconds. One game day ≈ 12 real minutes |
 | **4B. Speed buttons** | Pause, ×1 (real game speed), ×10, ×60. A few game days can be watched in a few minutes |
 
+### Choice 5: The 45-degree map (added 2026-12-03)
+
+The owner wants a **45-degree map**, so that we can see the **front and the back** of a character. The prototype
+should also test this view. It is a first step towards the 2.5D look of the final game
+([PLAN.md §7](../PLAN.md): "the final game is 2.5D, style TBD").
+
+"45 degrees" can mean two different camera angles:
+
+| Option | What it is | Games that look like this |
+|---|---|---|
+| **5A. Isometric (diamond) view** | The camera is turned 45° around the map **and** looks down at an angle. The ground squares look like **diamonds**. Streets run diagonally across the screen | Age of Empires II, Diablo II, Ragnarok Online |
+| **5B. Tilted top-down view** (also called "three-quarter view") | The camera looks **straight north**, tilted down about 45°. The ground squares stay **squares**. You see the roofs and the **front walls** of houses | Stardew Valley, the old 2D Zelda games, Pokémon |
+
+And there are two ways to draw it:
+
+| Option | What it is |
+|---|---|
+| **5X. 2D pictures (sprites)** | Each character is a flat picture. To show front and back, each character needs **a picture for each facing direction**: 4 directions (front, back, left, right) or 8 |
+| **5Y. Simple 3D** | The village and the characters are very simple 3D shapes (low-poly, i.e. made of few flat faces), shown by a fixed 45° camera. The front and the back show **by themselves**, from any direction. The camera can also be **turned** |
+
+**Can a web page do this? Yes.** Both views and both ways of drawing work in a normal browser, also on a phone.
+For 5Y, a free, well-known 3D library for the web (three.js) is used.
+
 ## 4. Analysis (good and bad of each option)
 
 **Choice 1: where to build it**
@@ -108,9 +131,24 @@ try ideas and change them.
 
 **Choice 4: speed.** Only 4B is practical: at real game speed, one day takes 12 minutes to watch.
 
+**Choice 5: the map view**
+
+| | Good | Bad |
+|---|---|---|
+| **5A. Isometric** | Classic look for strategy and life games. Good for seeing many people at once, and later for battles | Moving with keys or clicking feels a little strange at first, because "up" on the screen is diagonal. Walls hide characters behind them, so the game must make walls see-through |
+| **5B. Tilted top-down** | Easy to read: up is north. Buildings show their fronts. Very good for town life and talking | Less depth. The backs of buildings are never seen. Large battles look flatter |
+| **5X. 2D sprites** | Looks like a classic 2D game. Very light to run | **Needs art:** every character needs 4–8 pictures, plus walking frames. In the prototype these would be simple drawn shapes (e.g. a face on the front, hair on the back) |
+| **5Y. Simple 3D** | Front and back show **for free**. One model fits all directions. The camera angle can be tried and changed in seconds, so **both 5A and 5B can be tested with the same prototype**. Close to how Godot makes 2.5D games | A bit more work to set up. Simple shapes look like toys, not like the final art. A little heavier on old phones |
+
+**Note:** Godot also supports both ways. So what we learn about the view carries over, even though the code does not.
+
 ## 5. Recommendation (proposal)
 
-**1A Web page + 2C rules first, then AI + 3B watch and poke + 4B speed buttons.**
+**1A Web page + 2C rules first, then AI + 3B watch and poke + 4B speed buttons + 5Y simple 3D with a
+45° camera that can switch between 5A and 5B.**
+
+With 5Y, the owner can try both 45-degree views on the same village, and turn the camera, before deciding the look
+of the final game.
 
 ### 5.1 What is inside (proposal)
 
@@ -165,7 +203,9 @@ save/load. Those belong to the Chapter 1 demo.
 
 ### 5.5 Questions for the owner
 
-1. **Choice 1:** web page (1A), Godot (1B), or text only (1C)?
+1. ~~**Choice 1:** web page (1A), Godot (1B), or text only (1C)?~~ **Answered: web page** (see §6).
+1b. **Choice 5:** which 45-degree view (5A isometric, 5B tilted top-down, or try both), and 2D sprites (5X) or
+    simple 3D (5Y)?
 2. **Choice 2:** rules first and AI later (2C), or AI from the start (2B)?
 3. **Choice 3:** watch and poke (3B), or another option?
 4. **Personality traits:** may Claude write simple **prototype-only** rules for about 10 personality traits?
@@ -174,5 +214,12 @@ save/load. Those belong to the Chapter 1 demo.
    some of them yourself?
 
 ## 6. The owner's decision (filled in when Final)
+
+**Answers so far (the report is still a Draft):**
+
+| # | Answer | Date |
+|---|---|---|
+| 1 | **Choice 1: a web page** (1A) | 2026-12-03 |
+| 2 | The prototype should **also test the map**, with a **45-degree view**, so the **front and back** of characters can be seen. Details are Choice 5 | 2026-12-03 |
 
 ## 7. Changes made to the plan documents (filled in when Final)
