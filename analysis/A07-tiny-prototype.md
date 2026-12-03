@@ -219,13 +219,11 @@ save/load. Those belong to the Chapter 1 demo.
 1. ~~**Choice 1:** web page (1A), Godot (1B), or text only (1C)?~~ **Answered: web page** (see §6).
 1b. ~~**Choice 5:** which 45-degree view?~~ **Answered: isometric (5A).** **Answered: simple 3D shapes (5Y), for this prototype only.**
 2. ~~**Choice 2:** rules first and AI later (2C), or AI from the start (2B)?~~ **Answered: AI from the start (2B).**
-2b. ~~All 10 characters AI-played, or only some (§5.6)?~~ **Answered: only 1 or 2.** (Proposal: 2, so the two
-    AI characters can also meet and deal with each other, [AI_CHARACTERS.md §5.5](../AI_CHARACTERS.md).)
+2b. ~~All 10 characters AI-played, or only some (§5.6)?~~ **Answered: 2** (§5.9).
 3. ~~**Choice 3:** watch and poke (3B), or another option?~~ **Answered: watch and poke (3B).**
 4. ~~**Personality traits:** may Claude write simple **prototype-only** rules for about 10 personality traits?~~
    **Answered: yes, try it. Use all 69 traits** (§5.7).
-5. **The cast:** should Claude invent the 10 characters and their starting tensions, or do you want to give
-   some of them yourself?
+5. ~~**The cast:** should Claude invent the 10 characters?~~ **Answered: Claude invents them** (§5.9).
 
 ### 5.6 AI from the start (added 2026-12-03, after the owner chose 2B)
 
@@ -300,7 +298,126 @@ The steps in §5.3 change (proposal):
 - Bad: much more to build and to check. When something strange happens, it is **harder to see which trait caused
   it**. So the story log and the character cards must always show **which traits changed a chance**.
 
-The rule for each of the 50 candidates is written in a table for the owner to check before building (next step).
+The rule for each of the 50 candidates is in §5.8, for the owner to check before building.
+
+### 5.8 Rules for the 50 candidate traits (proposal, prototype only)
+
+"Chance" means the chance that a character chooses an action or gets an emotion. **+** = more chance, **−** = less.
+Each rule is short on purpose. The owner can change any of them.
+
+**Personality (23)**
+
+| Trait | Prototype rule |
+|---|---|
+| **Brave** | Afraid: − and lower level. Stands up in a quarrel: + |
+| **Craven** | Afraid: + and higher level. Gives in, avoids, flees: + |
+| **Honest** | Lies: rare. His gossip is believed more |
+| **Deceitful** | Lies and false rumours: +. Hides his emotions and true traits better |
+| **Ambitious** | Wants rank or wealth: starts ideas more often. Jealous of people above him: + |
+| **Content** | Starts fewer ideas. Jealous: −. Comforted more easily |
+| **Kind** | Help, comfort: +. Sad when he sees someone hurt |
+| **Cruel** | Insult, mock: +. Ashamed after hurting someone: − |
+| **Generous** | Gift, help with money: +. Joyful when giving |
+| **Greedy** | Wants money: haggles, asks for debts, cheats a little. Jealous of the rich: + |
+| **Diligent** | Works longer. Joyful after a good day's work |
+| **Lazy** | Works shorter, rests and drinks more |
+| **Zealous** | Prays often. Lower opinion of Cynical and Fey-touched people |
+| **Cynical** | Little faith (opposite of Zealous). Rarely prays. Mocks the priest |
+| **Paranoid** | Believes bad rumours easily. Watches people. Afraid of strangers: + |
+| **Trusting** | Believes what he is told, even lies. Easily cheated |
+| **Gregarious** | Chats much more. Sad when alone for long |
+| **Shy** | Chats less. Ashamed more easily. Prefers 1 friend to a crowd |
+| **Vengeful** | Angry lasts longer. Starts a revenge idea after an insult: + |
+| **Cautious** | Thinks before acting: fewer quarrels, fewer risky ideas. Afraid: a little + |
+| **Patient** | Angry rises more slowly. Waits for the right moment |
+| **Fair** | Takes the side of whoever is right in a quarrel. Lower opinion of cheats |
+| **Proud** | Stronger Joyful at his own success. Ashamed and Angry: + when insulted. Slow to forgive (TRAITS.md decision 13) |
+
+**Education (5)**
+
+| Trait | Prototype rule |
+|---|---|
+| **Strategist** | Plans further ahead: his ideas have more steps. Others ask him what to do in danger |
+| **Schemer** | Gossip and false rumours work better; better at getting what he wants by talk |
+| **Administrator** | Keeps accounts: notices missing money or goods |
+| **Diplomat** | Calms quarrels: other people's Angry goes down when he talks |
+| **Scholar** | Others ask him for advice. Can read letters and books |
+
+**Lifestyle (7)**
+
+| Trait | Prototype rule |
+|---|---|
+| **Blademaster** | Respected by fighters. Others are Afraid to quarrel with him |
+| **Hunter** | Goes out to hunt by day. Hawk Eye-like sense for animals. Brings meat to sell |
+| **Commander** | Gives orders well: others obey him more |
+| **Duelist** | Likes to challenge. A quarrel may become a challenge to fight (no real fight in the prototype: the other side gives in or refuses) |
+| **Mystic** | Goes to quiet places, "sees signs". Others call her strange: first opinion − for Zealous people |
+| **Brawler** | Quarrels turn rough more often. Others are Afraid of him |
+| **Blacksmith** | Works at the smithy. Hot more often (forge) |
+
+**Body and health (8)**
+
+| Trait | Prototype rule |
+|---|---|
+| **Wounded** | Tired faster. In Pain-like: Angry a little + |
+| **Maimed** | Cannot do hard work. Sad: a little + |
+| **Scarred** | Others see him as tough: some fear, some respect |
+| **Ill** | Tired and Cold faster. May get better or worse (prototype: gets better slowly) |
+| **Strong** | Works harder, tires slower. Wins pushing in a brawl |
+| **Comely** | Better first opinion from others. Draws attention: Jealous of her: + |
+| **Quick** | Walks faster. Gets away from trouble |
+| **Sickly** | Ill more easily. Tired faster |
+
+**Fame and infamy (7)**
+
+| Trait | Prototype rule |
+|---|---|
+| **Hero of a battle** | People admire him: first opinion +. Gossip about his deeds |
+| **Dragonslayer** | A famous claim: some believe it (+), Cynical people mock it |
+| **Kinslayer** | People whisper about him: first opinion −, Zealous people avoid him |
+| **Oathbreaker** | Not trusted: opinion −, especially from soldiers |
+| **Bandit-born** | Hidden past (a secret): if found out, opinion − and Paranoid people avoid him |
+| **Fey-touched** | Strange luck, strange words: Zealous and Paranoid people are Afraid of her; Mystics like her |
+| **Swindler** | Cheats in trade: + chance to cheat; if caught, Ashamed and opinion − from the victim |
+
+### 5.9 The cast: 10 characters (proposal)
+
+**The place:** **Wrenford**, a small frontier village of the county. News of soldiers across the border is just
+starting. About 6 places: **the Tilted Cup** (inn), the **well**, the **market stall**, the **smithy**, the
+**chapel**, the **homes**, and the **forest edge** outside the village.
+
+Each character has **4–8 lasting traits**. Together they use **all 58 lasting traits**: the 50 candidates and
+the 8 senses and mind traits. The 11 emotions and body status come and go during play.
+⭐ = **AI-played**. Ages are at the start.
+
+| # | Name | Who | Traits | Intent |
+|---|---|---|---|---|
+| 1 | ⭐ **Aldric Vane** (M, 38) | Sergeant of the village watch | Brave, Proud, Ambitious, Commander, Blademaster, Hero of a battle, Scarred, Hawk Eye | Be named **captain** when the lord's soldiers come |
+| 2 | ⭐ **Mira Holt** (F, 34) | Widow, keeper of the Tilted Cup | Greedy, Diligent, Gregarious, Schemer, Comely, Observant, Fox Ear | Get rich: **take over the market stall** too |
+| 3 | **Tobin Ashby** (M, 47) | Blacksmith | Blacksmith, Strong, Honest, Content, Patient, Hard of Hearing | **Pay his debt** and keep his daughter safe |
+| 4 | **Lise Ashby** (F, 19) | Tobin's daughter | Kind, Shy, Trusting, Mystic, Fey-touched, Good Memory | **Learn healing** and see the world |
+| 5 | **Corin Reeve** (M, 23) | Hunter | Hunter, Quick, Deceitful, Swindler, Lazy, Cynical, Bandit-born (secret) | **Marry Lise**; keep his past hidden |
+| 6 | **Brann Cole** (M, 29) | Farmhand | Brawler, Duelist, Cruel, Vengeful, Oathbreaker, Wounded | **Revenge on Aldric** |
+| 7 | **Father Osric** (M, 61) | Village priest | Zealous, Scholar, Fair, Generous, Sickly, Poor Sight | **Find who steals** from the poor box |
+| 8 | **Hedda Marsh** (F, 52) | Keeps the market stall | Paranoid, Cautious, Craven, Administrator, Oblivious | **Keep her stall**; catch the thief she believes exists |
+| 9 | **Old Wat** (M, 68) | Old drunk, once a soldier | Dragonslayer, Kinslayer, Maimed, Ill, Gregarious, Forgetful | **Be believed**, and drink for free |
+| 10 | **Elsbeth Grey** (F, 41) | The village reeve (headwoman) | Strategist, Diplomat, Ambitious, Cautious, Observant | **Lead the village** in the coming danger, trusted by the lord |
+
+**Starting tensions (seeds):**
+1. **Brann and Aldric:** two years ago Aldric reported Brann as a **deserter** (Oathbreaker). Brann has hated him
+   since.
+2. **Tobin owes Mira 8 silver**, due in 3 days. Greedy Mira wants it; Honest Tobin is ashamed he can't pay yet.
+3. **Lise:** Corin courts her. Her father distrusts Corin. Brann also wants her, so **Jealous** may come.
+4. **Aldric likes Mira.** Mira (Schemer) wants him to bring the watch to drink at her inn.
+5. **Hedda believes someone steals from her stall.** In fact Corin (Swindler) cheats her a little now and then.
+6. **The poor box is short of coins.** Osric wants to know who. (Corin? Wat? Nobody? The rules decide.)
+7. **Aldric and Elsbeth** both want to lead the village when the danger comes.
+8. **Lise is Fey-touched.** Zealous Osric watches her; Paranoid Hedda is afraid of her.
+9. **Old Wat says he killed a dragon.** Cynical Corin mocks him; Trusting Lise believes him. Everyone whispers
+   that he killed his brother long ago (Kinslayer).
+
+**The 2 AI-played characters** are Aldric and Mira. They are in many tensions, and they meet often at the inn, so
+we can see **two AI characters dealing with each other** too ([AI_CHARACTERS.md §5.5](../AI_CHARACTERS.md)).
 
 ## 6. The owner's decision (filled in when Final)
 
@@ -317,5 +434,7 @@ The rule for each of the 50 candidates is written in a table for the owner to ch
 | 7 | **Choice 3: watch and poke** (3B), to start with | 2026-12-03 |
 | 8 | **Claude writes prototype-only rules** for traits that have none ("try it") (§5.7) | 2026-12-03 |
 | 9 | **Use all 69 traits** in the prototype: the 19 defined and the 50 candidates (§5.7) | 2026-12-03 |
+| 10 | **Claude invents the 10 characters**, their intents and starting tensions (§5.9) | 2026-12-03 |
+| 11 | **2 AI-played characters** (§5.9) | 2026-12-03 |
 
 ## 7. Changes made to the plan documents (filled in when Final)
