@@ -32,6 +32,7 @@ WARFARE.md, ITEMS.md) hold only the **agreed design**.
 | A05 | [Storing faded memories: mark, don't delete](A05-memory-storage.md) | 2026-11-27 | **Draft** | — |
 | A06 | [The size of the town, and how long walking takes](A06-town-size-and-walking.md) | 2026-11-27 | **Draft** | — |
 | A07 | [A tiny prototype: 10 characters reacting to each other](A07-tiny-prototype.md) | 2026-12-03 | Final | PLAN.md §8, §9; CLAUDE.md |
+| A08 | [Goals of a plan, and responses to actions](A08-plan-goals-and-responses.md) | 2026-12-09 | **Draft** | — |
 
 ## Template for a new report
 

@@ -25,6 +25,8 @@
 | 11 | **Every emotion has a target and a reason:** **who** it is about and **what** it is about, e.g. *Angry at Edric, because he insulted me* (§2.5) | Owner | 2026-11-27 |
 | 12 | **The proposals for emotions are accepted** (§2.2, §2.4, §2.5): causes, effects, how they go away, the 3 levels, how levels go up and down, the links between emotions, body status and lasting traits, and target and reason. **Afraid and Fear are one emotion.** **No moral emotions:** *Proud* and *Guilty* are **not** added | Owner | 2026-11-27 |
 | 13 | **Proud is a lasting (permanent) trait,** not an emotion. It is a personality trait, listed as a candidate (§3). The short **feeling of pride** is covered by **Joyful** with a reason, e.g. *Joyful, because I won the duel*. A Proud character feels **stronger Joy about his own successes** and is **hurt more by shame** (§2.4) | Owner | 2026-11-27 |
+| 14 | **Taciturn** is added as a personality candidate (§3): a character who **says little** and often **does not respond** when spoken to. It differs from **Shy**: a shy person is uneasy with people; a taciturn one is at ease but simply speaks little | Owner; [A08 §4.2](analysis/A08-plan-goals-and-responses.md) | 2026-12-09 |
+| 15 | **Impulsive / Cautious** is a personality pair (§3). An **Impulsive** character acts on feeling without stopping to think: rough or sudden actions (e.g. `brawl`) get a **higher** chance, most of all when an emotion is strong. A **Cautious** character thinks first: rough or risky actions get a **lower** chance | Owner; [A08 §4.5.3](analysis/A08-plan-goals-and-responses.md) | 2026-12-09 |
 
 ## 1. What every trait defines
 
@@ -225,8 +227,8 @@ These names appear in the documents as examples. Each still needs its effects, g
 
 | Group | Candidates | Where mentioned |
 |---|---|---|
-| **Personality pairs** | Brave / Craven · Honest / Deceitful · Ambitious / Content · Kind / Cruel · Generous / Greedy · Diligent / Lazy · Zealous / Cynical · Paranoid / Trusting · Gregarious / Shy | [PLAN.md §6.2](PLAN.md) |
-| **Other personality** | Vengeful · Cautious · Patient · Fair · **Proud** (owner, decision 13; opposite e.g. **Humble**, proposal) | [EVENTS.md](EVENTS.md) §1.2, §7.3 |
+| **Personality pairs** | Brave / Craven · Honest / Deceitful · Ambitious / Content · Kind / Cruel · Generous / Greedy · Diligent / Lazy · Zealous / Cynical · Paranoid / Trusting · Gregarious / Shy · **Impulsive / Cautious** (owner, decision 15) | [PLAN.md §6.2](PLAN.md), [A08](analysis/A08-plan-goals-and-responses.md) |
+| **Other personality** | Vengeful · Patient · Fair · **Proud** (owner, decision 13; opposite e.g. **Humble**, proposal) · **Taciturn** (owner, decision 14: says little, often gives no response; opposite e.g. **Talkative**, proposal) | [EVENTS.md](EVENTS.md) §1.2, §7.3, [A08](analysis/A08-plan-goals-and-responses.md) |
 | **Education** | Strategist · Schemer · Administrator · Diplomat · Scholar | [PLAN.md §6.2](PLAN.md) |
 | **Lifestyle** | Blademaster · Hunter · Commander · Duelist · Mystic · Brawler · Blacksmith | [PLAN.md §6.2](PLAN.md), [ITEMS.md §5](ITEMS.md) |
 | **Body and health** | Wounded · Maimed · Scarred · Ill · Strong · Comely · Quick · Sickly | [PLAN.md §6.2](PLAN.md) |

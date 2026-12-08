@@ -26,6 +26,33 @@ A throwaway test, planned in [analysis/A07](../analysis/A07-tiny-prototype.md) a
   Important, AI), and tap a person to see only their story.
 - **Speed:** Pause, ×1 (10 game minutes = 5 real seconds), ×10, ×60.
 
+## Logs (added 2026-12-08)
+
+- **Save log** / **Copy:** the whole story log (every line, not only the last 600 on screen) as a `.txt` file.
+- **Save trace:** a full record for the designers, as a `.json` file (a JSON list, one entry per line; claude.ai
+  does not allow `.jsonl` downloads). It holds every
+  AI call (the full prompt and Claude's answer), every rule choice with its chances, every plan step (start, walk,
+  wait, done, fail with the **exact reason**), every change to emotions, opinions, memories and money, and a
+  snapshot of everyone every game hour. About 400 KB per game day without AI.
+- The trace only records: a test run gives exactly the same story with and without it. The exact failure reason
+  is shown in the logs only; the AI is still told the old message.
+
+## Village view (v5, 2026-12-08)
+
+- **Action tag** above each name: what the person is doing now (e.g. "chatting with Tobin", "walking to the
+  well", "working", "asleep"). Gold for the AI characters.
+- **Trait card:** move the mouse over a person (or tap them on a phone) to see all their traits, grouped as in
+  [TRAITS.md](../TRAITS.md): Personality, Education, Lifestyle, Body and health, Senses and mind, Fame and
+  infamy. A secret trait is marked "(secret)" until it is revealed.
+
+## AI memory between calls (v6, 2026-12-08, owner chose option C)
+
+- Each AI call is new to the AI: it knows only what the prompt says. Before v6 the prompt had no record of the
+  character's own actions, so Aldric chatted with Mira and told her the same rumour again and again.
+- Now each AI character keeps a **recent history**: its plans, what it did (and said), what others did to it, what
+  it was told, and whether its plan finished or failed. The last 12 entries of the last 24 game hours go into
+  every prompt (about 1,000 more characters).
+
 ## Next steps (A07 §5.3)
 
 P2: character cards and the relationship web. P3: poke buttons. P4: short spoken lines from the AI characters.

@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wrenford prototype</title>
+<meta name="claude:search" content="A small simulation of a medieval frontier village seen from above in an isometric view, where ten villagers with traits, emotions, opinions and fading memories live their days. Two of them are played by Claude. A chronicle beside the village explains what happened and why, and the full log and a detailed trace can be saved for study. A game design prototype, a social simulation sandbox.">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Alegreya+SC:wght@700&display=swap" rel="stylesheet">
@@ -40,6 +42,17 @@ main{flex:1;display:flex;min-height:0}
 .lab.sel{background:#1f3a2b;color:#fff}
 .lab i{font-style:normal;font-weight:800;font-size:11px;padding:0 4px;border-radius:4px;color:#fff}
 .lab.dim{opacity:.55}
+.act{position:absolute;left:0;top:0;transform:translate(-50%,-100%);pointer-events:none;white-space:nowrap;font:600 12px/1.1 "Alegreya Sans",sans-serif;color:#fff;background:rgba(19,32,26,.78);padding:2px 6px;border-radius:6px}
+.act.ai{background:rgba(120,88,10,.85)}
+.act.dim{opacity:.55}
+#tip{position:absolute;left:0;top:0;z-index:4;pointer-events:none;width:min(300px,80vw);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.3);padding:10px 12px;font-size:14px;line-height:1.3;display:none}
+#tip h3{font:700 17px/1.1 "Alegreya SC",serif;margin:0}
+#tip .job{color:var(--mute);font-size:13px;margin:2px 0 6px}
+#tip h4{font-size:12px;font-weight:800;color:var(--mute);margin:8px 0 2px;letter-spacing:.02em}
+#tip p{margin:0 0 2px}
+#tip b{font-weight:700}
+#tip .d{color:var(--mute)}
+#tip .sec{color:var(--red);font-weight:700}
 .bub{position:absolute;left:0;top:0;transform:translate(-50%,-100%);pointer-events:none;max-width:220px;white-space:normal;font:500 13px/1.25 "Alegreya Sans",sans-serif;background:#fff;color:#13201a;padding:5px 8px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
 .bub.ai{border:2px solid var(--gold)}
 .zoom{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px}
@@ -49,6 +62,7 @@ aside{width:min(420px,40vw);border-left:1px solid var(--line);display:flex;flex-
 .flt button{min-height:34px;padding:0 12px;background:var(--chip);color:var(--ink);font-weight:600;font-size:15px}
 .flt button.on{background:var(--ink);color:var(--bg)}
 #who{font-size:14px;color:var(--mute)}
+.flt .save{margin-left:auto;display:flex;gap:6px}
 #log{flex:1;overflow-y:auto;padding:4px 12px 20px}
 .e{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}
 .e .t{color:var(--mute);font-variant-numeric:tabular-nums;font-size:13px;margin-right:6px;white-space:nowrap}
@@ -79,7 +93,7 @@ aside{width:min(420px,40vw);border-left:1px solid var(--line);display:flex;flex-
 </head>
 <body>
 <header>
- <h1>Wrenford <small>tiny prototype · step P1</small></h1>
+ <h1>Wrenford <small>tiny prototype · step P1 · v6</small></h1>
  <span id="clock">Day 1 · 06:00</span>
  <div class="spd" role="group" aria-label="Speed">
   <button data-s="0" id="s0">Pause</button><button data-s="1" id="s1">×1</button><button data-s="10" id="s10" class="on">×10</button><button data-s="60" id="s60">×60</button>
@@ -88,6 +102,7 @@ aside{width:min(420px,40vw);border-left:1px solid var(--line);display:flex;flex-
 </header>
 <main>
  <div id="stage">
+  <div id="tip" role="tooltip"></div>
   <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button></div>
   <div id="start"><div class="card">
    <h2>Wrenford</h2>
@@ -99,7 +114,7 @@ aside{width:min(420px,40vw);border-left:1px solid var(--line);display:flex;flex-
  </div>
  <aside>
   <div class="flt" role="group" aria-label="Filter the chronicle">
-   <button data-f="all" class="on">All</button><button data-f="imp">Important</button><button data-f="ai">AI</button><span id="who"></span>
+   <button data-f="all" class="on">All</button><button data-f="imp">Important</button><button data-f="ai">AI</button><span id="who"></span><span class="save"><button id="saveLog" title="Download the whole log as a text file">Save log</button><button id="copyLog" title="Copy the whole log">Copy</button><button id="saveTrace" title="Download the full trace (AI prompts, rule choices, every change) as a .json file">Save trace</button></span>
   </div>
   <div id="log" aria-live="polite"></div>
  </aside>
@@ -108,7 +123,7 @@ aside{width:min(420px,40vw);border-left:1px solid var(--line);display:flex;flex-
 <script>
 {
 // ---------- helpers ----------
-let seed=20261203;
+let seed=20261203;const SEED0=seed;
 const rnd=()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const pick=a=>a[Math.floor(rnd()*a.length)];
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
@@ -178,6 +193,14 @@ Maimed:'cannot do hard work; a bit sad',Scarred:'looks tough',Ill:'tires and get
 'Bandit-born':'SECRET: once rode with bandits',"Fey-touched":'strange luck and strange words',Swindler:'cheats in trade',
 'Hawk Eye':'sees far','Poor Sight':'sees poorly','Fox Ear':'hears far','Hard of Hearing':'hears poorly',Observant:'understands people and things',Oblivious:'misses what goes on',
 'Good Memory':'remembers long',Forgetful:'forgets fast'};
+// trait groups, as in TRAITS.md §2.1 and §3 (for the hover card)
+const TGROUPS=[['Personality',['Brave','Craven','Honest','Deceitful','Ambitious','Content','Kind','Cruel','Generous','Greedy','Diligent','Lazy','Zealous','Cynical','Paranoid','Trusting','Gregarious','Shy','Vengeful','Cautious','Patient','Fair','Proud']],
+ ['Education',['Strategist','Schemer','Administrator','Diplomat','Scholar']],['Lifestyle',['Blademaster','Hunter','Commander','Duelist','Mystic','Brawler','Blacksmith']],
+ ['Body and health',['Wounded','Maimed','Scarred','Ill','Strong','Comely','Quick','Sickly']],['Senses and mind',['Hawk Eye','Poor Sight','Fox Ear','Hard of Hearing','Observant','Oblivious','Good Memory','Forgetful']],
+ ['Fame and infamy',['Hero of a battle','Dragonslayer','Kinslayer','Oathbreaker','Bandit-born','Fey-touched','Swindler']]];
+// what a character is doing, for the tag above the name
+const DOING={work:'working',patrol:'on patrol',eat:'meal time',drink:'drinking',rest:'resting',pray:'praying',visit:'visiting',herbs:'gathering herbs',hunt:'hunting',sell:'selling',errand:'on an errand',idle:'idling',learn:'learning',wait:'waiting',sleep:'asleep'};
+const PASSIVE={chat:'chatting with',praise:'praised by',insult:'insulted by',quarrel:'quarrelling with',help:'helped by',gift:'gets a gift from',comfort:'comforted by',ask_debt:'asked for money by',gossip:'listening to'};
 
 // action chances changed by lasting traits
 const AFX={Brave:{quarrel:1.6},Craven:{quarrel:.3,insult:.5,avoid:1.8},Honest:{gossip:.7},Deceitful:{gossip:1.6},Ambitious:{praise:1.2},
@@ -213,7 +236,7 @@ const VISIT=['well','stall','smithy','inn'];
 const WORKS=new Set(['work','patrol','visit','herbs']);const WAGE={aldric:.3,tobin:.3,hedda:.2,brann:.25,elsbeth:.35,osric:.08,mira:.15,lise:0};
 
 // ---------- game state ----------
-const NEG=new Set(['insult','quarrel']);const G={cool:{},min:6*60,speed:10,acc:0,log:[],filter:'all',sel:null,box:6,boxSeen:6,stallShort:0,stallVisitors:new Set(),chapelVisitors:new Set(),revealed:false,newsDone:false,debt:{tobin:{to:'mira',amt:8,due:4}}};
+const NEG=new Set(['insult','quarrel']);const G={cool:{},min:6*60,speed:10,acc:0,log:[],all:[],trace:[],why:'',filter:'all',sel:null,box:6,boxSeen:6,stallShort:0,stallVisitors:new Set(),chapelVisitors:new Set(),revealed:false,newsDone:false,debt:{tobin:{to:'mira',amt:8,due:4}}};
 const day=()=>Math.floor(G.min/1440)+1, hour=()=>(G.min%1440)/60;
 const hh=m=>{m=m%1440;return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
 const stamp=()=>'D'+day()+' '+hh(G.min);
@@ -222,13 +245,14 @@ const airTemp=()=>Math.round(12+8*Math.sin((hour()-9)/24*2*Math.PI));
 for(const c of CAST){
  const p=PLACES[c.home];
  Object.assign(c,{x:p.sx+Math.cos(c.i)*.9,z:p.sz+Math.sin(c.i)*.9,path:[],face:0,hunger:15+rnd()*20,thirst:10+rnd()*20,fatigue:5,emo:{},op:{},mem:[],busy:0,doing:'',with:null,plan:[],place:c.home,
-  aiBusy:false,aiLast:-1e9,aiNeed:null,lastThink:-1e9,meat:0,sleeping:false,loves:null,thought:''});
+  aiBusy:false,aiLast:-1e9,aiNeed:null,lastThink:-1e9,hist:[],meat:0,sleeping:false,loves:null,thought:''});
  for(const e of EMOS)c.emo[e]={v:0,tg:null,r:''};
  for(const o of CAST)if(o!==c)c.op[o.id]=[];
 }
 // ---------- opinions ----------
 const opv=(a,b)=>clamp(Math.round(a.op[b.id].reduce((s,m)=>s+m.v,0)),-100,100);
-function addOp(a,b,v,r,perm){if(a===b||!b)return;const L=a.op[b.id];const m=L.find(x=>x.r===r);if(m){m.v+=v;if(!m.perm)m.v=clamp(m.v,-35,35)}else L.push({v,r,perm:!!perm})}
+function addOp(a,b,v,r,perm){if(a===b||!b)return;const L=a.op[b.id];const m=L.find(x=>x.r===r);if(m){m.v+=v;if(!m.perm)m.v=clamp(m.v,-35,35)}else L.push({v,r,perm:!!perm})
+ TR('opinion',{who:a.id,of:b.id,add:rd(v),reason:r,lasting:!!perm,total:opv(a,b)})}
 function perceives(a,b,t){if(t==='Bandit-born')return G.revealed;if(has(b,'Deceitful')&&['Deceitful','Swindler','Cruel','Schemer'].includes(t))return has(a,'Observant');return true}
 for(const a of CAST)for(const b of CAST){if(a===b)continue;
  for(const [x,y] of OPP){if(has(a,x)&&has(b,y)||has(a,y)&&has(b,x))if(perceives(a,b,has(b,x)?x:y))addOp(a,b,-8,'opposite natures ('+(has(a,x)?x:y)+' / '+(has(b,x)?x:y)+')',1)}
@@ -248,7 +272,9 @@ const SEEDS=[['brann','aldric',-45,'reported me as a deserter'],['aldric','brann
  ['wat','corin',-10,'I know that face from somewhere'],['lise','wat',20,'his stories'],['osric','wat',10,'a poor soul'],['tobin','lise',60,'my daughter'],['lise','tobin',50,'my father'],['hedda','corin',-5,'sells me meat; I watch him']];
 for(const [a,b,v,r] of SEEDS)addOp(C[a],C[b],v,r,1);
 C.corin.loves='lise';C.brann.loves='lise';C.aldric.loves='mira';
-function remember(c,m){m.s=m.s||100;m.day=day();m.at=G.min;if(m.key&&c.mem.some(x=>x.key===m.key&&!x.faded)){const x=c.mem.find(x=>x.key===m.key);x.s=100;return false}c.mem.push(m);if(c.mem.length>60)c.mem.splice(c.mem.findIndex(x=>x.imp===1),1);return true}
+function remember(c,m){m.s=m.s||100;m.day=day();m.at=G.min;if(m.key&&c.mem.some(x=>x.key===m.key&&!x.faded)){const x=c.mem.find(x=>x.key===m.key);x.s=100;TR('memory',{who:c.id,result:'refreshed',text:x.t,key:m.key});return false}c.mem.push(m);
+ TR('memory',{who:c.id,result:'new',text:m.t,imp:m.imp,src:m.src,from:m.from||null,about:m.about||null,key:m.key||null,lie:!!m.lie});
+ if(c.mem.length>60){const i=c.mem.findIndex(x=>x.imp===1);TR('memory_drop',{who:c.id,why:i>=0?'more than 60 memories: oldest small one dropped':'more than 60 memories and none small: the newest one is dropped',text:c.mem[i>=0?i:c.mem.length-1].t});c.mem.splice(i,1)}return true}
 const M0=[['brann','Aldric reported me as a deserter, two years ago','Aldric reported Brann as a deserter','aldric',-2,3,'desert'],['aldric','Brann deserted my unit before a battle','Brann deserted Aldric\'s unit before a battle','brann',-2,2,'desert2'],
  ['wat',"I have seen Corin's face among the hill bandits",'Corin once rode with the hill bandits','corin',-2,2,'secret-corin'],['tobin','I owe Mira 8 silver, due on day 4',null,'mira',0,2,'debt'],['mira','Tobin owes me 8 silver, due on day 4','Tobin owes Mira 8 silver','tobin',-1,2,'debt'],
  ['lise',"Wat's tale of the dragon he killed",'Wat killed a dragon in his youth','wat',1,1,'dragon'],['hedda','Someone has been cheating me at the stall',null,null,0,2,'cheat0'],['osric','The poor box has been short lately',null,null,0,2,'box0'],
@@ -258,19 +284,65 @@ for(const [w,t,g,ab,val,imp,key] of M0)remember(C[w],{t,g,about:ab,val,imp,src:'
 // ---------- the chronicle ----------
 const logEl=$('log');
 const N=c=>'<span class="n" style="color:#'+c.col.toString(16).padStart(6,'0')+'">'+(c.ai?'★ ':'')+c.name+'</span>';
-function log(html,o={}){const e={t:stamp(),html,imp:o.imp||1,who:o.who||[],why:o.why||'',ai:!!o.ai};G.log.push(e);if(G.log.length>600)G.log.shift();if(show(e))logEl.prepend(row(e));while(logEl.childElementCount>300)logEl.lastChild.remove()}
+// ---------- the trace log: everything the code does, for the designers (saved as JSON Lines) ----------
+// It only records. It never calls rnd(), so it does not change what happens in a run.
+function TR(type,d){const e=Object.assign({t:stamp(),gm:G.min,rt:Math.round(performance.now()/100)/10,type},d||{});G.trace.push(e);return e}
+function rd(v){return Math.round(v*10)/10}
+function r3(v){return Math.round(v*1000)/1000}
+function sd(s){return s.action+(s.target?' '+s.target:'')+(s.place?' '+s.place:'')}
+function log(html,o={}){const e={t:stamp(),html,imp:o.imp||1,who:o.who||[],why:o.why||'',ai:!!o.ai};G.log.push(e);G.all.push(e);TR('story',{text:plain(html),why:o.why?plain(o.why):undefined,imp:e.imp,ai:e.ai||undefined});if(G.log.length>600)G.log.shift();if(show(e))logEl.prepend(row(e));while(logEl.childElementCount>300)logEl.lastChild.remove()}
 function show(e){const f=G.filter;return f==='all'||(f==='imp'&&e.imp>=2)||(f==='ai'&&e.ai)||(C[f]&&e.who.includes(f))}
 function row(e){const d=document.createElement('div');d.className='e i'+e.imp+(e.ai?' ai':'');d.innerHTML='<span class="t">'+e.t+'</span><span class="x">'+e.html+'</span>'+(e.why?'<span class="why">'+e.why+'</span>':'');return d}
 function relog(){logEl.innerHTML='';const L=G.log.filter(show).slice(-300).reverse();for(const e of L)logEl.appendChild(row(e))}
+// ---------- save the whole log (G.all keeps every line; the screen keeps only the last 600) ----------
+function plain(h){const d=document.createElement('div');d.innerHTML=String(h).replace(/<br\s*\/?>/gi,'\n');return d.textContent}
+function logText(){const head=['Wrenford tiny prototype · step P1 · chronicle','Saved: '+new Date().toLocaleString()+' · game time '+stamp()+' · '+$('aist').textContent,'Lines: '+G.all.length+'  (importance: * normal, ** important, *** very important; [AI] = an AI character)',''];
+ const L=G.all.map(e=>'['+e.t+'] '+'*'.repeat(e.imp)+(e.ai?' [AI]':'')+' '+plain(e.html)+(e.why?'\n    '+plain(e.why).replace(/\n/g,'\n    '):''));return head.concat(L).join('\n')+'\n'}
+function flash(b,t){const o=b.textContent;b.textContent=t;setTimeout(()=>b.textContent=o,1800)}
+// Save a file. On claude.ai the page may not download by itself: it asks the 'downloads' capability (the viewer confirms).
+// Opened as a local file, it uses a normal browser download.
+const fname=(kind,ext)=>'wrenford-'+kind+'-'+stamp().replace(/[^0-9A-Za-z]+/g,'-').replace(/-+$/,'')+'.'+ext;
+// On claude.ai, ask for the downloads capability once when the page loads, so a click can save at once.
+const onClaude=()=>!!(window.claude&&window.claude.use);let DL=null,DLstate='not asked yet';
+function askDL(){if(DL||!onClaude()||DLstate==='asking')return;DLstate='asking';
+ (async()=>{try{DL=await window.claude.use('downloads');DLstate=DL?'ready':'not available in this view'}catch(e){DL=null;DLstate='error: '+(e&&e.message||e)}TR('downloads',{state:DLstate})})()}
+askDL();setTimeout(askDL,1500);
+const kb=s=>Math.round(s.length/1024)+' KB';
+async function saveFile(name,txt,btn){
+ log('Save pressed: '+esc(name)+' ('+kb(txt)+'). Page: '+(onClaude()?'claude.ai':'not claude.ai (local file)')+'; saving files: '+esc(DLstate)+'.',{imp:2});
+ if(onClaude()){askDL();
+  if(!DL){copyText(txt,btn);log('Saving '+esc(name)+' ('+kb(txt)+'): saving files is <b>'+esc(DLstate)+'</b> here, so it was <b>copied</b> instead. Paste it into a text file or into the chat.',{imp:2});return}
+  log('Saving '+esc(name)+' ('+kb(txt)+')… claude.ai should now ask you to confirm.',{imp:2});
+  try{const r=await DL.save({filename:name,data:new Blob([txt])});flash(btn,'Saved ✓');log('Saved '+esc(name)+' ('+esc(r&&r.status||'saved')+'). Look in your Downloads folder.',{imp:2})}
+  catch(e){const code=e&&e.code;
+   if(code==='declined'){flash(btn,'Cancelled');log('Saving '+esc(name)+' was cancelled.',{imp:2})}
+   else if(code==='rate_limited'){flash(btn,'Busy, try again');log('Saving '+esc(name)+': busy (another save is waiting). Try again in a moment.',{imp:2})}
+   else if(code==='host_unavailable'){flash(btn,'Cannot save here');log('This app cannot save files. Open the page in a web browser (or on a computer) to save the log or the trace.',{imp:2})}
+   else{copyText(txt,btn);log('Saving '+esc(name)+' failed ('+esc(code||e&&e.message||e)+'), so it was <b>copied</b> instead.',{imp:2})}}
+  return}
+ try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain;charset=utf-8'}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);flash(btn,'Sent to browser');
+  log('Sent '+esc(name)+' to the browser as a normal download. If no file appears in Downloads, the browser blocked it: press <b>Copy</b> instead.',{imp:2})}
+ catch(err){copyText(txt,btn);log('Download failed ('+esc(err&&err.message||err)+'), so it was copied instead.',{imp:2})}}
+$('saveLog').onclick=function(){saveFile(fname('log','txt'),logText(),this)};
+function copyText(txt,b){const ok=()=>flash(b,'Copied ✓');if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,()=>fallbackCopy(txt,b));else fallbackCopy(txt,b)}
+function fallbackCopy(txt,b){const t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();flash(b,ok?'Copied ✓':'Copy failed')}
+$('copyLog').onclick=function(){copyText(logText(),this)};
+function traceText(){const head={type:'run_info',prototype:'Wrenford P1 + trace',seed:SEED0,ai:AI.state,ai_calls:AI.calls,saved:new Date().toISOString(),game_time:stamp(),entries:G.trace.length,
+  note:'t = game time, gm = game minutes since day 1 00:00, rt = real seconds since the page opened'};
+ // a valid JSON list with one record per line (claude.ai allows .json downloads, not .jsonl)
+ return '[\n'+[head].concat(G.trace).map(e=>JSON.stringify(e)).join(',\n')+'\n]\n'}
+$('saveTrace').onclick=function(){saveFile(fname('trace','json'),traceText(),this)};
 
 // ---------- emotions and body ----------
 function gain(c,e,amt,tg,r){if(amt<=0)return;let m=1;for(const t of c.T)if(EFX[t]&&EFX[t][e])m*=EFX[t][e];
  if(e==='Angry'){if(lvlB(c,'Hungry')>=2)m*=1.5;if(lvlB(c,'Cold')>=2)m*=1.2;if(lvlB(c,'Tired')>=2)m*=1.2}
  if(['Angry','Afraid','Sad'].includes(e)&&c.emo.Comforted.v>=20)m*=.6;
- const E=c.emo[e],before=lvl(E.v);E.v=clamp(E.v+amt*m,0,100);if(amt*m>=5||!E.r){E.tg=tg?tg.id:null;E.r=r}
- const L=lvl(E.v);if(L>before&&L>=2)log(N(c)+' is now <b>'+e+(E.tg?' at '+C[E.tg].name:'')+'</b> (level '+L+'), because '+esc(E.r)+'.',{imp:L===3?3:2,who:[c.id].concat(E.tg?[E.tg]:[])});
+ const E=c.emo[e],before=lvl(E.v),v0=E.v;E.v=clamp(E.v+amt*m,0,100);if(amt*m>=5||!E.r){E.tg=tg?tg.id:null;E.r=r}
+ const L=lvl(E.v);
+ // small gains (e.g. 0.05 a minute while hungry) are not traced one by one; the hourly snapshot shows them
+ if(amt*m>=2||L!==before)TR('emotion',{who:c.id,emotion:e,add:rd(amt*m),base:rd(amt),trait_mult:rd(m),from:rd(v0),to:rd(E.v),level:L,target:tg?tg.id:null,reason:r});if(L>before&&L>=2)log(N(c)+' is now <b>'+e+(E.tg?' at '+C[E.tg].name:'')+'</b> (level '+L+'), because '+esc(E.r)+'.',{imp:L===3?3:2,who:[c.id].concat(E.tg?[E.tg]:[])});
  if(c.ai&&L>before&&L>=2)need(c,'you became '+e+' (level '+L+'): '+E.r)}
-function lower(c,e,amt){c.emo[e].v=Math.max(0,c.emo[e].v-amt)}
+function lower(c,e,amt){const v0=c.emo[e].v;c.emo[e].v=Math.max(0,c.emo[e].v-amt);if(amt>=5&&v0>0)TR('emotion_down',{who:c.id,emotion:e,sub:rd(amt),from:rd(v0),to:rd(c.emo[e].v)})}
 function lvlB(c,s){const v=s==='Hungry'?c.hunger:s==='Thirsty'?c.thirst:s==='Tired'?c.fatigue:s==='Cold'?coldness(c):s==='Hot'?hotness(c):0;return s==='Cold'||s==='Hot'?v:v>=85?3:v>=65?2:v>=40?1:0}
 function coldness(c){if(PLACES[c.place]&&PLACES[c.place].warm&&!c.path.length)return 0;const t=airTemp();let v=t<4?3:t<7?2:t<10?1:0;if((has(c,'Ill')||has(c,'Sickly'))&&v)v=Math.min(3,v+1);return v}
 function hotness(c){if(c.doing==='work'&&has(c,'Blacksmith'))return 2;return airTemp()>=19&&!(PLACES[c.place]&&PLACES[c.place].warm)?1:0}
@@ -297,7 +369,14 @@ const WORD={chat:'chats with',praise:'praises',insult:'insults',quarrel:'quarrel
 const SAY={chat:['Good day to you.','Fine weather, is it not?','Heard any news?','How is the work?'],praise:['Well done!','You have a good hand for this.','The village is lucky to have you.'],
  insult:['Out of my way, fool.','You are a disgrace.','Nobody wants you here.'],quarrel:['Say that again!','You lie!','I have had enough of you!'],help:['Here, take this.','Let me help you.'],gift:['A little something for you.'],
  comfort:['It will be all right.','Come, sit with me.'],ask_debt:['Where is my silver?','The debt is due, Tobin.'],gossip:['Have you heard...?','Between us...'],avoid:['...']};
-function need(c,why){if(!c.ai)return;if(!c.aiNeed||why.length>c.aiNeed.length/2)c.aiNeed=why}
+// Option C (owner, 2026-12-08): an AI character's recent history — its own plans and actions, and what others did
+// to it — is sent with every prompt, so the AI knows what it already did. Only the last 12 entries of the last
+// 24 game hours are kept. Rule-run characters do not use it.
+function hist(c,txt){if(!c.ai)return;txt=String(txt).replace(/([.!?])"\.$/,'$1"').replace(/([.!?])\.$/,'$1');c.hist.push({at:G.min,txt:txt.slice(0,220)});if(c.hist.length>12)c.hist.shift();TR('history',{who:c.id,text:txt})}
+function histText(c){const L=c.hist.filter(h=>G.min-h.at<24*60);if(!L.length)return '';
+ return 'WHAT YOU DID AND WHAT HAPPENED TO YOU RECENTLY (oldest first):\n'+L.map(h=>'- '+(Math.floor(h.at/1440)+1===day()?hh(h.at):'day '+(Math.floor(h.at/1440)+1)+' '+hh(h.at))+' '+h.txt).join('\n')+'\n'}
+function need(c,why){if(!c.ai)return;const old=c.aiNeed;if(!c.aiNeed||why.length>c.aiNeed.length/2)c.aiNeed=why;
+ if(c.aiNeed!==old)TR('ai_trigger',{who:c.id,trigger:why,replaced:old||null});else if(old!==why)TR('ai_trigger_ignored',{who:c.id,trigger:why,kept:old,rule:'a waiting trigger is replaced only by one longer than half its length'})}
 function busyPair(a,b,m){a.busy=b.busy=m;a.with=b.id;b.with=a.id;a.face=Math.atan2(b.x-a.x,b.z-a.z);b.face=Math.atan2(a.x-b.x,a.z-b.z);a.path=[];b.path=[]}
 function jealousy(a,t,amt,what){for(const w of witnesses(a,t,false)){
   if(w.loves===t.id&&a!==w&&a.sex===w.sex&&a.age<60)gain(w,'Jealous',amt,a,'fears losing '+t.name+' to '+a.name+' ('+what+')');
@@ -328,12 +407,13 @@ const FX={
  help(a,t){let what='';if(lvlB(t,'Hungry')>=1&&a.money>=1){a.money-=1;t.hunger=Math.max(0,t.hunger-45);what='buys food for'}else{lower(t,'Sad',20);lower(t,'Afraid',20);what='helps'}
   gain(t,'Joyful',20,a,a.name+' helped me');addOp(t,a,12,'helped me when I needed it');if(has(a,'Kind'))gain(a,'Joyful',10,t,'helped '+t.name);
   memAll(witnesses(a,t,false),{t:'Saw '+a.name+' help '+t.name,g:a.name+' helped '+t.name+' out of kindness',about:a.id,val:1,imp:1,key:'help-'+a.id+t.id+day()});if(t.ai)need(t,a.name+' helped you');return what+' '+N(t)},
- gift(a,t){if(a.money<2)return null;const v=a.money>=6?2:1;a.money-=v;t.money+=v;gain(t,'Joyful',has(t,'Greedy')?40:28,a,a.name+' gave me '+v+' silver');addOp(t,a,12,'gave me a gift');if(has(a,'Generous'))gain(a,'Joyful',12,t,'gave a gift');
+ gift(a,t){if(a.money<2){G.why=a.name+' has only '+rd(a.money)+' silver; a gift needs at least 2';return null}const v=a.money>=6?2:1;a.money-=v;t.money+=v;gain(t,'Joyful',has(t,'Greedy')?40:28,a,a.name+' gave me '+v+' silver');addOp(t,a,12,'gave me a gift');if(has(a,'Generous'))gain(a,'Joyful',12,t,'gave a gift');
   jealousy(a,t,30,'a gift');for(const w of witnesses(a,t,false))if(has(w,'Greedy'))gain(w,'Jealous',10,t,'wants what '+t.name+' got');if(t.ai)need(t,a.name+' gave you a gift');return 'gives '+N(t)+' '+v+' silver'},
  comfort(a,t){const before=Math.max(t.emo.Sad.v,t.emo.Afraid.v,t.emo.Ashamed.v);lower(t,'Sad',30);lower(t,'Afraid',30);lower(t,'Ashamed',25);gain(t,'Comforted',40,a,a.name+' comforted me');addOp(t,a,8,'comforted me');
   return 'comforts '+N(t)+(before<20?' (who was fine anyway)':'')},
  avoid(a,t){const k=pick(['home','well','inn']);goPlace(a,k==='home'?a.home:k);return 'avoids '+N(t)+' and walks away'},
- ask_debt(a,t){const d=G.debt[t.id];if(!d||d.to!==a.id||d.amt<=0)return null;
+ ask_debt(a,t){const d=G.debt[t.id];if(!d||d.to!==a.id||d.amt<=0){
+   G.why=!d?t.name+' owes no money to anyone':d.amt<=0?t.name+'\'s debt is already paid':t.name+'\'s debt is owed to '+C[d.to].name+', not to '+a.name+'; only the person who is owed can ask';return null}
   if(t.money>=d.amt){t.money-=d.amt;a.money+=d.amt;const v=d.amt;d.amt=0;gain(a,'Joyful',30,t,t.name+' paid his debt');addOp(a,t,15,'paid his debt');addOp(t,a,5,'the debt is cleared');lower(t,'Ashamed',40);return 'asks '+N(t)+' for the money. <b>He pays all '+v+' silver.</b>'}
   if(t.money>=1){const p=Math.floor(t.money);t.money-=p;a.money+=p;d.amt-=p;gain(t,'Ashamed',15,a,'can only pay part of my debt');return 'asks '+N(t)+' for the money. He pays '+p+' silver; '+d.amt+' still owed.'}
   gain(t,'Ashamed',30,a,'I cannot pay Mira');if(day()>d.due){gain(a,'Angry',20,t,t.name+' has not paid; the debt was due on day '+d.due);addOp(a,t,-8,'did not pay on time')}
@@ -346,10 +426,13 @@ const FX={
   if(has(t,'Trusting'))p+=.3;if(has(t,'Paranoid'))p+=r.val<0?.2:-.2;if(has(t,'Cynical'))p-=.1;if(has(a,'Honest'))p+=.15;if(has(a,'Schemer'))p+=.15;p+=opv(t,a)/200;
   if(ab&&r.val<0&&opv(t,ab)>40)p-=.25;if(has(t,'Observant')&&has(a,'Deceitful'))p-=.25;if(ab===t)p=0;
   const known=r.key&&t.mem.some(m=>m.key===r.key&&!m.faded);const ok=known||rnd()<p;
+  TR('gossip_roll',{from:a.id,to:t.id,claim:r.g,about:r.about||null,valence:r.val,lie:!!r.lie,from_ai:!!o.claim,chance_believed:r3(Math.max(0,Math.min(1,p))),already_known:!!known,believed:!!ok,
+   ai_told:!!(t.ai&&(r.val<=-1||r.news)),note:'chance starts at 0.55; Trusting +0.3, Paranoid ±0.2, Cynical −0.1, Honest/Schemer teller +0.15, opinion of teller /200, likes the person −0.25, Observant vs Deceitful −0.25'});
   if(ok){if(!known&&remember(t,{t:'Heard from '+a.name+': '+r.g,g:r.g,about:r.about,val:r.val,imp:r.imp||Math.max(1,Math.abs(r.val)),src:'told',from:a.id,key:r.key,news:r.news,lie:r.lie})){
     if(ab&&r.val)addOp(t,ab,r.val*6,'heard: '+r.g.slice(0,60));if(r.news)gain(t,'Afraid',22,null,'news: '+r.g);}
    if(r.key==='secret-corin')checkReveal()}
   else addOp(t,a,-2,'tells stories I do not believe');
+  hist(a,'You told '+t.name+': "'+r.g+'".');hist(t,a.name+' told you: "'+r.g+'"'+(known?' (you knew it already)':ok?'':' (you did not believe it)')+'.');
   if(ab===t){gain(t,'Angry',25,a,a.name+' said '+r.g);addOp(t,a,-10,'spread a story about me')}
   if(t.ai&&(r.val<=-1||r.news))need(t,a.name+' told you: '+r.g);
   const txt='tells '+N(t)+' that <q>'+esc(r.g)+'</q> — '+(known?'already known':ok?'<b>believed</b>':'not believed')+(r.lie?' (a lie)':'');
@@ -372,11 +455,18 @@ function react(t,a){if(t.sleeping||dist(t,a)>4)return;const L=lvl(t.emo.Angry.v)
  quarrel:(L>=2?1:0)*((has(t,'Brawler')?2:0)+(has(t,'Duelist')?1.5:0)+(has(t,'Vengeful')?1:0)+(has(t,'Brave')?.8:0)),ignore:1+(has(t,'Patient')?2:0)+(has(t,'Content')?1:0),
  leave:(has(t,'Craven')?2.5:0)+(has(t,'Shy')?2:0)+lvl(t.emo.Afraid.v)};
  let s=Object.values(W).reduce((x,y)=>x+y,0)*rnd(),ch='ignore';for(const k in W){s-=W[k];if(s<=0){ch=k;break}}
+ TR('rule_react',{who:t.id,to:a.id,after:'insult',weights:Object.fromEntries(Object.entries(W).map(([k,v])=>[k,rd(v)])),chosen:ch});
  const why='why: Angry '+L+(has(t,'Proud')?', Proud':'')+(has(t,'Patient')?', Patient':'')+(has(t,'Craven')?', Craven':'')+(has(t,'Shy')?', Shy':'')+(has(t,'Brawler')?', Brawler':'');
  if(ch==='back'){t.busy=0;doSocial(t,a,'insult',{why:'reaction: '+why,reaction:true})}else if(ch==='quarrel'){t.busy=0;doSocial(t,a,'quarrel',{why:'reaction: '+why})}
  else if(ch==='leave'){goPlace(t,t.home);t.busy=0;log(N(t)+' says nothing and leaves.',{who:[t.id,a.id],why})}else log(N(t)+' ignores the insult.',{who:[t.id,a.id],why})}
 
-function doSocial(a,t,act,o={}){const res=FX[act](a,t,o);G.cool[a.id+t.id+(NEG.has(act)?'n':act)]=G.min+(NEG.has(act)?150:act==='chat'?45:90);if(res===null)return false;busyPair(a,t,{chat:10,praise:5,insult:5,quarrel:20,help:15,gift:5,comfort:15,avoid:1,ask_debt:10,gossip:10}[act]||10);
+function doSocial(a,t,act,o={}){G.why='';const res=FX[act](a,t,o);
+ TR('action',{who:a.id,act,target:t.id,by:o.ai?'AI':o.reaction?'reaction':'rules',allowed:res!==null,result:res!==null?plain(res):null,refused_because:res===null?(G.why||'not allowed'):undefined,say:o.say||undefined});G.cool[a.id+t.id+(NEG.has(act)?'n':act)]=G.min+(NEG.has(act)?150:act==='chat'?45:90);if(res===null)return false;busyPair(a,t,{chat:10,praise:5,insult:5,quarrel:20,help:15,gift:5,comfort:15,avoid:1,ask_debt:10,gossip:10}[act]||10);
+ // recent history for AI characters (gossip is recorded inside FX.gossip, with what was told)
+ if(!(act==='gossip'&&/tells /.test(res))){const where=' at '+pname(a);
+  hist(a,'You '+({chat:'chatted with',praise:'praised',insult:'insulted',quarrel:'quarrelled with',help:'helped',gift:'gave a gift to',comfort:'comforted',avoid:'avoided',ask_debt:'asked for the money from',gossip:'chatted with'}[act]||act)+' '+t.name+where+(o.say?' and said: "'+o.say+'"':'')+'.');
+  hist(t,a.name+' '+({chat:'chatted with',praise:'praised',insult:'insulted',quarrel:'quarrelled with',help:'helped',gift:'gave a gift to',comfort:'comforted',avoid:'avoided',ask_debt:'asked for money from',gossip:'chatted with'}[act]||act)+' you'+where+(o.say?' and said: "'+o.say+'"':'')+'.')}
+ a.actTxt=(act==='chat'?'chatting with':act==='gossip'?'gossiping with':act==='quarrel'?'quarrelling with':act==='ask_debt'?'asking for money from':WORD[act]||act)+' '+t.name;t.actTxt=(PASSIVE[act]||'with')+' '+a.name;
  if(act==='avoid'){a.busy=0;t.busy=0;a.with=t.with=null}
  const line=o.say||pick(SAY[act]||['...']);bubble(a,line,!!o.say);
  const imp=act==='insult'||act==='quarrel'||act==='gift'?2:act==='chat'?1:act==='ask_debt'?2:1;
@@ -403,8 +493,12 @@ function socialRoll(c){if(c.busy||c.sleeping||c.path.length)return;const near=CA
    if(pos||neg){const f=pos?clamp(1+op/80,.1,2.5):clamp(1-op/70,.1,2);w*=f;if(Math.abs(Math.log(f))>.2)why.push([f,'opinion '+(op>0?'+':'')+op])}
    if(lvlB(c,'Tired')>=2){w*=.7}
    opts.push({act,t,w,why})}}
- const idle=(c.doing==='work'?12:6)*(has(c,'Shy')?1.6:1);const tot=opts.reduce((s,o)=>s+o.w,0);if(rnd()*(tot+idle)<idle)return;
- let s=rnd()*tot,ch=opts[0];for(const o of opts){s-=o.w;if(s<=0){ch=o;break}}
+ const idle=(c.doing==='work'?12:6)*(has(c,'Shy')?1.6:1);const tot=opts.reduce((s,o)=>s+o.w,0);
+ const opList=()=>opts.slice().sort((x,y)=>y.w-x.w).map(o=>({act:o.act,target:o.t.id,weight:r3(o.w),chance:r3(o.w/(tot+idle)),why:o.why.map(([f,n])=>n+' ×'+rd(f))}));
+ const r1=rnd();if(r1*(tot+idle)<idle){TR('rule_choice',{who:c.id,doing:c.doing,near:near.map(o=>o.id),nothing_weight:rd(idle),total_weight:rd(tot),chance_nothing:r3(idle/(tot+idle)),chosen:'nothing',options:opList(),
+   note:'nothing weight: 6, or 12 while working; Shy ×1.6. Cooled-down actions are left out.'});return}
+ const r2=rnd();let s=r2*tot,ch=opts[0];for(const o of opts){s-=o.w;if(s<=0){ch=o;break}}
+ TR('rule_choice',{who:c.id,doing:c.doing,near:near.map(o=>o.id),nothing_weight:rd(idle),total_weight:rd(tot),chance_nothing:r3(idle/(tot+idle)),chosen:ch.act+' '+ch.t.id,options:opList()});
  const why=ch.why.sort((x,y)=>Math.abs(Math.log(y[0]))-Math.abs(Math.log(x[0]))).slice(0,4).map(([f,n])=>n+' ×'+(Math.round(f*10)/10)).join(', ');
  doSocial(c,ch.t,ch.act,{why:why?'why: '+why:''})}
 
@@ -424,14 +518,15 @@ function prompt(c,why){const s=sheet(c);
  'TIME: day '+day()+', '+hh(G.min)+'. Air temperature '+airTemp()+'°C. '+c.name+' is at '+pname(c)+'.\n'+
  'WHO YOU ARE: '+c.name+', '+c.age+', '+c.job+'. Money: '+Math.floor(c.money)+' silver.\nTRAITS: '+c.traits.map(t=>t+' ('+TXT[t]+')').join('; ')+'\nINTENT: '+c.intent+'\n'+
  'BODY: '+(body(c).join(', ')||'fine')+'\nEMOTIONS: '+s.emo+'\n'+(s.d?'DEBTS: '+s.d+'\n':'')+(c.loves?'YOU LOVE: '+C[c.loves].name+'\n':'')+
- 'PEOPLE (your opinion from -100 to +100):\n'+s.op+'\nYOUR MEMORIES (strongest first):\n'+s.mem+'\n'+(c.thought?'YOUR LAST THOUGHT: '+c.thought+'\n':'')+
+ 'PEOPLE (your opinion from -100 to +100):\n'+s.op+'\nYOUR MEMORIES (strongest first):\n'+s.mem+'\n'+histText(c)+(c.thought?'YOUR LAST THOUGHT: '+c.thought+'\n':'')+
  'WHY YOU ARE THINKING NOW: '+why+'\n\n'+
  'ACTIONS (one per step): "go" (needs "place"); "chat","praise","insult","quarrel","help","gift","comfort","ask_debt","avoid" (need "target", a person); "gossip" (needs "target" = the listener, "about" = the person it is about, "claim" = what you tell them in third person, "valence" from -2 very bad to 2 very good for that person, "true" = false if you know it is a lie); "work","rest","pray","wait" (optional "minutes" 10-120). To act on a person, the game first walks you to them. '+
  'PLACES: '+Object.keys(PLACES).map(k=>k+' = '+PLACES[k].name).join(', ')+'. Your home is '+c.home+'. Daily life (eating, sleeping, your normal work) happens by itself; plan only what you want to do on purpose.\n\n'+
  'Answer ONLY with JSON: {"thought":"one or two sentences of inner thought, first person","intent":"your intent, changed only if it really changed","plan":[{"action":"...","target":"Name","place":"key","say":"what you say aloud, max 15 words","about":"","claim":"","valence":0,"true":true,"minutes":30}]} with 1 to 4 steps.'}
 async function think(c,why){if(!AI.on||!AI.sample||c.aiBusy||c.sleeping)return;c.aiBusy=true;c.aiLast=performance.now();c.lastThink=G.min;c.aiNeed=null;aiStatus();
- try{const v=await AI.sample.json(prompt(c,why),{modelTier:'default'});AI.calls++;applyPlan(c,v,why)}
- catch(e){AI.fails++;const code=e&&e.code;if(code==='not_granted'){AI.on=false;AI.state='permission not given — rules only';log('AI permission was not given. Aldric and Mira now run on rules only.',{imp:2,ai:true})}
+ const p=prompt(c,why),t0=performance.now();TR('ai_call',{who:c.id,trigger:why,prompt:p,prompt_chars:p.length});
+ try{const v=await AI.sample.json(p,{modelTier:'default'});AI.calls++;TR('ai_answer',{who:c.id,ms:Math.round(performance.now()-t0),answer:v,asked_at:stamp()});applyPlan(c,v,why)}
+ catch(e){AI.fails++;const code=e&&e.code;TR('ai_error',{who:c.id,ms:Math.round(performance.now()-t0),code:code||null,message:String(e&&e.message||e)});if(code==='not_granted'){AI.on=false;AI.state='permission not given — rules only';log('AI permission was not given. Aldric and Mira now run on rules only.',{imp:2,ai:true})}
   else if(code==='rate_limited'){AI.backoff=performance.now()+60000;log('AI is busy (rate limited). '+N(c)+' follows the rules for a minute.',{imp:1,ai:true,who:[c.id]})}
   else log('AI could not answer for '+N(c)+' ('+esc(e&&e.message||e)+'). Rules take over for now.',{imp:1,ai:true,who:[c.id]})}
  finally{c.aiBusy=false;aiStatus()}}
@@ -444,18 +539,26 @@ function applyPlan(c,v,why){if(!v||typeof v!=='object'){log('AI answer for '+N(c
   steps.push(st)}
  c.thought=String(v.thought||'').slice(0,300);if(v.intent&&String(v.intent).length>4&&String(v.intent)!==c.intent){c.intent=String(v.intent).slice(0,160);log(N(c)+' has a new intent: <q>'+esc(c.intent)+'</q>',{imp:3,ai:true,who:[c.id]})}
  c.plan=steps;
+ hist(c,'You made a plan: '+(steps.map((s,i)=>(i+1)+'. '+s.action+(s.target?' '+C[s.target].name:'')+(s.place?' '+PLACES[s.place].name:'')+(s.claim?' ("'+String(s.claim).slice(0,80)+'")':'')).join(', ')||'(nothing)')+(bad.length?'. The rules refused: '+bad.join('; '):'')+'.');
+ TR('ai_plan',{who:c.id,thought:c.thought,intent:c.intent,accepted:steps.map(sd),refused:bad,note:'only checked here: the action exists, the person or place exists. Action rules are checked later, when the step runs.'});
  const desc=steps.map((s,i)=>(i+1)+'. '+s.action+(s.target?' '+C[s.target].name:'')+(s.place?' '+PLACES[s.place].name:'')+(s.claim?' (“'+esc(s.claim)+'”)':'')).join(' · ');
  log(N(c)+' thinks: <q>'+esc(c.thought)+'</q>',{imp:2,ai:true,who:[c.id].concat(steps.filter(s=>s.target).map(s=>s.target)),why:'trigger: '+esc(why)+'<br>plan: '+(desc||'(nothing)')+(bad.length?'<br>rules refused: '+esc(bad.join('; ')):'')})}
-function failStep(c,r){log('Rules: '+N(c)+'\'s plan step fails — '+esc(r)+'.',{imp:c.ai?2:1,ai:c.ai,who:[c.id]});c.plan=[];if(c.ai)need(c,'your plan failed: '+r)}
-function runStep(c){const s=c.plan[0];const done=()=>{c.plan.shift();if(!c.plan.length&&c.ai)need(c,'your plan is finished')};
+// r is what the AI is told (unchanged); detail is the exact reason, shown only in the logs
+function failStep(c,r,detail){const s=c.plan[0];TR('step_fail',{who:c.id,step:s?sd(s):null,reason:r,exact_reason:detail||null,dropped_steps:c.plan.slice(1).map(sd),ai_is_told:c.ai?'your plan failed: '+r:null});
+ hist(c,'Your plan failed: '+r+'.');
+ log('Rules: '+N(c)+'\'s plan step fails — '+esc(r)+'.',{imp:c.ai?2:1,ai:c.ai,who:[c.id],why:detail?'exact reason (not shown to the AI): '+esc(detail):''});c.plan=[];if(c.ai)need(c,'your plan failed: '+r)}
+function runStep(c){const s=c.plan[0];const done=()=>{TR('step_done',{who:c.id,step:sd(s),left:c.plan.length-1});c.plan.shift();if(!c.plan.length&&c.ai){hist(c,'Your plan was finished.');need(c,'your plan is finished')}};
+ if(!s.started){s.started=true;TR('step_start',{who:c.id,step:sd(s),by:s.ai?'AI':'rules',at:pname(c)})}
  if(s.action==='go'){if(atPlace(c,s.place))done();else goPlace(c,s.place);return}
- if(['work','rest','pray','wait'].includes(s.action)){if(s.action==='pray'&&!atPlace(c,'chapel')){goPlace(c,'chapel');return}c.doing=s.action;c.busy=s.minutes;if(s.say)bubble(c,s.say,true);
+ if(['work','rest','pray','wait'].includes(s.action)){if(s.action==='pray'&&!atPlace(c,'chapel')){goPlace(c,'chapel');return}c.doing=s.action;c.busy=s.minutes;
+  hist(c,'You '+{work:'worked',rest:'rested',pray:'prayed',wait:'waited'}[s.action]+' at '+pname(c)+' ('+s.minutes+' min).');if(s.say)bubble(c,s.say,true);
   if(s.action==='pray')gain(c,'Comforted',has(c,'Zealous')?40:25,null,'prayed at the chapel');if(s.ai)log(N(c)+' '+s.action+(s.action==='wait'?'s':s.action==='rest'?'s':s.action==='pray'?'s':'s')+' at '+pname(c)+' ('+s.minutes+' min)'+(s.say?' <q>'+esc(s.say)+'</q>':''),{ai:true,who:[c.id]});done();return}
  if(s.action==='steal'){if(!atPlace(c,'chapel')){goPlace(c,'chapel');return}done();steal(c);return}
  const t=C[s.target];if(t.sleeping){failStep(c,t.name+' is asleep');return}
- if(dist(c,t)<2.4&&!t.path.length){if(t.busy&&t.with&&t.with!==c.id){if(++s.tries>8){failStep(c,t.name+' is busy for too long');return}c.busy=5;return}
-  if(!doSocial(c,t,s.action,{say:s.say,about:s.about,claim:s.claim,valence:s.valence,true:s.true,ai:s.ai,why:s.ai?'AI plan step':''})){failStep(c,s.action==='gift'?'not enough money for a gift':'the rules do not allow '+s.action+' with '+t.name+' now');return}
+ if(dist(c,t)<2.4&&!t.path.length){if(t.busy&&t.with&&t.with!==c.id){TR('step_wait',{who:c.id,step:sd(s),why:t.name+' is busy with '+C[t.with].name,tries:s.tries+1,max:8});if(++s.tries>8){failStep(c,t.name+' is busy for too long');return}c.busy=5;return}
+  if(!doSocial(c,t,s.action,{say:s.say,about:s.about,claim:s.claim,valence:s.valence,true:s.true,ai:s.ai,why:s.ai?'AI plan step':''})){failStep(c,s.action==='gift'?'not enough money for a gift':'the rules do not allow '+s.action+' with '+t.name+' now',G.why);return}
   done();return}
+ TR('step_walk',{who:c.id,step:sd(s),to:t.id,distance:rd(dist(c,t)),target_walking:!!t.path.length,tries:s.tries+1,max:14});
  if(++s.tries>14){failStep(c,'could not reach '+t.name);return}
  c.place=null;route(c,t.x+(c.x>t.x?1.2:-1.2),t.z+(c.z>t.z?.6:-.6));c.busy=0}
 
@@ -490,37 +593,45 @@ function tick(c){
  if((G.min+c.i)%10)return;
  decide(c)}
 function decide(c){const h=hour(),r=routineOf(c);
- if(c.sleeping){if(r.act!=='sleep'||c.fatigue<5&&h>=5&&h<12){c.sleeping=false;c.doing=''}else return}
+ if(c.sleeping){if(r.act!=='sleep'||c.fatigue<5&&h>=5&&h<12){c.sleeping=false;c.doing='';TR('wake',{who:c.id,why:r.act!=='sleep'?'routine says '+r.act:'rested'})}else return}
  if(c.ai&&c.aiNeed&&AI.on&&performance.now()-c.aiLast>20000&&performance.now()>AI.backoff&&r.act!=='sleep')think(c,c.aiNeed);
  if(c.ai&&AI.on&&G.min-c.lastThink>240&&!c.aiBusy&&r.act!=='sleep'&&!c.plan.length)need(c,'regular review: what do you want to do now?');
- if(lvlB(c,'Thirsty')>=2&&!(PLACES[c.place]&&PLACES[c.place].water)){goPlace(c,'well');return}
- if(lvlB(c,'Thirsty')>=1&&PLACES[c.place]&&PLACES[c.place].water){c.thirst=0;c.busy=5;c.doing='drink';return}
+ if(lvlB(c,'Thirsty')>=2&&!(PLACES[c.place]&&PLACES[c.place].water)){TR('body',{who:c.id,what:'Thirsty '+lvlB(c,'Thirsty')+': walks to the well',interrupts_plan:c.plan.length?sd(c.plan[0]):undefined});goPlace(c,'well');return}
+ if(lvlB(c,'Thirsty')>=1&&PLACES[c.place]&&PLACES[c.place].water){TR('body',{who:c.id,what:'drinks at '+pname(c)});c.thirst=0;c.busy=5;c.doing='drink';return}
+ if(c.plan.length&&r.act==='sleep')TR('plan_paused',{who:c.id,why:'routine says sleep',step:sd(c.plan[0])});
+ if(c.plan.length&&r.act!=='sleep'&&lvlB(c,'Hungry')>=3)TR('plan_paused',{who:c.id,why:'Hungry 3',step:sd(c.plan[0])});
  if(c.plan.length&&r.act!=='sleep'&&lvlB(c,'Hungry')<3){runStep(c);return}
  if(c.id==='corin'&&r.act==='idle'&&c.money<3&&has(c,'Deceitful')&&C.osric.place!=='chapel'&&rnd()<.12){c.plan=[{action:'go',place:'chapel'},{action:'steal'}];log(N(c)+' gets an idea: the chapel is empty…',{who:['corin'],why:'why: Deceitful, Lazy, only '+Math.floor(c.money)+' silver, Osric away'});return}
- if(!atPlace(c,r.pl)){goPlace(c,r.pl);return}
- if(r.act==='sleep'){if(c.fatigue>20||h>=22||h<5){c.sleeping=true;c.doing='sleep'}return}
+ if(!atPlace(c,r.pl)){TR('routine',{who:c.id,go:r.pl,for:r.act});goPlace(c,r.pl);return}
+ if(r.act==='sleep'){if(c.fatigue>20||h>=22||h<5){c.sleeping=true;c.doing='sleep';TR('sleep',{who:c.id,at:pname(c),fatigue:rd(c.fatigue)})}return}
  if(r.act==='eat'||lvlB(c,'Hungry')>=2&&(c.place===c.home||c.place==='inn')){if(c.hunger>25){eat(c);return}}
  if(r.act==='sell'&&c.meat>0&&C.hedda.money>=2){c.meat=Math.min(c.meat,Math.floor(C.hedda.money/1.5));const v=c.meat*1.5;c.money+=v;C.hedda.money-=v;let cheat=has(c,'Swindler')&&rnd()<.5&&C.hedda.money>=1;if(cheat){c.money+=1;C.hedda.money-=1;G.stallShort+=1;if(has(c,'Greedy')||has(c,'Lazy'))gain(c,'Joyful',8,null,'cheated Hedda')}
   log(N(c)+' sells '+c.meat+' meat to '+N(C.hedda)+(cheat?' and <b>short-changes her by 1 silver</b> (Swindler). '+(has(C.hedda,'Oblivious')?'She does not notice.':''):'.'),{imp:cheat?2:1,who:['corin','hedda'],why:cheat?'why: Swindler':''});c.meat=0}
  if(c.place==='stall')G.stallVisitors.add(c.id);if(c.place==='chapel')G.chapelVisitors.add(c.id);
  if(r.act==='hunt'&&rnd()<.12)c.meat++;
  if(r.act==='pray'&&rnd()<.3){gain(c,'Comforted',15,null,'prayer');G.box+=.15}
- if(r.act==='rest'&&c.place==='inn'&&c.id!=='mira'&&rnd()<.15&&c.money>=1){c.money-=1;C.mira.money+=1;gain(c,'Joyful',8,null,'ale at the Tilted Cup');if(has(c,'Lazy'))gain(c,'Comforted',8,null,'ale')}
- if(r.act==='rest'&&c.id==='wat'&&rnd()<.03&&C.mira.place==='inn'){const g=CAST.find(o=>o!==c&&o.place==='inn'&&(has(o,'Kind')||has(o,'Generous'))&&o.money>=1);if(g){g.money-=1;gain(c,'Joyful',15,g,g.name+' bought me an ale');addOp(c,g,6,'bought me an ale');log(N(g)+' buys old '+N(c)+' an ale.',{who:[g.id,'wat'],why:'why: '+[...g.T].filter(t=>t==='Kind'||t==='Generous').join(', ')})}}
+ if(r.act==='rest'&&c.place==='inn'&&c.id!=='mira'&&rnd()<.15&&c.money>=1){c.money-=1;C.mira.money+=1;TR('money',{who:c.id,add:-1,to:'mira',why:'buys an ale'});gain(c,'Joyful',8,null,'ale at the Tilted Cup');if(has(c,'Lazy'))gain(c,'Comforted',8,null,'ale')}
+ if(r.act==='rest'&&c.id==='wat'&&rnd()<.03&&C.mira.place==='inn'){const g=CAST.find(o=>o!==c&&o.place==='inn'&&(has(o,'Kind')||has(o,'Generous'))&&o.money>=1);if(g){g.money-=1;TR('money',{who:g.id,add:-1,to:'mira',why:'buys Wat an ale'});gain(c,'Joyful',15,g,g.name+' bought me an ale');addOp(c,g,6,'bought me an ale');log(N(g)+' buys old '+N(c)+' an ale.',{who:[g.id,'wat'],why:'why: '+[...g.T].filter(t=>t==='Kind'||t==='Generous').join(', ')})}}
  c.doing=r.act;if(WORKS.has(r.act)&&WAGE[c.id])c.money+=WAGE[c.id]/6;socialRoll(c)}
-function eat(c){const atInn=c.place==='inn';if(atInn&&c.id!=='mira'){if(c.money>=1){c.money-=1;C.mira.money+=1;gain(c,'Comforted',8,null,'a warm meal')}else if(c.id==='wat'){gain(c,'Sad',2,null,'no money for food');return}}
+function eat(c){const atInn=c.place==='inn';if(atInn&&c.id!=='mira'){if(c.money>=1){c.money-=1;C.mira.money+=1;TR('money',{who:c.id,add:-1,to:'mira',why:'a meal at the inn'});gain(c,'Comforted',8,null,'a warm meal')}else if(c.id==='wat'){TR('body',{who:c.id,what:'hungry at the inn but has no money'});gain(c,'Sad',2,null,'no money for food');return}}
+ TR('body',{who:c.id,what:'eats at '+pname(c),hunger_was:rd(c.hunger)});
  c.hunger=0;c.busy=25;c.doing='eat';if(lvlB(c,'Thirsty')>=1)c.thirst=0}
 
 function minute(){G.min++;const h=G.min%1440;
  for(let i=Q.length-1;i>=0;i--)if(Q[i].at<=G.min){const q=Q.splice(i,1)[0];q.f()}
  for(const c of CAST)tick(c);
- if(h%60===0)evening();
+ if(h%60===0){evening();snapshot()}
  if(h===120)night();
  if(!G.newsDone&&day()===2&&h===9*60){G.newsDone=true;news()}
  if(h===6*60)log('<b>Day '+day()+' begins.</b>',{imp:2})}
+// every game hour: a short state of everyone (trace only)
+function snapshot(){TR('snapshot',{poor_box:rd(G.box),stall_short:G.stallShort,debts:JSON.parse(JSON.stringify(G.debt)),people:CAST.map(c=>({who:c.id,place:c.place||'walking',doing:c.doing,busy:c.busy,with:c.with,sleeping:c.sleeping,money:rd(c.money),
+  hunger:Math.round(c.hunger),thirst:Math.round(c.thirst),fatigue:Math.round(c.fatigue),emotions:Object.fromEntries(EMOS.filter(e=>c.emo[e].v>=1).map(e=>[e,{v:Math.round(c.emo[e].v),at:c.emo[e].tg,why:c.emo[e].r}])),
+  plan:c.plan.map(sd),ai_waiting_trigger:c.ai?c.aiNeed:undefined,intent:c.intent,memories:c.mem.filter(m=>!m.faded).length,opinions:Object.fromEntries(CAST.filter(o=>o!==c).map(o=>[o.id,opv(c,o)]))}))})}
 function night(){let faded=0;const notes=[];for(const c of CAST){for(const m of c.mem){if(m.faded)continue;let d={1:40,2:18,3:6}[m.imp];if(has(c,'Forgetful'))d*=1.7;if(has(c,'Good Memory'))d*=.5;m.s-=d;
-   if(m.s<=0){m.faded=true;faded++;if(m.imp>=2)notes.push(c.name+' forgot: “'+m.t+'”')}}
+   if(m.s<=0){m.faded=true;faded++;TR('memory_fade',{who:c.id,text:m.t,imp:m.imp,key:m.key||null});if(m.imp>=2)notes.push(c.name+' forgot: “'+m.t+'”')}}
   for(const o in c.op)for(const m of c.op[o])if(!m.perm)m.v*=.85}
+ TR('night',{faded,rule:'memory strength −40 (small), −18 (ordinary), −6 (important) per night; Forgetful ×1.7, Good Memory ×0.5. Short-term opinions ×0.85.'});
  log('Night: '+faded+' memories faded.'+(notes.length?' '+esc(notes.slice(0,4).join(' · ')):''),{imp:notes.length?2:1,why:'Memories fade at night; important ones last longer. Forgetful fades faster, Good Memory slower.'})}
 function news(){const W=CAST.filter(c=>!c.sleeping&&Math.hypot(c.x,c.z)<12);const g='enemy scouts were seen across the river';
  for(const c of W){remember(c,{t:'A rider said '+g,g:'a rider says '+g,about:null,val:0,imp:3,src:'heard',key:'news-scouts',news:true});gain(c,'Afraid',22,null,'enemy scouts across the river');
@@ -572,7 +683,20 @@ for(const c of CAST){const g=new THREE.Group();const skin=0xe1b48e;
  const ring=new THREE.Mesh(new THREE.RingGeometry(.48,.62,24),new THREE.MeshBasicMaterial({color:c.ai?0xd9a521:0xffffff,transparent:true,opacity:c.ai?.95:0}));ring.rotation.x=-Math.PI/2;ring.position.y=.03;g.add(ring);rings.push(ring);
  g.traverse(o=>o.userData.cid=c.id);c.g=g;S.add(g);
  const lab=document.createElement('div');lab.className='lab'+(c.ai?' ai':'');stage.appendChild(lab);c.lab=lab;
+ const actEl=document.createElement('div');actEl.className='act'+(c.ai?' ai':'');stage.appendChild(actEl);c.actEl=actEl;
  const bub=document.createElement('div');bub.className='bub'+(c.ai?' ai':'');bub.style.display='none';stage.appendChild(bub);c.bub=bub;c.bubT=0}
+// the small tag above the name: what the character is doing now (only reads the state)
+function actText(c){if(c.sleeping)return 'asleep';
+ if(c.busy>0&&c.with&&C[c.with]&&c.actTxt)return c.actTxt;
+ if(c.path.length){const s=c.plan[0];if(s&&s.target&&C[s.target]&&!c.dest)return 'going to '+C[s.target].name;return c.dest&&PLACES[c.dest]?'walking to '+PLACES[c.dest].name:'walking'}
+ if(c.busy>0&&c.doing==='eat')return 'eating';
+ return DOING[c.doing]||c.doing||''}
+// the hover card: all traits, in groups
+function traitCard(c){const used=new Set();let h='<h3>'+(c.ai?'★ ':'')+esc(c.name)+'</h3><div class="job">'+c.age+', '+esc(c.job)+(c.ai?' · played by Claude':'')+'</div>';
+ for(const [g,L] of TGROUPS){const mine=c.traits.filter(t=>L.includes(t));if(!mine.length)continue;mine.forEach(t=>used.add(t));
+  h+='<h4>'+g+'</h4>'+mine.map(t=>'<p><b>'+esc(t)+'</b>'+(t==='Bandit-born'&&!G.revealed?' <span class="sec">(secret)</span>':'')+' <span class="d">— '+esc(TXT[t]||'')+'</span></p>').join('')}
+ const rest=c.traits.filter(t=>!used.has(t));if(rest.length)h+='<h4>Other</h4>'+rest.map(t=>'<p><b>'+esc(t)+'</b> <span class="d">— '+esc(TXT[t]||'')+'</span></p>').join('');
+ return h}
 function bubble(c,t,ai){c.bub.textContent=t;c.bub.classList.toggle('ai',!!ai);c.bub.style.display='block';c.bubT=performance.now()+(ai?7000:3500)}
 
 // ---------- view controls ----------
@@ -587,11 +711,20 @@ stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',e=
 stage.addEventListener('wheel',e=>{e.preventDefault();zoom=clamp(zoom*(e.deltaY>0?1.1:.9),6,32);placeCam()},{passive:false});
 $('zin').onclick=()=>{zoom=clamp(zoom*.85,6,32);placeCam()};$('zout').onclick=()=>{zoom=clamp(zoom*1.18,6,32);placeCam()};
 const ray=new THREE.Raycaster();
-function tap(e){const r=stage.getBoundingClientRect();ray.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:-(e.clientY-r.top)/r.height*2+1},cam);
- const hit=ray.intersectObjects(CAST.map(c=>c.g),true)[0];setSel(hit?hit.object.userData.cid:null)}
-function setSel(id){G.sel=id;G.filter=id||'all';document.querySelectorAll('.flt button').forEach(b=>b.classList.toggle('on',b.dataset.f===G.filter));
+function who(e){const r=stage.getBoundingClientRect();ray.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:-(e.clientY-r.top)/r.height*2+1},cam);
+ const hit=ray.intersectObjects(CAST.map(c=>c.g).filter(g=>g.visible),true)[0];return hit?hit.object.userData.cid:null}
+function tap(e){const id=who(e);setSel(id);if(e.pointerType!=='mouse'){if(id)showTip(id,e);else hideTip()}}
+// hover card (mouse); on a touch screen it shows for the tapped person
+const tip=$('tip');let tipId=null;
+function showTip(id,e){const r=stage.getBoundingClientRect();if(tipId!==id){tip.innerHTML=traitCard(C[id]);tipId=id}tip.style.display='block';
+ const w=tip.offsetWidth,h=tip.offsetHeight;let x=e.clientX-r.left+16,y=e.clientY-r.top+12;if(x+w>r.width-8)x=e.clientX-r.left-w-16;if(y+h>r.height-8)y=Math.max(8,r.height-h-8);x=Math.max(8,x);
+ tip.style.transform='translate('+x+'px,'+y+'px)'}
+function hideTip(){tip.style.display='none';tipId=null}
+stage.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;if(drag&&drag.moved>8){hideTip();return}const id=who(e);if(id)showTip(id,e);else hideTip()});
+stage.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')hideTip()});
+function setSel(id){G.sel=id;G.filter=id||'all';document.querySelectorAll('.flt button[data-f]').forEach(b=>b.classList.toggle('on',b.dataset.f===G.filter));
  $('who').textContent=id?'Showing '+C[id].name+'’s story · tap the ground to clear':'';CAST.forEach((c,i)=>{rings[i].material.opacity=c.id===id?1:c.ai?.95:0;if(c.id===id&&!c.ai)rings[i].material.color.set(0xffffff)});relog()}
-document.querySelectorAll('.flt button').forEach(b=>b.onclick=()=>{G.sel=null;G.filter=b.dataset.f;$('who').textContent='';document.querySelectorAll('.flt button').forEach(x=>x.classList.toggle('on',x===b));CAST.forEach((c,i)=>rings[i].material.opacity=c.ai?.95:0);relog()});
+document.querySelectorAll('.flt button[data-f]').forEach(b=>b.onclick=()=>{G.sel=null;G.filter=b.dataset.f;$('who').textContent='';document.querySelectorAll('.flt button[data-f]').forEach(x=>x.classList.toggle('on',x===b));CAST.forEach((c,i)=>rings[i].material.opacity=c.ai?.95:0);relog()});
 document.querySelectorAll('.spd button').forEach(b=>b.onclick=()=>{G.speed=+b.dataset.s;document.querySelectorAll('.spd button').forEach(x=>x.classList.toggle('on',x===b))});
 
 // ---------- main loop ----------
@@ -610,18 +743,21 @@ function frame(now){const dt=Math.min(.1,(now-last)/1000);last=now;
   c.lab.style.display=vis?'flex':'none';if(vis){c.lab.style.transform='translate('+sx+'px,'+sy+'px) translate(-50%,-100%)';const e=topEmo(c);
    const key=c.name+(e||'')+(e?lvl(c.emo[e].v):'')+(c.aiBusy?'t':'')+(G.sel===c.id?'s':'');if(c.lab.dataset.k!==key){c.lab.dataset.k=key;c.lab.innerHTML=(c.ai?'★ ':'')+c.name+(c.aiBusy?' …':'')+(e?'<i style="background:'+ECOL[e]+'">'+e+' '+lvl(c.emo[e].v)+'</i>':'');c.lab.classList.toggle('sel',G.sel===c.id)}
    c.lab.classList.toggle('dim',!!G.sel&&G.sel!==c.id)}
-  if(c.bub.style.display==='block'){if(now>c.bubT||!vis)c.bub.style.display='none';else c.bub.style.transform='translate('+sx+'px,'+(sy-24)+'px) translate(-50%,-100%)'}}
+  const at=vis?actText(c):'';c.actEl.style.display=at?'block':'none';
+  if(at){if(c.actEl.textContent!==at)c.actEl.textContent=at;c.actEl.style.transform='translate('+sx+'px,'+(sy-22)+'px) translate(-50%,-100%)';c.actEl.classList.toggle('dim',!!G.sel&&G.sel!==c.id)}
+  if(c.bub.style.display==='block'){if(now>c.bubT||!vis)c.bub.style.display='none';else c.bub.style.transform='translate('+sx+'px,'+(sy-(at?44:24))+'px) translate(-50%,-100%)'}}
  R.render(S,cam);requestAnimationFrame(frame)}
 new ResizeObserver(placeCam).observe(stage);placeCam();requestAnimationFrame(frame);
 
 // ---------- start ----------
-async function start(withAI){$('start').style.display='none';running=true;
+async function start(withAI){$('start').style.display='none';running=true;TR('run_start',{seed:SEED0,with_ai:withAI,started:new Date().toISOString()});snapshot();askDL();
  log('<b>Wrenford, day 1.</b> Ten people wake up. ★ Aldric and ★ Mira are played by Claude; the others follow simple rules. Their seeds: a grudge (Brann and Aldric), a debt (Tobin owes Mira 8 silver, due day 4), two suitors for Lise (Corin, Brann), a stall that loses money, a poor box that grows lighter, and an old man who knows a face.',{imp:3});
+ log('Page version: v6. Opened '+(onClaude()?'on claude.ai':'as a local file')+'.',{imp:1});
  if(!withAI){AI.state='off (rules only)';aiStatus();return}
  AI.state='connecting…';aiStatus();
  try{AI.sample=window.claude&&window.claude.use?await window.claude.use('sample'):null}catch(e){AI.sample=null}
  if(!AI.sample){AI.state='not available here — rules only';aiStatus();log('AI is not available in this view, so Aldric and Mira run on rules only. Open the page on claude.ai to use AI.',{imp:2,ai:true});return}
- AI.on=true;aiStatus();think(C.aldric,'The day begins. You wake up in the watch house.');think(C.mira,'The day begins. You open the Tilted Cup.')}
+ AI.on=true;AI.state='on';aiStatus();TR('ai_connected',{});think(C.aldric,'The day begins. You wake up in the watch house.');think(C.mira,'The day begins. You open the Tilted Cup.')}
 $('go').onclick=()=>start(true);$('goNo').onclick=()=>start(false);
 window.__G={G,C,CAST,minute,FX,AI,applyPlan,think};
 }
