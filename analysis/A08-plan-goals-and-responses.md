@@ -459,8 +459,9 @@ Kept apart: **`bribe`** (it is secret and a crime, and others may `report` it) a
 9. ~~Opinion aspects~~: moved to [A09](A09-opinion-system.md) (2026-12-09).
 10. ~~Update ACTIONS.md and AI_CHARACTERS.md when Final~~: yes (2026-12-09).
 
-**All questions in this report are now answered.** The opinion part continues in A09. **Can A08 be marked
-Final?** Then ACTIONS.md and AI_CHARACTERS.md are updated as agreed.
+**All questions in this report are now answered.** The opinion part continues in A09.
+**Final: not yet (owner, 2026-12-09):** A08 waits until **[A10](A10-jobs.md) (jobs) is done**, because the jobs
+give new natural actions (A10 §4.6). Then A08 becomes Final, and ACTIONS.md and AI_CHARACTERS.md are updated.
 
 ## 7. The owner's decision
 *(to be filled in when Final. Answers so far are in §3.3; TRAITS.md decision 14 (Taciturn) was added at the

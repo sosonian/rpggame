@@ -658,10 +658,9 @@ the trait for a while, the trait may be **lost**; if it stays strong, the trait 
 4. ~~Spill~~: answered 2026-12-09 (Option B).
 5. ~~Overall opinion~~: answered 2026-12-09 ((c) both).
 6. ~~Top 8 in the AI prompt~~: answered 2026-12-09 (OK).
-7. ~~Concepts start from traits~~: answered 2026-12-09 (yes). **Now: please check the candidate list in §4.6.1**:
-   add, remove or rename? Are +50 / −40 good starting values? Keep ~15 for the small prototype?
-8. ~~Write the spill rules~~: done (§4.10). **Please check the 12 rules, the sizes, the ±40 limit and the
-   "one step only" rule.**
+7. ~~Concepts start from traits~~: answered 2026-12-09 (yes). ~~The candidate list in §4.6.1~~: **the list is
+   OK** (owner, 2026-12-09).
+8. **Spill rules** (§4.10): **to be decided together with [A10](A10-jobs.md)** (owner, 2026-12-09).
 9. ~~Outcome spill~~: answered 2026-12-09 (yes; more traits resist, e.g. devout faith). **Now: please check the
    table of resisting traits and values in §4.11.1 point 3, and the ×0.1 floor. And the age factors in point 3b
    (×1.5 to ×0.6), for every opinion change? And experience in point 3c (fields, how it is measured, ×1.0 to

@@ -304,6 +304,9 @@ Tobin learns Bowyery ×1.6 as fast as Brann.
 - **Chapter 1:** choose 20–25 jobs from the ~50 in §4.2.
 
 ## 6. Questions for the owner
+*Status (2026-12-09): the owner is still thinking about these. A08 waits for this report, and A09 question 8
+(spill rules) is decided together with it.*
+
 1. ~~Option A, B or C~~: the owner's rules (2026-12-09): several experiences per job; fields and skills (§3.1,
    §4.5).
 2. **The fields** (§4.1, §4.5.2): the 10 job groups **plus People and Learning** = 12. Right? Merge Command into
