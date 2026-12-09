@@ -89,6 +89,14 @@ don't want to be involved in trouble).
   **Brann's looks**, −30*. Five bands are enough, but **the words depend on what the opinion is about** (§4.5.1).
 - **Impulsive ×2, Cautious ×0.3 for `brawl`:** OK.
 
+**Fourth round of answers (2026-12-09):**
+- **Merging (§4.6):** the recommendation is accepted: **`ask_for`** (things) and **`request`** (deeds), with the
+  merges for giving (`give`), trading (`trade`) and answering (`agree` / `refuse`).
+- **Opinion aspects:** the owner wants a **richer system**, e.g. *what is Mira's opinion of **the sword Aldric's
+  father gave him**?* This moves to a new report, [A09](A09-opinion-system.md). §4.5.1 here stays as the starting
+  point.
+- **When A08 is Final:** update [ACTIONS.md](../ACTIONS.md) and [AI_CHARACTERS.md](../AI_CHARACTERS.md).
+
 ## 4. Analysis
 ### 4.1 Goals
 **What a goal is made of (proposal, from answers 1 and 3):**
@@ -442,17 +450,17 @@ Kept apart: **`bribe`** (it is secret and a crime, and others may `report` it) a
 1. ~~Value~~: answered 2026-12-09 (both).
 2. ~~Ending early~~: answered 2026-12-09 (depends on the plan; `done_when` = `any` / `all`, yes).
 3. ~~Goal types~~: answered 2026-12-09 (enough for the prototype; more for the Chapter 1 demo).
-4. **Merging actions** (§4.6): Option A + `request` (recommended), Option B (one `ask` for everything), or
-   Option C (keep as is)? And the merges for giving, trading and answering in §4.6.2?
+4. ~~Merging actions~~: answered 2026-12-09 (`ask_for` + `request`; `give`, `trade`, `agree` / `refuse`).
 5. ~~AI listeners' words~~: answered 2026-12-09 (option 2 for the small demo, also for `chat`; option 3 noted
    for later, §4.4).
 6. ~~`believe` is real or shown~~: answered 2026-12-09 (real; the teller hears a separate `express`).
 7. ~~Opinion words~~: answered 2026-12-09 (who, what, value; five bands; words by aspect).
 8. ~~Impulsive / Cautious multipliers~~: answered 2026-12-09 (OK).
-9. **Opinion aspects** (§4.5.1): is the list of aspects right? And is the **overall** opinion (a) its own number,
-   or (b) made from the aspects? Proposal: (a) for the small demo, (b) considered for Chapter 1.
-10. When this report is Final, the opinion change touches [AI_CHARACTERS.md](../AI_CHARACTERS.md) (opinions with
-    reasons) and the merges touch [ACTIONS.md §3](../ACTIONS.md). OK to update both then?
+9. ~~Opinion aspects~~: moved to [A09](A09-opinion-system.md) (2026-12-09).
+10. ~~Update ACTIONS.md and AI_CHARACTERS.md when Final~~: yes (2026-12-09).
+
+**All questions in this report are now answered.** The opinion part continues in A09. **Can A08 be marked
+Final?** Then ACTIONS.md and AI_CHARACTERS.md are updated as agreed.
 
 ## 7. The owner's decision
 *(to be filled in when Final. Answers so far are in §3.3; TRAITS.md decision 14 (Taciturn) was added at the
