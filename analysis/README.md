@@ -35,6 +35,7 @@ WARFARE.md, ITEMS.md) hold only the **agreed design**.
 | A08 | [Goals of a plan, and responses to actions](A08-plan-goals-and-responses.md) | 2026-12-09 | **Draft** | — |
 | A09 | [A richer opinion system: opinions about anything](A09-opinion-system.md) | 2026-12-09 | **Draft** | — |
 | A10 | [Jobs, and the experience they give](A10-jobs.md) | 2026-12-09 | **Draft** | — |
+| A11 | [Performance and cost of using AI for spill](A11-ai-spill-cost.md) | 2026-12-10 | **Draft** | — |
 
 ## Template for a new report
 

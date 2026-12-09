@@ -27,6 +27,7 @@ demo**: a frontier town in one county, facing an enemy invasion.
 | [STORY.md](STORY.md) | The story and plot: chapters, settings, how one chapter leads to the next |
 | [MAP.md](MAP.md) | Maps and places: the Chapter 1 frontier town, its places and surroundings (started) |
 | [MEMORIES.md](MEMORIES.md) | The memory (information storage) system: what is stored, forgetting, the memory inventory |
+| [TODO.md](TODO.md) | **The owner's to-do list** of undecided questions from the analysis reports. When the owner decides one, mark it **Solved** there too |
 | [analysis/](analysis/README.md) | **Analysis reports**, one per piece of analysis work, with an index and a template |
 | [prototype/](prototype/README.md) | **The tiny prototype** (web page) from [analysis/A07](analysis/A07-tiny-prototype.md). Throwaway test code, not game code |
 

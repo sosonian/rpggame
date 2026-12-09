@@ -635,6 +635,93 @@ the trait for a while, the trait may be **lost**; if it stays strong, the trait 
    and courage) thinks less of him; Lise (values kindness) cares less.
 8. **Spill on others** (step 4 of §4.11.1): Lise sees him maimed → her courage −8.
 
+### 4.12 Spill decided by the AI (the owner's idea, 2026-12-10)
+
+> **Status (owner, 2026-12-10): only an idea so far.** Its performance and cost are analysed in
+> [A11](A11-ai-spill-cost.md).
+
+**The owner:** *"The 12 rules of spill aren't enough. When an effect lands on a character, there is a **chance
+to trigger spill** (change one or more opinions of this character). What about using **AI** to do that?"*
+
+**Why 12 rules are not enough:** life has too many cases. In the Tilted Cup example, the rules see only *"Brann
+mocked the sword"*. They can't see that **Mira laughed** at the joke, that Lise looked away, or that Aldric is
+now ashamed in front of the woman he likes. An AI reading the scene can.
+
+**What it fits:** [AI_CHARACTERS.md §4.1](../AI_CHARACTERS.md) already says: *opinion maths: rules (AI may suggest
+changes)*, and *the AI proposes, the game decides* (§4.2). The owner's idea uses this for spill.
+
+#### 4.12.1 Step 1: does this effect trigger spill? (rules, a chance)
+**An effect** is anything that lands on a character: an action done to them, an outcome (wounded, robbed,
+praised), or something they **see** that matters to them.
+
+**Chance to trigger (proposal):**
+> chance = **base by size** × emotion × age × experience × traits
+
+| Effect size | Examples | Base chance |
+|---|---|---|
+| Small | A joke, a small gift, a rude word | 10% |
+| Medium | An insult in public, a real gift, being cheated | 40% |
+| Large | Maimed, robbed of savings, a betrayal, a life saved | 90% |
+
+- **Emotion:** a strong emotion (level 2–3) raises it (×1.5).
+- **Age and experience:** A09 §4.11.1, 3b and 3c.
+- **Traits:** Impulsive ×1.3, Patient ×0.7.
+
+If the roll fails, nothing more happens (cheap). Most small things do **not** trigger spill.
+
+#### 4.12.2 Step 2: which opinions change? (AI proposes, rules check)
+**The AI is asked:** *"This happened to you. Which of your opinions change, and why?"* It gets the event (who did
+what, who saw it), the character's traits, emotions, values and the top opinions (§4.9).
+
+**It answers with up to 3 changes** (proposal), each: **subject, aspect, change, reason**. Example:
+
+> **The event:** Brann mocks Aldric's father's sword in the Tilted Cup. Mira laughs. Lise looks away.
+> **Aldric's AI answers:**
+> - Brann (overall): **−25**, *"he mocked my father's sword"*
+> - Mira (overall): **−8**, *"she laughed with him"*
+> - Lise (kindness): **+5**, *"she did not laugh"*
+
+**The rules check each change (proposal):**
+
+| Check | Example of a refused change |
+|---|---|
+| **He must know the subject** (a memory of it) | Changing his opinion of someone he never met |
+| **The subject must be linked to the event** (in it, saw it, owns or made the thing…) | "Tobin −10" when Tobin was not there and has no link |
+| **Size limit:** ±40 per change (bigger only for large outcomes, A09 §4.11.1); **values (concepts) at most ±5** (they change slowly) | "Courage −60" after a joke |
+| **At most 3 changes** per effect | A list of 10 |
+| **Age, experience, resisting traits** scale the size (A09 §4.11.1, 3–3c) | (the rules apply them after the AI) |
+
+Accepted changes go into the opinions with the AI's **reason**, so the player can always see **why**.
+
+#### 4.12.3 Who decides, by tier (proposal)
+Calling the AI for every effect of every character would be **too many calls** (cost, and the 20-second throttle in
+the prototype). So:
+
+| Character | How spill is decided | Extra AI calls |
+|---|---|---|
+| **AI-played** (tier 1–2: Aldric, Mira) | The triggered spills **wait** and go into the **next AI call** they make anyway (plan, reaction, option 2 reply, A08 §4.4). Their answer gets one more part: *"opinion changes"* | **None** (the prompt is a bit longer) |
+| **AI-played, large effect** | Asked **at once** (maimed, betrayed): it matters now | +1 call (rare) |
+| **Rule-run, important** (tier 3 in the story's focus) | A **night reflection**: one AI call at night handles the day's triggered spills for **several** characters together | 1 call per night |
+| **Background** (tier 3) | The **12 fixed rules** (§4.10) only | None |
+| **No AI available** (the page opened locally) | The 12 fixed rules for everyone | None |
+
+So the **12 rules stay**: as the fallback, for background characters, and as **examples** in the AI prompt (so the
+AI's changes stay in line with the rules' style).
+
+#### 4.12.4 Good and bad
+
+| | Fixed rules only (§4.10) | AI spill (§4.12) |
+|---|---|---|
+| Covers every case | No | **Yes**: the AI sees the whole scene |
+| Surprising, human reactions | Few | **Many** (Mira laughed → she lost points) |
+| Same event → same result | Yes (easy to test) | No (but each change has a reason; the trace logs it) |
+| Cost | None | Small for AI characters (no extra calls); 1 call per night for important rule-run ones |
+| Risk | Flat | The AI may over-react → the rules' limits stop it |
+
+**Rough count for the small prototype:** about 20 effects per character per game day; with the chances above,
+about **4–5 spills** per character per day. For Aldric and Mira these ride on calls they make anyway; for the
+other 8, one night reflection call. Cost: about **+1 call per game day**.
+
 ## 5. Recommendation
 - **Opinion record:** holder, subject, aspect, value, reasons (§3.1).
 - **Subjects:** people, items, kinds of items, places, groups, and **concepts** (every trait, plus a few ideas
@@ -644,7 +731,9 @@ the trait for a while, the trait may be **lost**; if it stays strong, the trait 
   stories can be found through marks, records and recognising (§4.7).
 - **Beliefs about others' opinions** are memories; importance and Good Memory / Forgetful decide how long they
   last (§4.8).
-- **Spill: Option B** (owner), with the 12 fixed rules in §4.10.
+- **Spill: Option B** (owner), with the 12 fixed rules in §4.10, **plus AI spill** (owner's idea, §4.12): a
+  chance to trigger, the AI proposes up to 3 changes, the rules check them. AI characters: inside calls they make
+  anyway; important rule-run characters: a night reflection; background: the 12 rules.
 - **Concepts:** start from traits (owner); ~40 candidates, ~15 for the small prototype (§4.6.1).
 - **Outcomes change values; values change traits** (owner's idea): outcome spill by size and chance, with resisting
   traits; personality traits lost or gained at night when the value crosses a line (§4.11).
@@ -660,7 +749,15 @@ the trait for a while, the trait may be **lost**; if it stays strong, the trait 
 6. ~~Top 8 in the AI prompt~~: answered 2026-12-09 (OK).
 7. ~~Concepts start from traits~~: answered 2026-12-09 (yes). ~~The candidate list in §4.6.1~~: **the list is
    OK** (owner, 2026-12-09).
-8. **Spill rules** (§4.10): **to be decided together with [A10](A10-jobs.md)** (owner, 2026-12-09).
+8. **Spill rules** (§4.10): **the owner is reviewing them** (2026-12-09). They are **related to
+   [A10](A10-jobs.md)** (jobs and experience), but **do not fully depend on it**. **The owner (2026-12-10): the 12
+   rules are not enough; use AI** → §4.12. Please check:
+   - the trigger chances (10% / 40% / 90%, §4.12.1);
+   - up to 3 changes, ±40, values ±5, and the other checks (§4.12.2);
+   - who decides, by tier: inside existing calls, a night reflection, rules for background (§4.12.3).
+   - **Answered in [A11 §7](A11-ai-spill-cost.md) (owner, 2026-12-10):** Option D (rules first, AI corrects),
+     tested in the small demo with Sonnet 5.5 and a night reflection; new rules are decided by the owner from
+     the play logs. The chances and checks above are still open.
 9. ~~Outcome spill~~: answered 2026-12-09 (yes; more traits resist, e.g. devout faith). **Now: please check the
    table of resisting traits and values in §4.11.1 point 3, and the ×0.1 floor. And the age factors in point 3b
    (×1.5 to ×0.6), for every opinion change? And experience in point 3c (fields, how it is measured, ×1.0 to
