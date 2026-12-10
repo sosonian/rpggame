@@ -21,18 +21,22 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 - [x] **Solved** (2026-12-10): report opened: [A12](analysis/A12-desire-and-daily-needs.md) (Draft). It also
   covers **daily needs** (eat, drink, sleep: skip by chance, forced when very low).
 - [ ] Answer A12's questions (§8):
-  - [ ] Q1 one Satisfaction number, one per intent, or one number with reasons? The name?
-  - [ ] Q2 what raises and lowers it, and by how much
-  - [ ] Q3 fading: −3 a day; towards 0 or a resting value; the trait table (Lazy slower: owner; ×0.6?)
-  - [ ] Q4 low bands, risky choices, coping actions (Stress: owner's design, now in A13)
+  - [x] **Solved** (2026-12-10) Q1: D3, one number with reasons. (The name: "Satisfaction" for now.)
+  - [x] **Solved** (2026-12-10) Q2: what raises and lowers it: yes
+  - [ ] Q3 fading: −3 a day; to 0 (R1), to a resting value (R2), or to 0 plus small daily joys (R3)? (explained
+    in A12 §3.5.1); the trait table (Lazy slower: owner; ×0.6?)
+  - [x] **Solved** (2026-12-10) Q4: bands, risky choices, coping actions accepted (Stress: now in A13)
   - [ ] Q5 a new aim below 40: a chance that grows each day without an aim (owner); +10% a day, Lazy +5%,
-    Diligent +15%? The main ambition stays?
+    Diligent +15%? Only intents are replaced; the life goal stays (§3.9)
   - [x] **Solved** (2026-12-10) Q6: acting against one's values, lies and pretending all raise the one Stress degree
   - [ ] Q7 daily needs: one per need, one degree, or both? Add Tired?
   - [ ] Q8 skip chances; does skipping lower satisfaction?
   - [ ] Q9 the priority order
   - [ ] Q10 the player: same needs? Satisfaction?
   - [ ] Q11 animals use the same needs later?
+  - [ ] Q13 life goal and intents (§3.9, the owner's design 2026-12-10: life goal only for Ambitious, single;
+    intents for everyone, several, reasonable, middle term): check the details (how many intents, 3–20 days,
+    milestones, losing or gaining Ambitious, progress pays out in parts; the player's life goal?)
   - [x] Q12 the Stress details: **moved to A13** (see the stress system below)
 - **The owner's idea:**
   - Each character has a **desire degree**, a measure of how satisfied they are.
@@ -92,6 +96,87 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 - **Links to check:** Stress from sickness and wounds ([A13 §4.1](analysis/A13-stress-system.md)); pain makes
   sleep short; outcome spill from being maimed ([A09 §4.11](analysis/A09-opinion-system.md)); animals' health
   ([ITEMS.md](ITEMS.md): "animals have health instead of durability").
+
+### 1d. Romance system (owner, 2026-12-11)
+- [x] **Solved** (2026-12-11): report opened: [A14](analysis/A14-romance-system.md) (Draft).
+- [ ] Answer A14's questions (§7):
+  - [x] **Solved** (2026-12-11) Q1: L2, attraction + affection
+  - [x] **Solved** (2026-12-11) Q2: preference set at creation; the owner decides it for important AI characters;
+    random (based on other attributes) for others
+  - [x] **Solved** (2026-12-11) Q3: sources = spark (−5 to +5), looks, shared values, standing and wealth, the
+    hidden desire; all through perception (A14 §4.2). Sizes still to check
+  - [ ] Q4 the stages and their numbers (30 / 50 / 80)
+  - [ ] Q5 intent chances: "win her heart" 5% a night, "marry her" 3%; values and traits
+  - [ ] Q6 rejection: its costs, and what happens next by traits
+  - [ ] Q7 marriage: who consents; a wedding in Chapter 1? Eloping?
+  - [ ] Q8 rivals and secret romance
+  - [ ] Q9 the player: no hidden attraction numbers; AI characters may court the player
+  - [ ] Q10 move `propose_marriage` to Chapter 1?
+  - [ ] Q11 a "loves beauty" trait, and its name (Beauty-lover?)
+  - [ ] Q12 the hidden desire: ~~who has it~~ (by age, owner 2026-12-11); size (+40 / −20?), qualities, the
+    realisation moment
+  - [ ] Q13 deeds work through perception; attraction has no fading of its own?
+  - [ ] Q14 a new trait pair (owner, 2026-12-11): loves many / loves one. Names (Amorous / Devoted?) and effects
+    (A14 §4.13)
+- **The owner's idea:** a system for love and romance. Intents like **"win someone's heart"** and **"want to
+  marry her"** come out of this system (they are intents, not a life goal: [A12 §3.9](analysis/A12-desire-and-daily-needs.md)).
+- **To design:**
+  - [ ] **Attraction:** how love starts: looks (Comely), traits, shared time, kindness, gifts; the **love**
+    aspect of opinions ([A09](analysis/A09-opinion-system.md))
+  - [ ] **From love to intents:** when a love opinion is high enough, the chance to form "win her heart", then
+    "marry her" (steps, each a middle-term intent)
+  - [ ] **Courting:** the actions (`invite`, gifts, talk, …) and how the other person answers; love that is
+    **not returned**
+  - [ ] **Rivals and Jealousy** (e.g. Corin and Brann both want Lise, A09 §4.6.1)
+  - [ ] **Marriage:** who must agree (family, lord), status and wealth, weddings; ambitious marriages for power
+  - [ ] **Values:** characters who value love or family highly form such intents more often and gain more
+    satisfaction from them
+  - [ ] **Secret and dangerous romance** (PLAN.md §6.3: lover, soulmate), and what happens after marriage
+    (family, children)
+  - [ ] **The player:** can the player court and marry? How do AI characters court the player?
+- **Links to check:** relationships in [PLAN.md §6.3](PLAN.md); "propose marriage" as an important AI decision
+  ([AI_CHARACTERS.md §4](AI_CHARACTERS.md)); Satisfaction and intents ([A12](analysis/A12-desire-and-daily-needs.md));
+  Stress from love that is not returned ([A13](analysis/A13-stress-system.md)).
+
+### 1e. Intimacy: sex actions, the prostitute job, and a trait pair (owner, 2026-12-11)
+- [x] **Solved** (2026-12-11): report opened: [A15](analysis/A15-intimacy.md) (Draft). The game is **18+** (owner).
+  It also covers the owner's story case: a **female player** with a goddess's looks bargains with the enemy
+  general for **mercy to the citizens**.
+- [ ] Answer A15's questions (§7):
+  - [x] **Solved** (2026-12-11) Q1: text only, a few frank words (no pictures)
+  - [x] **Solved** (2026-12-11) Q2: sexual content only for characters 18+; the player is asked at creation
+    (the rule covers all characters)
+  - [x] **Solved** (2026-12-11) Q3: the actions, plus `make_love` and `fondle` (check: make_love = with love,
+    lie_with = without?)
+  - [x] **Solved** (2026-12-11) Q4 sexual violence: needed by the story, but never described: only a short report
+    in words; never a player action; adults only; consequences played
+  - [x] **Solved** (2026-12-11) Q5: Lustful / Chaste OK
+  - [x] **Solved** (2026-12-11) Q6: prostitute: shady trades in Chapter 1 (her own house); formal job with a club
+    or brothel in a big city later; faith and law: not a good job; **faith and law modelled on the Christian
+    Middle Ages of Western Europe**
+  - [x] **Solved** (2026-12-11) Q7: looks → the player character creation module (idea 1f)
+  - [x] **Solved** (2026-12-11) Q8: hidden desire by age: 16–30 60%, 30–40 30%, 40–50 10%, over 50 none
+  - [x] **Solved** (2026-12-11) Q8b: "mercy" depends on the story: go home, no sack, or spare all lives after a
+    bloody siege
+  - [x] **Solved** (2026-12-11) Q9: effects accepted
+  - [x] **Solved** (2026-12-11) Q10: Claude writes the scenes: the manner, feelings and reactions; no anatomy,
+    no step-by-step detail
+- [ ] **⚠ IMPORTANT, when we build the game:** add the intimacy writing rule to the **AI prompt** (the box in
+  [A15 §3.1](analysis/A15-intimacy.md))
+
+### 1f. Player character creation (owner, 2026-12-11)
+- [ ] Open an analysis report for it (the owner will design this module).
+- **The owner's rules so far:**
+  1. A **total number of points** to spend on attributes. Putting **looks** (or anything) at the **top** leaves
+     less for the others.
+  2. **The total is random**, so a player might sometimes get a character with **all attributes at the top**.
+  3. But the heart of the game is the **story** built from the player's choices and other characters'
+     reactions: an all-top character may **not** have a great, touching story, and is **not always welcome** to
+     other characters (e.g. Jealous, Envious, suspicious).
+  4. There are **hidden attributes**, not shown to the player.
+- **Also to decide here:** age at start (16+; sex-related content only if 18+ and chosen, A15), man or woman,
+  starting position (STORY.md §2), looks (a top level such as **Beautiful**, A15 §4.5), traits, the attraction
+  preference and hidden desire (A14).
 
 ### 2. Animal characters
 - [ ] Open an analysis report for it.
@@ -176,7 +261,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 - [ ] Q2 The fields: 10 job groups + People + Learning = 12? Merge Command into Soldiering?
 - [ ] Q3 Religious jobs for Chapter 1? A monastery near the town? The wise woman?
 - [ ] Q4 Which 20–25 jobs for the Chapter 1 demo? Which are starting positions?
-- [ ] Q5 Design the world's religion first (maybe a new report)?
+- [ ] Q5 Design the world's religion first (maybe a new report)? (Owner, 2026-12-11: the faith and law are
+  **modelled on the Christian Middle Ages of Western Europe**, A15.)
 - [ ] Q6 Is the skill list under each field right?
 - [ ] Q7 Growth: skill +2 / field +1 per finished piece; less for easy work; teachers ×2?
 - [ ] Q8 Working level = skill + field × 0.5; learning ×(1 + field / 100)?

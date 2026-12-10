@@ -23,7 +23,8 @@ The owner wants **two systems** that move every character:
 What should each one look like, and how do they work together?
 
 ## 2. What we already know
-- **Intents** (AI_CHARACTERS.md §5.1): every character has **one main ambition** and **1–3 current aims**, each with
+- **Intents** (AI_CHARACTERS.md §5.1): every character has **one main ambition** and **1–3 current aims** (the owner
+  changes this in §3.9: only Ambitious characters have a life goal), each with
   a strength (0–100), a reason, progress and a status. Today: *"Achieved: a new ambition grows from it."*
 - **Three layers** (AI_CHARACTERS.md §5.3): ambition (*why*) → plan (*what*, written by the AI) → actions
   (*how*, run by the rules).
@@ -46,9 +47,9 @@ What should each one look like, and how do they work together?
 |---|---|---|---|
 | **D1. One number** | Each character has one **Satisfaction** (0–100). Every intent feeds it | Simple; easy to show and test; matches the owner's words ("the desired degree") | Does not tell **which** desire is unhappy |
 | **D2. One per intent** | Each intent has its own satisfaction | Knows exactly what is wrong | Many numbers; hard to say "how happy is he overall?"; more work for the AI prompt |
-| **D3. One number with reasons** *(proposal, recommended)* | Like D1, but every change records **a reason** and **which intent** (like opinions in A09) | Simple to use, and the AI and the log can still see **why** he is unhappy | A little more data than D1 |
+| **D3. One number with reasons** *(**chosen by the owner, 2026-12-10**)* | Like D1, but every change records **a reason** and **which intent** (like opinions in A09) | Simple to use, and the AI and the log can still see **why** he is unhappy | A little more data than D1 |
 
-### 3.2 The Satisfaction number (proposal, D3)
+### 3.2 The Satisfaction number (D3, chosen by the owner, 2026-12-10)
 - **Range 0–100.** A new character starts at **50** (story characters: set by the writer).
 - **Bands** (names shown to the player, like emotion levels):
 
@@ -60,7 +61,7 @@ What should each one look like, and how do they work together?
 | 10–24 | **Frustrated** | Takes bigger risks; may gain Stress |
 | 0–9 | **Desperate** | May do **unreasonable** things (§3.6) |
 
-### 3.3 What raises it (proposal)
+### 3.3 What raises it (accepted by the owner, 2026-12-10)
 
 | Cause | Change | Example |
 |---|---|---|
@@ -71,7 +72,7 @@ What should each one look like, and how do they work together?
 
 The change is scaled by the **intent's strength** (strength 100 = full change; strength 40 = 40%).
 
-### 3.4 What lowers it (proposal)
+### 3.4 What lowers it (accepted by the owner, 2026-12-10)
 
 | Cause | Change | Example |
 |---|---|---|
@@ -96,11 +97,80 @@ character, doing nothing, reaches Restless in about 10 days.)
 | **Lazy** (owner, 2026-12-10) | **slower**; proposal ×0.6 | Doesn't mind when nothing happens |
 | **Diligent** (proposal, the opposite of Lazy) | ×1.2 | Feels empty without work to do |
 
-**Not fading below a floor?** A question for the owner (question 3): should satisfaction fade towards **0**, or
-towards a **resting value** set by traits (e.g. Content rests at 40, Ambitious at 15)?
+#### 3.5.1 Fading to 0, or to a resting value? (explained for the owner, 2026-12-10)
+**What a "resting value" is:** the level where satisfaction **stops fading** when nothing happens. With fading
+to **0**, a character who achieves nothing ends at 0 (Desperate). With a resting value, he ends at his **normal
+level**, for example 30 (Restless, but calm).
+
+**Why it matters: the math with fading to 0.** A normal man (no special traits) at 50, with no progress:
+
+| Day | Satisfaction (−3 a day) | Band | Stress from it (A13 §4.1) | Stress, normal working day (A13 §4.3: −1 a day) |
+|---|---|---|---|---|
+| 0–3 | 50 → 41 | Satisfied | 0 | goes **down** |
+| 4–8 | 38 → 26 | Restless | 0 | goes **down** |
+| 9–13 | 23 → 11 | **Frustrated** | +2 a day | net **+1** a day |
+| 14+ | 8 → 0 | **Desperate** | +4 a day | net **+3** a day: **Breaking** (80+) by about day 38, Insanity possible by about day 51 |
+
+So **with fading to 0, everyone who does not achieve things slowly breaks down**: the quiet farmer, the old
+widow, the Content baker. Fading to 0 only works if **every** character always has aims that make progress. The
+new-aim rule (§3.7) helps (below 40 → a new aim within a few days), but **rule-run background characters** have
+simple aims ("work, eat, save money") and may not make enough progress. The town could fill with desperate,
+stressed people for no story reason.
+
+**The good side of fading to 0:** strong pressure. Nobody can sit still; everyone is pushed to act. This is the
+owner's idea: satisfaction is "the main power that moves a character".
+
+**The outcome of fading to 0 with today's rules** (a small simulation, asked by the owner, 2026-12-10). Each
+character starts at Satisfaction 50 and Stress 10, works a normal day and sleeps well (A13 §4.3: −1 Stress a
+day). Gains use §3.3 (a step +1–3, a goal +worth × 3, all × the intent's strength):
+
+| Character | Gains (average) | Day 10 | Day 30 (end of Chapter 1) | Breaking (Stress 80+) |
+|---|---|---|---|---|
+| 1. **Stuck**: no progress at all | 0 | 20, Frustrated | **0, Desperate**; Stress 58 | **day 38** |
+| 2. **Ordinary worker**: a small step each day (+2), a small goal each week (worth 2), strength 60 | ≈ +1.7 a day | 36, Restless | **10, Frustrated**; Stress 13 | **day 53** |
+| 3. The same worker, **Content** (fades ×0.5) | ≈ +1.7 a day | 51, Satisfied | **55, Satisfied**; Stress 0 | never |
+| 4. The same worker, **Ambitious** (fades ×1.5) | ≈ +1.7 a day | 21, Frustrated | **0, Desperate**; Stress 56 | **day 38** |
+| 5. **Busy AI character**: steps +3 a day, a goal (worth 3) every 3 days, strength 80 | ≈ +5 a day | 66, Satisfied | **100, Fulfilled**; Stress 0 | never |
+
+**What this shows:**
+1. **There is no stable middle.** If a character's gains are **below 3 a day**, he sinks to 0 and breaks down;
+   **above 3 a day**, he climbs to 100 and stays there. Almost nobody stays near 50.
+2. **Everything depends on what counts as a "step".** If a day of ordinary work counts as a step towards "save
+   money", the worker may get enough; if not, every ordinary townsperson is Desperate by the end of Chapter 1.
+3. **An ordinary Ambitious worker breaks down as fast as a man with no progress at all** (Breaking by day 38).
+4. **The top is a problem too.** A busy character reaches **100 and stays there**, with no pressure left. (In real
+   play, an achieved aim is removed, so his gains stop and he fades again; the new-aim rule (§3.7) then starts him
+   again. That part works.)
+5. **The new-aim rule does not save the stuck ones:** a new aim gives no satisfaction by itself, only its
+   progress does.
+
+So fading to 0 **works only if every character's gains are tuned to about 3 a day**, which is hard for 100
+background characters with simple aims. This is the main reason for a resting value (R2) or small daily joys
+(R3).
+
+**Options:**
+
+| Option | How it works | Good | Bad |
+|---|---|---|---|
+| **R1. Fade to 0** | As now | Strongest push to act; simplest | Anyone without progress breaks down (above); needs good aims for **every** character |
+| **R2. Fade to a resting value** *(proposal, recommended)* | Fades −3 a day **down to** a resting value set by traits, and stops there | Ordinary people stay calm; only **real setbacks** (failures, losses, hunger) push them below. Still pushes to act: the resting value is **below 40**, so a new aim still comes (§3.7) | A little less pressure; one more number per character (from traits, so no extra work) |
+| **R3. Fade to 0, plus small daily joys** | Fades to 0, but a normal day gives small gains: a good meal +1, time with family or friends +1, a day's work done +1 | Ties satisfaction to daily life; feels warm | Many small rules to balance; hard to test |
+
+**Resting values for R2** (proposal):
+
+| Who | Resting value | Band at rest | What it means |
+|---|---|---|---|
+| Normal | **30** | Restless | Wants something, but calm; gets new aims (below 40) but **no Stress** (above 25) |
+| **Content** | 40 | Satisfied (at the edge) | Happy with an ordinary life; new aims come rarely |
+| **Lazy** | 35 | Restless | Drifts happily |
+| **Ambitious** | 20 | **Frustrated** | Can't sit still: an idle Ambitious man **slowly gains Stress** (+1 a day on a normal day), so he must act |
+| **Greedy** | 25 | Restless (at the edge) | Never quite satisfied |
+
+**With R2, the same normal man** settles at **30** after about 7 days and **stays there**: Restless, looking for
+a new aim, but not stressed. His Stress still falls on a normal day.
 
 ### 3.6 Low satisfaction: unreasonable behaviour and Stress
-**When Frustrated or Desperate, the character's choices change** (proposal):
+**When Frustrated or Desperate, the character's choices change** (accepted by the owner, 2026-12-10):
 - **Re-plans sooner.** For AI characters, falling into a lower band is an **AI trigger** (AI_CHARACTERS.md §5.4):
   the AI is told *"you are Frustrated, because …"* (with the reasons, D3).
 - **Accepts riskier plans:** risky actions' chance ×1.5 when Frustrated, ×2 when Desperate (on top of Impulsive /
@@ -145,8 +215,8 @@ only his job, his meals and his habits (§4.4).
 rule, there is first a **quiet time of enjoying it**, and the new aim comes only when satisfaction falls. It feels
 more human: after the promotion, Aldric celebrates for a while before he wants more.
 
-**What about the main ambition?** Proposal: only **current aims** are removed and replaced this way. The **main
-ambition** (life goal) stays until achieved or broken (question 5).
+**What about the life goal?** Only **intents** are removed and replaced this way. The **life goal** (only for
+Ambitious characters) stays until achieved or broken: see §3.9 (the owner's design, 2026-12-10).
 
 ### 3.8 How satisfaction moves characters: choosing what to do
 "Wants to gain more" means **choosing the actions and plans with the biggest expected gain**:
@@ -167,6 +237,67 @@ ambition** (life goal) stays until achieved or broken (question 5).
 | 9 | **Promoted to Captain** (+45 × 0.8 = +36); intent removed | **≈ 70** (Satisfied) |
 | 10–20 | Enjoys it; fades −3 a day | 70 → **≈ 37** |
 | 21–24 | Below 40, no aim: chance 10%, 20%, 30%… each night → **new aim**, on about day 23 (e.g. "become a knight", or "marry Mira") | |
+
+### 3.9 Three layers of wanting: life goal, intents, plans (the owner's design, 2026-12-10)
+**The owner's design:**
+1. **A new top layer: the life goal.** It takes a **long time** to achieve: a whole chapter, or even the whole
+   story.
+2. **Only characters with the trait Ambitious have a life goal.** Even an **AI-played** character has **no** life
+   goal if he is not Ambitious.
+3. **A life goal is single** (one per character). **Intents can be several**; some traits give a chance of
+   **more** intents.
+4. **Only a few people** have a chance to **gain** Ambitious.
+5. **Everyone else still has intents**, and an intent must be **reasonable** and reachable in the **middle term**.
+   Examples: a poor man wants to **earn 10 silver coins**; a farmer wants to **harvest 15 bushels**.
+
+| Layer | Who has it | How many | How long | Example |
+|---|---|---|---|---|
+| **Life goal** | **Only Ambitious** characters | **One** | A chapter or the whole story | Become lord of the county; found a merchant house; become a knight |
+| **Intent** | **Everyone** | One or more | Middle term (proposal: a few game days to a few weeks) | Earn 10 silver; harvest 15 bushels; become Captain; marry Mira |
+| **Plan → actions** | Everyone (AI or rules) | One at a time | Hours to days | Buy beer, hire a helper, sell to the garrison (AI_CHARACTERS.md §5.3) |
+
+**This changes AI_CHARACTERS.md §5.1**, where today **every** character has "one main ambition and 1–3 current
+aims". (Only when this report is Final.)
+
+**Details to fill in (proposals):**
+- **How many intents:** normally **1–2**. **Diligent**, **Greedy** and **Ambitious**: a chance of **one more**.
+  **Lazy** and **Content**: usually **1**.
+- **Middle term:** an intent should be reachable in about **3 to 20 game days** (Chapter 1 is about 30).
+- **Intents are measurable** where possible: an **amount** and a **target** (10 silver, 15 bushels, the rank of
+  Captain), like goals in A08.
+- **Intents come from the character's life:** his job (A10), his needs, his traits and memories. A poor man's
+  intents are small; a merchant's are bigger.
+- **The life goal feeds intents:** an Ambitious man's intents are usually **steps** towards his life goal
+  ("become Captain" on the way to "become a knight").
+- **Satisfaction from the life goal:** a **milestone** (a big step, e.g. becoming Captain on the way to
+  knighthood) gives **+10 to +20** on top of the intent's own gain. **Achieving** the life goal: **+60** or more.
+  An Ambitious man who achieves it may, by chance, choose a **new, bigger** life goal.
+- **Losing Ambitious** (A09 §4.11 trait changes, e.g. after being maimed): the life goal **fades and is
+  dropped**, maybe with a Stress cost (A13).
+- **Gaining Ambitious** is rare: e.g. through long Jealousy (TRAITS.md §2.4), a big success, or a turning point
+  (A09 §4.11). Proposal: a low chance, and only from such events.
+
+**Love and marriage are intents, not a life goal** (my advice, **accepted by the owner, 2026-12-11**):
+- **Marriage is an intent, open to everyone** ("win Mira's heart", "marry Mira"). It is born from **love** (a
+  high love opinion, A09), not from ambition. A long courtship is split into **steps**, each a middle-term intent
+  that pays out satisfaction.
+- **Values give non-Ambitious people their long-term direction.** A09 concepts (love, family, faith, loyalty…)
+  work as **life-long leanings**: a man who values family highly keeps forming intents like "marry", "build a
+  house for my children", and gains **more** satisfaction from intents that match his values. Most people have no
+  grand plan, but they know what matters to them.
+- **Ambitious people may still use marriage for ambition**, e.g. "marry into the Count's family" as a step or
+  milestone towards a life goal.
+- **How love intents appear** will be designed in a separate **romance system** ([TODO.md](../TODO.md), owner,
+  2026-12-11).
+
+**How this helps the fading problem (§3.5.1)** (proposal): if intents are **measurable**, then **every bit of
+progress can pay out** satisfaction. Proposal: an intent is worth a total gain (e.g. **+40** × strength), paid
+**in parts as progress is made**, and the rest when achieved.
+- *Example:* a poor man wants to earn 10 silver (strength 60) and earns 1 silver a day. Each silver pays
+  +40 × 0.6 ÷ 10 ≈ **+2.4** a day; he finishes on day 10.
+- That is close to the fading of −3 a day, so he **sinks only slowly** while working, and **jumps up** when he
+  reaches his aim. A clear answer to "what counts as a step" (§3.5.1, point 2).
+- It still needs to be checked against R1, R2 and R3 (question 3).
 
 ## 4. System 2: Daily needs (eat, drink, sleep)
 
@@ -246,14 +377,16 @@ Every moment, the rules pick the character's next action in this order (proposal
 - **Test it in the small demo** first (when the owner says to build it).
 
 ## 8. Questions for the owner
-1. **Desire:** option **D1, D2 or D3** (one number with reasons)? Is the name **Satisfaction** good, or another word?
-2. **Raises and lowers** (§3.3, §3.4): are the causes and sizes right?
-3. **Fading** (§3.5): −3 a day? Towards **0**, or towards a **resting value** set by traits? Is the trait table
-   right (with **Lazy ×0.6** and **Diligent ×1.2**, proposals)?
-4. **Low satisfaction** (§3.6): are the bands, the riskier choices and the coping actions right?
-   ~~Stress as a trait~~: the owner's design (2026-12-10): a **Stress degree** plus a **Stress emotion** ([A13](A13-stress-system.md)).
+1. ~~Desire~~: **D3**, one number with reasons (owner, 2026-12-10). *The name:* "Satisfaction" is used for now;
+   tell me if you want another word.
+2. ~~Raises and lowers~~ (§3.3, §3.4): **yes** (owner, 2026-12-10).
+3. **Fading** (§3.5): −3 a day? **Fade to 0 (R1), to a resting value (R2), or to 0 plus small daily joys (R3)?**
+   (Explained in §3.5.1, 2026-12-10.) Is the trait table right (with **Lazy ×0.6** and **Diligent ×1.2**,
+   proposals)?
+4. ~~Low satisfaction~~ (§3.6): the bands, the riskier choices and the coping actions: **accepted** (owner,
+   2026-12-10). Stress: the owner's design, a **Stress degree** plus a **Stress emotion** ([A13](A13-stress-system.md)).
 5. **New intents** (§3.7): a chance each night (owner), **+10% per day** without an aim, up to 90%? **Lazy +5%**,
-   **Diligent +15%** (proposal)? Only **current aims** are removed and replaced, and the **main ambition** stays? (This changes AI_CHARACTERS.md §5.1.)
+   **Diligent +15%** (proposal)? Only **intents** are removed and replaced; the **life goal** stays (§3.9).
 6. ~~Stress from acting against one's values~~: the owner (2026-12-10): it goes into the **one Stress degree**,
    with lies and pretending; no strain per mask ([A13](A13-stress-system.md)).
 7. **Daily needs:** option **N1, N2 or N3**? Add **Tired** as a body status?
@@ -263,6 +396,11 @@ Every moment, the rules pick the character's next action in this order (proposal
     player have **Satisfaction**, and does it do anything (e.g. Stress), or is it only shown?
 11. **Animals** (TODO new idea 2): should they later use the **same needs** system (eat, drink, sleep, plus mate)?
 12. ~~The Stress details~~: **moved to [A13](A13-stress-system.md) §7** (2026-12-10).
+
+13. **Life goal and intents** (§3.9, the owner's design): check the details: 1–2 intents (Diligent, Greedy,
+    Ambitious: a chance of one more; Lazy, Content: 1); middle term = 3–20 game days; measurable intents; life
+    goal milestones +10 to +20, achieved +60; losing or gaining Ambitious; **progress pays out** in parts (+40 ×
+    strength in total)? Does the **player** have a life goal (only if Ambitious)?
 
 ## 9. The owner's decision
 *(to be filled in when Final)*

@@ -38,6 +38,8 @@ WARFARE.md, ITEMS.md) hold only the **agreed design**.
 | A11 | [Performance and cost of using AI for spill](A11-ai-spill-cost.md) | 2026-12-10 | **Draft** | — |
 | A12 | [Desire (satisfaction) and daily needs](A12-desire-and-daily-needs.md) | 2026-12-10 | **Draft** | — |
 | A13 | [The stress system](A13-stress-system.md) | 2026-12-10 | **Draft** | — |
+| A14 | [The romance system](A14-romance-system.md) | 2026-12-11 | **Draft** | — |
+| A15 | [Intimacy: sex actions, the prostitute job, Lustful / Chaste, the general's bargain](A15-intimacy.md) | 2026-12-11 | **Draft** | — |
 
 ## Template for a new report
 
