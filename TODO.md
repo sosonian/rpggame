@@ -23,18 +23,17 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 - [ ] Answer A12's questions (§8):
   - [ ] Q1 one Satisfaction number, one per intent, or one number with reasons? The name?
   - [ ] Q2 what raises and lowers it, and by how much
-  - [ ] Q3 fading: −3 a day; towards 0 or a resting value; the trait table
-  - [ ] Q4 low bands, risky choices, coping actions (Stress: solved, owner's design §3.6.1)
-  - [ ] Q5 a new aim after 3 days below 40; the main ambition stays?
+  - [ ] Q3 fading: −3 a day; towards 0 or a resting value; the trait table (Lazy slower: owner; ×0.6?)
+  - [ ] Q4 low bands, risky choices, coping actions (Stress: owner's design, now in A13)
+  - [ ] Q5 a new aim below 40: a chance that grows each day without an aim (owner); +10% a day, Lazy +5%,
+    Diligent +15%? The main ambition stays?
   - [x] **Solved** (2026-12-10) Q6: acting against one's values, lies and pretending all raise the one Stress degree
   - [ ] Q7 daily needs: one per need, one degree, or both? Add Tired?
   - [ ] Q8 skip chances; does skipping lower satisfaction?
   - [ ] Q9 the priority order
   - [ ] Q10 the player: same needs? Satisfaction?
   - [ ] Q11 animals use the same needs later?
-  - [ ] Q12 the Stress details (§3.6.1): chances, Insanity, what raises it, fading; what an insane character does
-  - [x] **Solved** (2026-12-10) being reminded of a forgotten lie: +1 Stress if she can't remember, +2 if she
-    can; her answer by traits; chance to remember 60% / Forgetful 25% / Good Memory 90%
+  - [x] Q12 the Stress details: **moved to A13** (see the stress system below)
 - **The owner's idea:**
   - Each character has a **desire degree**, a measure of how satisfied they are.
   - It goes **up** when the character does something related to what they desire, for example:
@@ -54,6 +53,45 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - the Stress row in [AI_CHARACTERS.md §3](AI_CHARACTERS.md);
   - emotions vs mood (the open question in [TRAITS.md](TRAITS.md));
   - intents and plans ([A08](analysis/A08-plan-goals-and-responses.md), [IDEAS.md](IDEAS.md)).
+
+### 1b. The stress system
+- [x] **Solved** (2026-12-10): its own report: [A13](analysis/A13-stress-system.md) (Draft), moved out of A12.
+- Already decided (owner, 2026-12-10): a hidden **Stress degree** plus a visible **Stress emotion**; lies,
+  pretending and acting against one's nature raise the one degree (no strain per mask); work adds a little
+  (+0.5 a work day; hard ×2; Diligent ×0.5; Lazy ×1.5; liked work ×0.5); sleep and sickness or wounds count;
+  being reminded of a forgotten lie (+1 / +2; chance to remember 60% / 25% / 90%).
+- [ ] Answer A13's questions (§7):
+  - [ ] Q1 what raises it: low Satisfaction, bad needs, acting against one's nature, lies, pretending, sickness
+    and wounds (Maimed +10)
+  - [ ] Q2 what lowers it: sleep −1 / −0.5, fading −0.5 a day; `relax`, `pray`, kind words, confessing
+  - [ ] Q3 degree to emotion: ranges and nightly chances (10% / 25% / 50%)
+  - [ ] Q4 the effects of Strained, Stressed, Breaking
+  - [ ] Q5 Insanity: 90+ for 10 days, 5% a night; what an insane character does
+  - [ ] Q6 the player has Stress too?
+  - [ ] Q7 when Final: into TRAITS.md and PLAN.md, or its own plan document?
+  - [ ] Q8 the starving example (§4.7): needs counted per game day? Level 2 hunger gives Stress? Hunger makes
+    sleep short? (Death by hunger → the body health system, 1c)
+
+### 1c. Body health system (owner, 2026-12-10)
+- [ ] Open an analysis report for it.
+- **Why:** the starving example in [A13 §4.7](analysis/A13-stress-system.md) showed that we have **no rules** for
+  health: when hunger, illness or wounds make a character **ill or kill him**, and which comes first, madness or
+  death.
+- **To design:**
+  - [ ] **Health itself:** one health number, or health per body part, or only health traits?
+  - [ ] **Wounds:** light, serious, crippling, deadly ([WARFARE.md §4](WARFARE.md)); how they heal, get worse
+    (infection) or become lasting traits (Wounded, Maimed, Scarred)
+  - [ ] **Illness:** catching it (Cold + Hungry, plague), getting better or worse, spreading to others
+  - [ ] **Needs and health:** how long at Starving, Parched, Freezing, Exhausted before illness or death
+    (TRAITS.md §2.4 says only "can cause illness or death")
+  - [ ] **Healing:** `rest` / `sleep`, `treat` ([ACTIONS.md](ACTIONS.md)), healers, barber-surgeons, wise
+    women, monks ([A10](analysis/A10-jobs.md)), herbs and remedies ([ITEMS.md](ITEMS.md))
+  - [ ] **Age:** health falls with age; old age as a cause of death ([PLAN.md §4.2, §6.1](PLAN.md))
+  - [ ] **Death:** the chance of death, and for the player: **game over** ([PLAN.md §4.2](PLAN.md))
+  - [ ] **Health traits:** Wounded, Maimed, Scarred, Ill, Strong, Sickly ([TRAITS.md §3](TRAITS.md), candidates)
+- **Links to check:** Stress from sickness and wounds ([A13 §4.1](analysis/A13-stress-system.md)); pain makes
+  sleep short; outcome spill from being maimed ([A09 §4.11](analysis/A09-opinion-system.md)); animals' health
+  ([ITEMS.md](ITEMS.md): "animals have health instead of durability").
 
 ### 2. Animal characters
 - [ ] Open an analysis report for it.
@@ -75,7 +113,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 - **Open questions:**
   - [x] **Solved** (owner, 2026-12-10): **a Stress degree** (hidden, 0–100) **plus the Stress emotion**
     (visible). Lies and pretending raise the one degree; **no strain per mask**. Being reminded of a lie raises
-    it again. Written into [A12 §3.6.1](analysis/A12-desire-and-daily-needs.md).
+    it again. Now in [A13](analysis/A13-stress-system.md).
   - [ ] Which traits make pretending easier or harder? (Deceitful, Schemer: easier; Honest: harder.)
   - [ ] How can the discomfort be lowered? (e.g. being alone, telling the truth to a trusted friend,
     `hear_confession`, `pray`, drinking)

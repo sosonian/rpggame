@@ -93,6 +93,8 @@ character, doing nothing, reaches Restless in about 10 days.)
 | **Ambitious** | ×1.5 | Always wants more |
 | **Greedy** | ×1.3 | Never enough |
 | **Impulsive** | ×1.3 | Bored quickly |
+| **Lazy** (owner, 2026-12-10) | **slower**; proposal ×0.6 | Doesn't mind when nothing happens |
+| **Diligent** (proposal, the opposite of Lazy) | ×1.2 | Feels empty without work to do |
 
 **Not fading below a floor?** A question for the owner (question 3): should satisfaction fade towards **0**, or
 towards a **resting value** set by traits (e.g. Content rests at 40, Ambitious at 15)?
@@ -106,57 +108,10 @@ towards a **resting value** set by traits (e.g. Content rests at 40, Ambitious a
 - **Coping actions** (proposal): drink too much (`drink` → Drunk), `brawl`, gamble, quarrel, sulk at home, pray
   for hours (Zealous), wander off, `steal`, leave town. Which one is chosen depends on traits and emotions.
 
-### 3.6.1 Stress: a degree and an emotion (the owner's design, 2026-12-10)
-**The owner's design** (it replaces the earlier proposal here, where Stress was only a temporary trait):
-
-1. **Two parts:**
-   - a hidden **Stress degree** (0–100), like Satisfaction;
-   - a visible **Stress emotion** (a temporary trait, labelled Emotion, TRAITS.md §2.2).
-2. **When the degree is high**, there is a **high chance** to get the **Stress emotion**. Then the character
-   **shows** others that he is stressed (they can see it, like other emotions).
-3. **Hiding it costs more:** if he **pretends** not to be stressed (the new action `pretend`, TODO idea 4), the
-   **degree goes up further**.
-4. **Insanity:** if the degree stays **at the top for a very long time**, he may gain **Insanity** (a lasting trait).
-5. **Any life degree** that stays **low for a while** pushes the Stress degree up: low **Satisfaction**, and
-   needs at a bad level (Hungry, Thirsty, Tired) for long.
-6. **Fading:** Stress fades **like a memory, but much slower**.
-7. **No strain per mask.** Lies and pretending raise the **one** Stress degree. Example:
-   - Mira lies to Aldric → her Stress **rises** (only **a little** if she is a person who likes to lie, e.g.
-     Deceitful).
-   - Later, both may **forget** the lie (memories fade, [MEMORIES.md](../MEMORIES.md)).
-   - When Aldric **brings up** the thing she lied about, Mira's Stress **rises again** (she is reminded).
-   - If she **lies again**, it rises **higher again**.
-
-**Details to fill in (proposal, numbers to check):**
-
-| Part | Proposal |
-|---|---|
-| **Degree → emotion** | Each night: degree 40–59 → 10% chance of Stress level 1 (**Strained**); 60–79 → 25%, up to level 2 (**Stressed**); 80+ → 50%, up to level 3 (**Breaking**). The emotion goes down when the degree falls below its range |
-| **Emotion effects** | Level 1: a little worse at work and talk. Level 2: coping actions (§3.6) more likely; Angry and Sad come more easily. Level 3: a **breakdown**: a coping action **at once**; a chance of a lasting bad trait (A09 §4.11) |
-| **Pretending not to be stressed** | Hides the emotion from others; **+2 degree** each time someone would have seen it (proposal) |
-| **Insanity** | Degree **90+** for **10 game days** in a row → each night a **5%** chance (proposal). Needs a definition in TRAITS.md (what an insane character does) |
-| **Life degrees** | Satisfaction **Frustrated** (below 25) → **+2 a day**; **Desperate** (below 10) → **+4 a day**. A need at **level 2** for over 12 game hours → **+1**; at **level 3** → **+3** |
-| **Acting against one's nature** (PLAN.md §6.2) | **+3 to +10** (e.g. a Kind man beats a prisoner). Lies and `pretend` count here |
-| **Lies** | Each lie **+3**; Honest ×2, Deceitful or Schemer ×0.3. The lie is kept as a **memory** ("I lied to Aldric about the coins"), which fades like other memories |
-| **Reminded of a lie** | When the lie's subject comes up (someone asks, the memory is recalled): **+2**, and the memory gets stronger again. Lying again: **+3** more |
-| **Fading** | **−1 a day** (proposal; much slower than emotions). Faster with `relax`, `pray`, kind words (Comforted), confessing (`hear_confession`), telling the truth |
-
-**What if Mira forgot the lie, but Aldric didn't?** (the owner's rules, 2026-12-10, replacing my first idea)
-1. **Memories never change; they only lose details** ([MEMORIES.md](../MEMORIES.md) decision 10). *"I forgot
-   when I forged this sword, but I remember that I made it."* So **if Aldric remembers the lie, it really
-   happened**: a memory is never false, only incomplete.
-2. **Being reminded does not always bring it back.** If Mira is **Forgetful**, she has a **high chance** to
-   still not remember, even when Aldric reminds her.
-3. **Then she gets a new memory instead:** *"Aldric told me that I told him something, but I am not sure."*
-   (Her old memory stays faded; the new one is about **being told**.)
-
-**The follow-up rules** (my proposals, **accepted by the owner, 2026-12-10**):
-- **If Mira does not remember**, her Stress still rises **a little (+1)**, from the unease of "not being sure".
-  The full **+2** only if she does remember.
-- **What she answers depends on her traits.** An Honest Mira says *"I don't remember that"*; a Deceitful one may
-  deny it or `pretend` to remember.
-- **The chance to remember when reminded:** **normal 60%**, **Forgetful 25%**, **Good Memory 90%**; lower when
-  the memory is more faded.
+### 3.6.1 Stress: moved to A13
+**The stress system now has its own report: [A13](A13-stress-system.md)** (owner, 2026-12-10). In short: a hidden
+**Stress degree** (0–100) plus a visible **Stress emotion**. Low Satisfaction and bad daily needs push the degree
+up (as do lies, acting against one's nature, work, sickness and wounds); sleep and slow fading bring it down.
 
 ### 3.7 Intents: achieved, removed, and new ones
 The owner's rule:
@@ -164,11 +119,27 @@ The owner's rule:
 2. Satisfaction then **fades** over the next days.
 3. **When it stays low for a few days**, the character gets a **new intent** (or a new plan) to gain more.
 
-Proposal for "low for a few days": **below 40 for 3 game days in a row**, with no active current aim, or with the
-current aim stuck (no progress for 3 days). Then:
+**"Low for a few days" is a chance, not a fixed day** (owner, 2026-12-10): when satisfaction is **below 40**
+and the character has **no active current aim** (or it is stuck, with no progress), he may get a new aim. **The
+longer he has had no aim, the higher the chance.**
+
+Proposal for the numbers: each night, chance = **+10% for every day** without an aim (day 1: 10%, day 2: 20%,
+day 3: 30%, …), up to **90%**.
+
+| Trait | Chance per day without an aim | Half of such characters have a new aim by about |
+|---|---|---|
+| Normal | +10% a day | **day 3** |
+| **Lazy** (owner: longer than others) | +5% a day (proposal) | **day 5–6** |
+| **Diligent** (proposal) | +15% a day | **day 2** |
+
+When the roll succeeds:
 - **Rule-run characters:** the rules pick a new aim from traits, background and memories (AI_CHARACTERS.md §5.1).
-- **AI characters:** an AI trigger: *"you have been Restless for 3 days; your last aim was achieved / is stuck"*.
-  The AI proposes a new aim or plan; the rules check it.
+- **AI characters:** an AI trigger: *"you have been Restless for 4 days with no aim; your last aim was achieved /
+  is stuck"*. The AI proposes a new aim or plan; the rules check it.
+
+**Lazy characters wait longer** (owner, 2026-12-10): a **Lazy** character can live **longer than others with no
+plan and no intent**. With his slower chance and his slower fading (§3.5), a Lazy man may drift for weeks, doing
+only his job, his meals and his habits (§4.4).
 
 **This changes AI_CHARACTERS.md §5.1** ("Achieved: a new ambition grows from it" **at once**). With the owner's
 rule, there is first a **quiet time of enjoying it**, and the new aim comes only when satisfaction falls. It feels
@@ -195,7 +166,7 @@ ambition** (life goal) stays until achieved or broken (question 5).
 | 5 | Plan goal "win the captain's trust" done (worth 4 → +12 × 0.8) | 33 − 3 + 10 = **40** |
 | 9 | **Promoted to Captain** (+45 × 0.8 = +36); intent removed | **≈ 70** (Satisfied) |
 | 10–20 | Enjoys it; fades −3 a day | 70 → **≈ 37** |
-| 21–23 | Below 40 for 3 days → **new aim** (e.g. "become a knight", or "marry Mira") | |
+| 21–24 | Below 40, no aim: chance 10%, 20%, 30%… each night → **new aim**, on about day 23 (e.g. "become a knight", or "marry Mira") | |
 
 ## 4. System 2: Daily needs (eat, drink, sleep)
 
@@ -260,15 +231,15 @@ Every moment, the rules pick the character's next action in this order (proposal
 ## 6. Cost and performance
 - **The rules part** (numbers rising and falling, skip rolls) is tiny work for the computer, even for 100
   characters (A04).
-- **AI calls:** a few more **triggers** for AI characters: a band drop, a new intent after "low for 3 days", a
+- **AI calls:** a few more **triggers** for AI characters: a band drop, a new intent after "low with no aim", a
   breakdown. Estimate **+1 to +3 calls per AI character per game week**. Very small compared with A01's 700 calls
   per real hour.
 - **The prompt grows** by ~60 tokens (satisfaction, band, trend, 3 reasons). Small.
 
 ## 7. Recommendation (proposal)
 - **Desire:** **D3**, one Satisfaction number (0–100) with reasons; fades −3 a day, speed changed by traits; low
-  bands bring riskier choices, coping actions and raise the **Stress degree** (the owner's design, §3.6.1); an achieved aim
-  gives a big gain and is removed; **3 days below 40** → a new aim.
+  bands bring riskier choices, coping actions and raise the **Stress degree** (the owner's design, [A13](A13-stress-system.md)); an achieved aim
+  gives a big gain and is removed; below 40 with no aim, a **daily chance that grows** → a new aim.
 - **Daily needs:** **N1**, Hunger, Thirst and Tiredness (adds **Tired** to body status); a chance to skip at levels
   1–2, **forced at level 3**; skipping does **not** lower satisfaction directly.
 - **Daily timetable** becomes **habits**, which needs and plans can override.
@@ -278,22 +249,20 @@ Every moment, the rules pick the character's next action in this order (proposal
 1. **Desire:** option **D1, D2 or D3** (one number with reasons)? Is the name **Satisfaction** good, or another word?
 2. **Raises and lowers** (§3.3, §3.4): are the causes and sizes right?
 3. **Fading** (§3.5): −3 a day? Towards **0**, or towards a **resting value** set by traits? Is the trait table
-   right?
+   right (with **Lazy ×0.6** and **Diligent ×1.2**, proposals)?
 4. **Low satisfaction** (§3.6): are the bands, the riskier choices and the coping actions right?
-   ~~Stress as a trait~~: the owner's design (2026-12-10): a **Stress degree** plus a **Stress emotion** (§3.6.1).
-5. **New intents** (§3.7): "below 40 for 3 game days" OK? Only **current aims** are removed and replaced, and the
-   **main ambition** stays? (This changes AI_CHARACTERS.md §5.1.)
+   ~~Stress as a trait~~: the owner's design (2026-12-10): a **Stress degree** plus a **Stress emotion** ([A13](A13-stress-system.md)).
+5. **New intents** (§3.7): a chance each night (owner), **+10% per day** without an aim, up to 90%? **Lazy +5%**,
+   **Diligent +15%** (proposal)? Only **current aims** are removed and replaced, and the **main ambition** stays? (This changes AI_CHARACTERS.md §5.1.)
 6. ~~Stress from acting against one's values~~: the owner (2026-12-10): it goes into the **one Stress degree**,
-   with lies and pretending; no strain per mask (§3.6.1).
+   with lies and pretending; no strain per mask ([A13](A13-stress-system.md)).
 7. **Daily needs:** option **N1, N2 or N3**? Add **Tired** as a body status?
 8. **Skipping** (§4.3): the chances, and does skipping lower satisfaction (proposal: no, except long level 2–3)?
 9. **Priority order** (§5): right?
 10. **The player:** the player has the same **needs** (forced sleep and eating apply to the player too)? Does the
     player have **Satisfaction**, and does it do anything (e.g. Stress), or is it only shown?
 11. **Animals** (TODO new idea 2): should they later use the **same needs** system (eat, drink, sleep, plus mate)?
-12. **The Stress details** (§3.6.1): the chances from degree to emotion; Insanity (90+ for 10 days, 5% a night);
-    what raises it (life degrees, lies, being reminded); fading −1 a day? What does an **insane** character do?
-    (~~The reminder questions~~: accepted by the owner, 2026-12-10.)
+12. ~~The Stress details~~: **moved to [A13](A13-stress-system.md) §7** (2026-12-10).
 
 ## 9. The owner's decision
 *(to be filled in when Final)*

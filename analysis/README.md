@@ -37,6 +37,7 @@ WARFARE.md, ITEMS.md) hold only the **agreed design**.
 | A10 | [Jobs, and the experience they give](A10-jobs.md) | 2026-12-09 | **Draft** | — |
 | A11 | [Performance and cost of using AI for spill](A11-ai-spill-cost.md) | 2026-12-10 | **Draft** | — |
 | A12 | [Desire (satisfaction) and daily needs](A12-desire-and-daily-needs.md) | 2026-12-10 | **Draft** | — |
+| A13 | [The stress system](A13-stress-system.md) | 2026-12-10 | **Draft** | — |
 
 ## Template for a new report
 
