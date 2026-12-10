@@ -5,7 +5,7 @@ The owner's list of open questions from the analysis reports. Updated: **2026-12
 - `[ ]` = still open. `[x] **Solved**` = decided (with the date and the answer).
 - When a question is decided, it is marked here **and** recorded in its report.
 - The open questions in the plan documents (PLAN.md, AI_CHARACTERS.md, …) are listed at the end of each
-  document; they are not copied here, except for the battle system (new idea 3).
+  document; they are not copied here, except for the battle system (new idea 4).
 
 ## Most urgent
 1. **A10 (jobs)** blocks the most: A08 becomes Final only after A10, and A09 Q9 (experience by field) uses its
@@ -18,7 +18,23 @@ The owner's list of open questions from the analysis reports. Updated: **2026-12
 Each idea will get its own analysis report (Draft) when the owner asks.
 
 ### 1. Desire / satisfaction system
-- [ ] Open an analysis report for it.
+- [x] **Solved** (2026-12-10): report opened: [A12](analysis/A12-desire-and-daily-needs.md) (Draft). It also
+  covers **daily needs** (eat, drink, sleep: skip by chance, forced when very low).
+- [ ] Answer A12's questions (§8):
+  - [ ] Q1 one Satisfaction number, one per intent, or one number with reasons? The name?
+  - [ ] Q2 what raises and lowers it, and by how much
+  - [ ] Q3 fading: −3 a day; towards 0 or a resting value; the trait table
+  - [ ] Q4 low bands, risky choices, coping actions (Stress: solved, owner's design §3.6.1)
+  - [ ] Q5 a new aim after 3 days below 40; the main ambition stays?
+  - [x] **Solved** (2026-12-10) Q6: acting against one's values, lies and pretending all raise the one Stress degree
+  - [ ] Q7 daily needs: one per need, one degree, or both? Add Tired?
+  - [ ] Q8 skip chances; does skipping lower satisfaction?
+  - [ ] Q9 the priority order
+  - [ ] Q10 the player: same needs? Satisfaction?
+  - [ ] Q11 animals use the same needs later?
+  - [ ] Q12 the Stress details (§3.6.1): chances, Insanity, what raises it, fading; what an insane character does
+  - [x] **Solved** (2026-12-10) being reminded of a forgotten lie: +1 Stress if she can't remember, +2 if she
+    can; her answer by traits; chance to remember 60% / Forgetful 25% / Good Memory 90%
 - **The owner's idea:**
   - Each character has a **desire degree**, a measure of how satisfied they are.
   - It goes **up** when the character does something related to what they desire, for example:
@@ -47,7 +63,26 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - item history (A09 Q2: "every item, like an animal, could have a history");
   - the desire system above.
 
-### 3. Design the battle system
+### 3. Re-design `express`, and a new action `pretend` (owner, 2026-12-10)
+- [ ] Decide where to design it: in [A08 §4.5.1](analysis/A08-plan-goals-and-responses.md) (still Draft), or a
+  new report.
+- **The owner's idea:**
+  - `express` today shows an emotion or opinion, **real or false**. **New:** `express` shows only the **real** one.
+  - **`pretend`** (new action) shows a **false** emotion or opinion.
+  - Pretending is **not natural**, so it makes the character **uncomfortable**.
+  - If he keeps pretending and finds **no way to lower** the discomfort, he **stops pretending**, and it has
+    **bad effects** on him.
+- **Open questions:**
+  - [x] **Solved** (owner, 2026-12-10): **a Stress degree** (hidden, 0–100) **plus the Stress emotion**
+    (visible). Lies and pretending raise the one degree; **no strain per mask**. Being reminded of a lie raises
+    it again. Written into [A12 §3.6.1](analysis/A12-desire-and-daily-needs.md).
+  - [ ] Which traits make pretending easier or harder? (Deceitful, Schemer: easier; Honest: harder.)
+  - [ ] How can the discomfort be lowered? (e.g. being alone, telling the truth to a trusted friend,
+    `hear_confession`, `pray`, drinking)
+  - [ ] What bad effects? (e.g. the true feeling **slips out**, Stress, a breakdown)
+  - [ ] When he "won't pretend anymore": for a while, towards one person, or for good?
+
+### 4. Design the battle system
 - [ ] Continue the battle design in [WARFARE.md](WARFARE.md) (status: in progress). An analysis report where
   options need comparing.
 - **Already decided** ([WARFARE.md §1](WARFARE.md)):
