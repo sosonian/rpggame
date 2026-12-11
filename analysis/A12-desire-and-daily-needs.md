@@ -22,9 +22,16 @@ The owner wants **two systems** that move every character:
 
 What should each one look like, and how do they work together?
 
+> **The rule for both systems (the owner, 2026-12-12):**
+> - **Desire and Satisfaction** are the **main power** that drives a character towards **long-term aims**: a
+>   **dream**, an **ideal world**, a **better self** (kinds of life goal, §3.9.1; revenge is a fourth).
+> - **Daily needs** are short-term needs of the **body and mind** (Hunger, Thirst, Tiredness, Fun, Horny). They
+>   **do not create Satisfaction**. They only **compete with plans for time**, and win when they become urgent
+>   (§5).
+
 ## 2. What we already know
 - **Intents** (AI_CHARACTERS.md §5.1): every character has **one main ambition** and **1–3 current aims** (the owner
-  changes this in §3.9: only Ambitious characters have a life goal), each with
+  changes this in §3.9: few characters have a life goal, mostly Ambitious ones), each with
   a strength (0–100), a reason, progress and a status. Today: *"Achieved: a new ambition grows from it."*
 - **Three layers** (AI_CHARACTERS.md §5.3): ambition (*why*) → plan (*what*, written by the AI) → actions
   (*how*, run by the rules).
@@ -154,7 +161,7 @@ background characters with simple aims. This is the main reason for a resting va
 |---|---|---|---|
 | **R1. Fade to 0** | As now | Strongest push to act; simplest | Anyone without progress breaks down (above); needs good aims for **every** character |
 | **R2. Fade to a resting value** *(proposal, recommended)* | Fades −3 a day **down to** a resting value set by traits, and stops there | Ordinary people stay calm; only **real setbacks** (failures, losses, hunger) push them below. Still pushes to act: the resting value is **below 40**, so a new aim still comes (§3.7) | A little less pressure; one more number per character (from traits, so no extra work) |
-| **R3. Fade to 0, plus small daily joys** | Fades to 0, but a normal day gives small gains: a good meal +1, time with family or friends +1, a day's work done +1 | Ties satisfaction to daily life; feels warm | Many small rules to balance; hard to test |
+| **R3. Fade to 0, plus small daily joys** | Fades to 0, but a normal day gives small gains: a good meal +1, time with family or friends +1, a day's work done +1 | Ties satisfaction to daily life; feels warm | Many small rules to balance; hard to test. **Goes against the owner's rule (2026-12-12, §1): daily needs must not create Satisfaction.** Not advised any more; the Fun need (§4.7) now covers small pleasures |
 
 **Resting values for R2** (proposal):
 
@@ -168,6 +175,81 @@ background characters with simple aims. This is the main reason for a resting va
 
 **With R2, the same normal man** settles at **30** after about 7 days and **stays there**: Restless, looking for
 a new aim, but not stressed. His Stress still falls on a normal day.
+
+#### 3.5.2 The fun bonus, and a simulation of 50 rule-run characters (the owner asked, 2026-12-12)
+**The owner's idea (question 3):** let **Fun** add to Satisfaction; because Fun fades faster, that part of
+Satisfaction fades with it.
+
+**My proposal for it: the fun bonus** (not decided yet):
+- **Satisfaction = the main part (from aims) + a fun bonus.**
+- **Fun bonus = up to +10:** +10 when Boredom is 0, falling to 0 when Boredom reaches 40 (§4.7). It needs no new
+  number, and it fades **by itself** in about 2 days as Boredom rises.
+- The **bands** and **Stress** (A13) use the **total**. The **new-aim rule** (§3.7) uses **only the main part**.
+- Question 3 would become **R2 + the fun bonus** (instead of R3). The rule in §1 would read: "daily needs do not
+  create Satisfaction, **except a small, temporary bonus from Fun**."
+
+**The question:** with these rules, how many of 50 rule-run characters **pursue intents**?
+
+**The simulation** (a throwaway script, 400 runs of 30 game days, averaged):
+- **50 characters:** 10% Ambitious, 10% Content, 10% Lazy, 10% Diligent, 5% Greedy, 45% normal. All start at
+  Satisfaction 50 with **1 intent** (Diligent, Greedy, Ambitious: 40% chance of 2). Life goals by §3.9.2 (5%;
+  Ambitious 80%).
+- **Intents:** strength 40–90, length 3–20 days; 70% achieved, 15% with a setback, 15% failed. Progress pays
+  **+40 × strength** in total, half in parts, half at the end (§3.9). Small plan failures: 5% a day.
+- **Fading:** −3 a day × traits (§3.5), down to the **resting value** (R2), and it stops there.
+- **New aims** (§3.7): only when the main part is **below 40** and he has no aim; +10% a day (Lazy +5%, Diligent
+  +15%). A life goal doubles the chance (my assumption: the life goal feeds intents).
+- **Fun:** Boredom +16 a day (+24 in a dull job); fun actions by the skip chances of §4.3.
+
+**Results** (average number of the 50 characters):
+
+| Day | **Pursuing an intent** | Satisfied (50+) | Restless (25–49) | Frustrated or Desperate (below 25) | Average fun bonus |
+|---|---|---|---|---|---|
+| 1 | 49 | 27 | 23 | 0 | +2.7 |
+| 5 | 42 | 10 | 39 | 1 | +2.4 |
+| 10 | 34 | 9 | 36 | 5 | +2.8 |
+| 20 | 32 | 5 | 38 | 7 | +3.1 |
+| 30 | 35 | 2 | 39 | 9 | +2.8 |
+
+**After the first 10 days, about 35 of 50 (70%) pursue an intent at any time.** The other 15 are in the **quiet
+time** after an aim (§3.7): enjoying it, drifting, waiting for a new aim.
+
+| Trait | Share pursuing (days 11–30) |
+|---|---|
+| Ambitious | 83% |
+| Diligent | 80% |
+| Greedy | 78% |
+| Normal | 76% |
+| Lazy | 55% |
+| **Content** | **18%** |
+
+**Comparing the variants** (pursuing, average of days 11–30):
+
+| Variant | Pursuing | Frustrated / Desperate on day 30 |
+|---|---|---|
+| **A. R2 + fun bonus, new-aim rule on the main part** (the proposal) | **34.6** | 7.1 / 1.8 |
+| B. R2, no fun bonus | 34.6 | 8.2 / 2.3 |
+| C. R2 + fun bonus, new-aim rule on the **total** | 33.0 | 7.2 / 1.5 |
+| D. Like A, **plus recovery**: below the resting value, +1 a day back up | 34.6 | 5.8 / **0.6** |
+
+**What this shows:**
+1. **The fun bonus does not change how many pursue intents** (A = B), because the new-aim rule ignores it. It
+   changes how people **feel**: a little more Satisfied, a little less Frustrated. If the new-aim rule used the
+   total (C), fun would make about **2 people fewer** pursue aims. So "main part only" keeps the rule in §1.
+2. **The bonus is small on average (+3)**, because Boredom comes back in about 2 days. So fun gives **little
+   happiness**, as the owner wanted, and never replaces aims.
+3. **Content people almost never start a new aim (18%).** Their resting value is **40**, and new aims come only
+   **below 40**, so after their first aim they just live calmly. This matches "new aims come rarely" (§3.5.1);
+   if it is too few, set Content's resting value to 38.
+4. **Most people end up Restless (39 of 50).** With a resting value of 30, an ordinary person "at peace" shows as
+   **Restless**. That may not fit "a normal life with little happiness". Options: rename the band 25–49 to
+   **Calm** or **Getting by**, or raise the normal resting value to 40–45 (but then the new-aim rule must move,
+   e.g. to below 45).
+5. **Failures leave people stuck low.** With R2 as written, Satisfaction only fades **down**; after a failure it
+   never comes back up by itself, so about **2 people are Desperate** by day 30. **Recovery** (D: +1 a day back
+   to the resting value) cuts this to **0.6**. Proposal: add recovery.
+6. **Frustrated people who remain** are mostly **Ambitious** (resting value 20) and **Greedy** (25), as designed
+   (§3.5.1): they can't sit still.
 
 ### 3.6 Low satisfaction: unreasonable behaviour and Stress
 **When Frustrated or Desperate, the character's choices change** (accepted by the owner, 2026-12-10):
@@ -215,8 +297,142 @@ only his job, his meals and his habits (§4.4).
 rule, there is first a **quiet time of enjoying it**, and the new aim comes only when satisfaction falls. It feels
 more human: after the promotion, Aldric celebrates for a while before he wants more.
 
-**What about the life goal?** Only **intents** are removed and replaced this way. The **life goal** (only for
-Ambitious characters) stays until achieved or broken: see §3.9 (the owner's design, 2026-12-10).
+**What about the life goal?** Only **intents** are removed and replaced this way. The **life goal** stays: it is
+**hard to remove or change**, even after many failures (the owner, 2026-12-12). How it can end: §3.9.4.
+
+#### 3.7.1 How the rules make an intent for a rule-run character (proposal, 2026-12-12)
+**Today** (AI_CHARACTERS.md §5.1): a table of **intent types** (wealth, rank, love and family, duty, faith,
+revenge, survival…) with their typical sources (traits, background, job). Intents are made **at the start**,
+**by events** (a memory of a wrong → revenge) and **by the new-aim rule** (§3.7). **Missing:** the steps the
+rules follow, and **how hard** the intent is. Proposal:
+
+**When:** at the start of the game; when the new-aim roll succeeds (§3.7); when an event creates one (a
+memory, a turning point, §3.9.2–3.9.3); when a life goal needs its next step (§3.9).
+
+**Step 1. Candidates from templates.** A **template list** (like the life goal templates): for each intent type,
+a few forms with a measure, e.g. *earn [N] silver*, *harvest [N] bushels*, *become [rank]*, *marry [person]*,
+*pay back [person]*, *learn [skill] to [level]*. About 30–50 templates for Chapter 1.
+
+**Step 2. Weight each candidate** by where it comes from:
+
+| Source | Example | Weight |
+|---|---|---|
+| **His job** (A10) | A baker: sell more bread, a new oven | High |
+| **His situation** (money, home, family) | Poor: earn money; single and fond of someone: court her (A14) | High |
+| **His traits** | Greedy: wealth; Zealous: faith; Kind: help someone | Medium |
+| **His values** (A09) | Family first: build a house for his children | Medium |
+| **Recent memories and events** | A wrong: revenge (§3.9.3); a debt: repay it | High while fresh |
+| **His life goal**, if any | The next step towards it | Highest |
+
+**Step 3. Choose the difficulty.** The rules estimate his **chance of success** from his skills, money, rank,
+contacts and the time (3–20 days):
+
+| Difficulty | Chance of success | Example for a poor labourer |
+|---|---|---|
+| **Easy** | 80%+ | Earn 3 silver this week |
+| **Normal** | 50–80% | Earn 10 silver in two weeks |
+| **Hard** | 20–50% | Become a sergeant this month |
+| **Very hard** | below 20% | Marry the steward's daughter |
+
+**Traits change which difficulty he picks:**
+
+| Who | Easy | Normal | Hard | Very hard |
+|---|---|---|---|---|
+| Normal | 30% | 50% | 17% | 3% |
+| **Content** (the owner's rule, 2026-12-12) | **55%** | **43%** | 2% | **0%** |
+| Lazy | 60% | 35% | 5% | 0% |
+| Diligent | 15% | 50% | 30% | 5% |
+| Ambitious | 5% | 30% | 45% | 20% |
+
+**The owner's rule (2026-12-12): Content people rarely make a difficult intent; they always make a possible
+one.** (The numbers in the Content row are a proposal.)
+
+**How the chance of success is worked out (proposal, the owner asked, 2026-12-12).** It is only an
+**estimate** used to pick and size the intent. The real result comes later from play: his actions, rolls and
+events.
+
+*A. The gap:* compare **what he can expect to get** in the time (from his job, skills and money) with **what is
+needed**. Their ratio **r** = expected ÷ needed gives a base chance:
+
+| r (expected ÷ needed) | 2 or more | 1.5 | 1.0 | 0.75 | 0.5 | 0.25 | less |
+|---|---|---|---|---|---|---|---|
+| **Base chance** | 95% | 85% | 65% | 45% | 25% | 8% | 2% |
+
+(Between two columns, take the value in between.)
+
+*B. How "expected" is measured, by kind of intent:*
+
+| Kind | Expected | Needed | Obstacles (multiply) |
+|---|---|---|---|
+| **An amount** (earn, harvest, sell, save) | His normal gain per day (wage or output, A10; minus food and rent) × days | The amount | Bad times: war, a poor harvest ×0.7 |
+| **A rank or post** (sergeant, captain, master) | His field or skill level (A10) | The level the post needs | No free post ×0.3; a rival: × his standing (below) |
+| **A person** (court, marry: A14) | His **perceived** attraction and affection from her | The level for the next stage (A14 §4.4) | Her family against it ×0.5; each step of rank between them ×0.5; a rival ×0.7 |
+| **A skill** (learn to read, master the sword) | His learning speed (A10) × days of practice | The skill level wanted | No teacher ×0.5 |
+| **Revenge or a fight** (§3.9.3) | His fighting power + allies | The target's power + guards | Cannot reach the target ×0.3 |
+
+**Standing against a rival** (for posts): 0.5 + (the decider's opinion of him − the opinion of the best rival) ÷
+200, kept between 0.1 and 0.9 (opinions from A09). If the captain likes him at +40 and his rival at 0, his standing
+is 0.7.
+
+*C. Perception: he judges by what he believes* (the rule in A14 §4.2.1: only what the character perceives
+counts). He uses his **own perception** of skills, opinions and feelings, which can be wrong. Traits also bend
+the estimate:
+
+| Trait | Change to his estimate |
+|---|---|
+| **Proud**, **Ambitious**, **Impulsive** | **+10 to +15** points (thinks it is easier than it is) |
+| **Cautious**, **Craven**, **Paranoid** | **−10 to −15** points (thinks it is harder) |
+
+So a Proud young soldier may choose "become captain" as **Normal** when it is really **Very hard**. He fails, his
+Satisfaction falls, and he learns: a good story. A Cautious man may miss a real chance.
+
+**Example:** a poor labourer earns 1 silver a day and keeps about 0.6 after food. *"Earn 10 silver in 14 days"*:
+expected 14 × 0.6 = 8.4; r = 0.84 → base about **52%**, so **Normal**. *"Earn 10 silver in 7 days"*: r = 0.42
+→ about **20%**, **Hard**. A Content labourer (Easy 55%) picks something like *"earn 3 silver this week"*
+(r = 1.4 → about 81%).
+
+**Cost:** a few multiplications per candidate, a few times a game day for the whole town: tiny (A04).
+
+**Step 4. Fill in the amount** to fit the difficulty and his means: a labourer's "Normal" is 10 silver, a
+merchant's "Normal" is 100.
+
+**Step 5. Strength and worth:**
+- **Strength** (40–90) comes from the weight in step 2: a life-goal step or a fresh wrong is strong; a vague wish
+  is weak.
+- **A harder intent pays more Satisfaction** when achieved (proposal): Easy ×0.7, Normal ×1, Hard ×1.5, Very hard
+  ×2. So Content people gain **small, sure** happiness; Ambitious people gamble on **big** wins and often fail.
+
+**Step 6. Check it:** reachable in the middle term (3–20 days; a life goal may be longer); not against his
+traits (an Honest man does not choose "steal 10 silver"); not the same as an intent he has already.
+
+**Example:** Hobb the baker, 52, **Content**, married, a little money. Candidates: *sell 20 extra loaves to the
+garrison* (job, high), *buy a new oven* (job, high), *see his daughter married* (family, medium). Roll: **Easy**
+(55%). He picks *sell 20 extra loaves this week* (strength 50). He does it in 5 days and is content again. He
+does **not** choose "become the supplier of the whole army".
+
+**AI-played characters** do not use these steps: the AI writes their intents, and the rules check them (step 6)
+(AI_CHARACTERS.md §5.1). Proposal: the AI prompt also tells a Content character to prefer **possible** aims.
+Proposal: the rules also work out the **chance of success** (above) and put it in the AI's prompt (*"your chance
+to become Captain: about 30%"*), so the AI does not guess and stays consistent with the rules.
+
+**Rule-run characters need no AI for intents** (2026-12-12): the steps above, including the chance of success,
+use only numbers the game already has (wages, skills, money, rank, opinions, perceptions, traits).
+
+**One exception: a rare AI call at a turning point** (the owner, 2026-12-12). When a **turning point** gives a
+rule-run character a **life goal** (§3.9.2), **one AI call** writes it, so life goals are more varied than the
+templates (*"rebuild the mill my father built, with stone this time, so no raider can burn it"*). Details
+(proposal):
+- The AI gets the event, the character's traits, values, job and memories, and the **kind** chosen by the rules
+  (dream, ideal world, better self, revenge). It writes the life goal **and its milestones in rule-checkable
+  terms** (a `done_when`, as in A08). The rules check it (step 6).
+- **One call can cover several characters** touched by the same event (the survivors of a burned street), as in
+  A11's night reflection.
+- **How often:** only at turning points, **a few times a chapter**. If the AI is not available, the rules use the
+  life goal templates instead.
+- **Cost** (A11 prices): about **$0.002 per call** with Haiku, **$0.015** with Sonnet. Even 30 calls in Chapter 1
+  cost under **$0.50**: very small next to A01's ≈ $2.80.
+- After the life goal is written, the character is **still rule-run**: his intents towards it come from the steps
+  above.
 
 ### 3.8 How satisfaction moves characters: choosing what to do
 "Wants to gain more" means **choosing the actions and plans with the biggest expected gain**:
@@ -242,8 +458,9 @@ Ambitious characters) stays until achieved or broken: see §3.9 (the owner's des
 **The owner's design:**
 1. **A new top layer: the life goal.** It takes a **long time** to achieve: a whole chapter, or even the whole
    story.
-2. **Only characters with the trait Ambitious have a life goal.** Even an **AI-played** character has **no** life
-   goal if he is not Ambitious.
+2. ~~Only characters with the trait Ambitious have a life goal.~~ **Changed by the owner (2026-12-12):** **few
+   people** have a life goal; **Ambitious** characters have a **high chance**, others a small one (§3.9.2). Being
+   AI-played does not give a life goal by itself.
 3. **A life goal is single** (one per character). **Intents can be several**; some traits give a chance of
    **more** intents.
 4. **Only a few people** have a chance to **gain** Ambitious.
@@ -252,7 +469,7 @@ Ambitious characters) stays until achieved or broken: see §3.9 (the owner's des
 
 | Layer | Who has it | How many | How long | Example |
 |---|---|---|---|---|
-| **Life goal** | **Only Ambitious** characters | **One** | A chapter or the whole story | Become lord of the county; found a merchant house; become a knight |
+| **Life goal** | **Few**: Ambitious characters usually, others rarely (§3.9.2) | **One** | A chapter or the whole story | Become lord of the county; found a merchant house; become a knight |
 | **Intent** | **Everyone** | One or more | Middle term (proposal: a few game days to a few weeks) | Earn 10 silver; harvest 15 bushels; become Captain; marry Mira |
 | **Plan → actions** | Everyone (AI or rules) | One at a time | Hours to days | Buy beer, hire a helper, sell to the garrison (AI_CHARACTERS.md §5.3) |
 
@@ -272,10 +489,168 @@ aims". (Only when this report is Final.)
 - **Satisfaction from the life goal:** a **milestone** (a big step, e.g. becoming Captain on the way to
   knighthood) gives **+10 to +20** on top of the intent's own gain. **Achieving** the life goal: **+60** or more.
   An Ambitious man who achieves it may, by chance, choose a **new, bigger** life goal.
-- **Losing Ambitious** (A09 §4.11 trait changes, e.g. after being maimed): the life goal **fades and is
-  dropped**, maybe with a Stress cost (A13).
+- **Losing Ambitious** (A09 §4.11 trait changes, e.g. after being maimed): a **dream** is **not** dropped at once
+  (§3.9.4). Each game week he has a **10% chance** to give it up (Satisfaction −20, Stress +5, A13). An **ideal
+  world**, **better self** or **revenge** goal is not touched, because it does not depend on ambition.
 - **Gaining Ambitious** is rare: e.g. through long Jealousy (TRAITS.md §2.4), a big success, or a turning point
   (A09 §4.11). Proposal: a low chance, and only from such events.
+- **Age** changes the chances of **Ambitious** and **Content**: see §3.9.5 (the owner, 2026-12-12).
+
+#### 3.9.1 Four kinds of life goal (the owner, 2026-12-12)
+**The owner's decision:** a life goal can be of three kinds: a **dream**, an **ideal world**, or a **better self**.
+A fourth kind, **revenge**, was added by the owner on the same day (below).
+The examples and where each comes from are a proposal.
+
+| Kind | What it is | Comes from (proposal) | Examples | Its intents (steps) |
+|---|---|---|---|---|
+| **Dream** | Rise in the world: rank, power, wealth, fame | **Ambitious**, Greedy, Proud | Become lord of the county; become a knight; found a merchant house | Become Captain; earn 100 silver; win the lord's favour |
+| **Ideal world** | Change the world around him to match his **values** (A09 concepts) | Strong values (A09): faith (Zealous), justice, loyalty, family; Kind | Build a chapel for the town; end the bailiff's corruption; free his lord from prison; make the frontier safe for farmers | Raise money for the chapel; collect proof against the bailiff; find allies |
+| **Revenge** (owner, 2026-12-12) | Pay back a **wrong** done to him or those he loves. The target can be **a person, a group, or a country** | A **shock**: a serious wrong (§3.9.3) | Kill the one-eyed soldier who raped Mira; destroy the bandit gang that burned his farm; make the enemy kingdom pay for his brother's death | Find out who did it; get a weapon and train; find allies; get close to the target |
+| **Better self** | Improve **himself**: a skill, a virtue, a flaw overcome | Traits he wants to change, a shame, a model he admires (A14: deeds seen) | Master the sword; learn to read; stop drinking; overcome cowardice (Craven → Brave); be worthy of his father's name | Train every day for a month; win a duel; a week without drink |
+
+**How each kind pays Satisfaction** (proposal): the same as today (§3.3, milestones +10 to +20, achieved +60).
+- **Better self** links to the trait-change rules (A09 §4.11): achieving "overcome cowardice" **is** the change
+  from Craven to Brave, and is a big Satisfaction gain.
+- **Ideal world** links to **values**: a man gains **more** from steps that match his strongest values.
+- The world can **block** an ideal: if the chapel burns in the war, it is a **setback** (−5 to −20), and he may
+  choose to rebuild or give up (a Stress cost, A13).
+
+#### 3.9.2 Who has a life goal (the owner, 2026-12-12; the numbers are a proposal)
+**The owner's idea:** **not many people have a life goal.** Most people just want to **live a normal daily life
+and enjoy some little happiness**. But **Ambitious** people still have a **high chance** to have one.
+
+**Chance to have a life goal** (checked when the character is made, and again at turning points, below):
+
+| Who | Chance | Usual kind |
+|---|---|---|
+| **An ordinary person** | **5%** | Any, by his values and traits |
+| **Ambitious** | **80%** | Mostly a **dream** (about 70%); sometimes an ideal world or a better self |
+| A **very strong value** (A09: strength 80+, e.g. faith for a Zealous man) | **+15%** | **Ideal world** |
+| A **flaw he hates** (Craven, Drunkard…) or someone he **admires** deeply | **+10%** | **Better self** |
+| **Content** or **Lazy** | ×0.3 | — |
+| **Story characters** | Set by the writer | — |
+
+So in a town of about 100 people, perhaps **8 to 12** have a life goal: the few Ambitious ones, a pious man who
+wants a chapel, a young soldier who wants to be as brave as his father. Everyone else lives by **intents**.
+
+**Turning points can give a life goal** (the owner agrees, 2026-12-12: a big event has a **high chance**; the
+numbers are a proposal). Only people **deeply touched** by the event roll, so life goals stay few:
+
+| How he was touched | Chance |
+|---|---|
+| **Lost** something huge: family, home, honour, a limb; or **was saved** from death | **60%** |
+| **Took part** in it: fought in the battle, helped save the town | **40%** |
+| **Saw it** close (A02: who is affected) | **20%** |
+| Only **heard** of it | 0 |
+
+**Traits do not change these chances** (owner, 2026-12-12): a turning point can shock anyone. It might even turn a
+**Lazy** man **Diligent** (a trait change, A09 §4.11). A character who already has a life goal may **change** it
+instead, but only at **one quarter** of the chance (15% / 10% / 5%), because a life goal is hard to change
+(§3.9.4).
+
+Examples:
+- the town is burned by raiders → **ideal world**: "make the frontier safe";
+- he runs away in battle and is shamed → **better self**: "never be a coward again";
+- a knight saves his life → **dream**: "become a knight".
+This makes life goals part of the **story**: the war of Chapter 1 can turn ordinary people into people with a
+mission.
+
+**What "a normal life with little happiness" means in the rules** (it keeps the rule in §1):
+- **Small intents** give the small happiness: buy a new coat, save for a cow, marry, a good harvest, see his
+  daughter wed. They pay Satisfaction **as aims** (§3.3), not as daily needs.
+- **The resting value** (R2, §3.5.1) lets an ordinary person stay **calm** without big achievements.
+- **The Fun need** (§4.7) covers the pleasures of each day: the tavern, a festival, friends. It gives **Joyful**,
+  not Satisfaction.
+
+#### 3.9.3 Revenge: a life goal or an intent? (the owner, 2026-12-12; the details are a proposal)
+**The owner's decision:** revenge on a **person, a group or a country** is a kind of life goal, but it can also be
+just an **intent**. Which one depends on the **shock degree**: how hard the wrong hit this character.
+
+**The shock degree** (proposal): set once, when he learns of the wrong, from **how big the wrong is** and **how
+close** it is to him. Traits do not change it (as with turning points, §3.9.2).
+
+| Shock | Examples of the wrong | Revenge becomes |
+|---|---|---|
+| **Small** | Insulted, cheated in a deal, beaten in a brawl, a rival takes his post | Maybe an **intent**, if he is still Angry (level 2+) the next day. Middle term: "pay Brann back", "shame him in front of the captain" |
+| **Serious** | Robbed of his savings, shamed in public, wounded, a friend hurt | A **strong intent** (strength 60–90). If the wrong **happens again**, it may grow into a life goal |
+| **Huge** | Family or lover **killed**, home burned, he or a loved one **raped** (A15 §4.2.1), **maimed**, betrayed by his lord | A **life goal** (a turning point, §3.9.2: 60% if he lost the person, 40% if he was there, 20% if he saw it); otherwise a strong intent |
+
+**How close** (proposal): a wrong to **himself** or his **family / lover** counts in full; to a **friend**, one step
+smaller; to someone he only knows, two steps smaller (a huge wrong to a stranger gives at most a small intent).
+
+**The target decides how long it takes:**
+- **A person** (the one-eyed soldier): can be reached in a chapter. Often an intent, or a short life goal.
+- **A group** (a bandit gang, a noble family, a company of soldiers): many steps. Usually a life goal.
+- **A country** (the enemy kingdom): very long, often the whole story. Always a life goal; its intents are steps
+  such as "kill their captain", "join the lord's army", "burn their supply camp".
+
+**Links (proposal):**
+- **Emotions:** revenge is fed by **Angry** (Furious) and **Sad** (grief) (TRAITS.md §2.4: grief with someone to
+  blame brings Angry). **Vengeful** keeps Angry longer, so his revenge **lasts longer** before it fades.
+- **Forgiving:** a revenge **intent** can be forgiven fairly easily, in time, by a Kind or Fair man (the intent is
+  dropped, Stress −). A revenge **life goal** is forgiven **very rarely**: only at a new turning point, such as
+  the enemy saving his life (§3.9.4).
+- **Satisfaction:** achieved revenge pays like any aim (an intent +30 to +50; a life goal +60). But **Kind**
+  characters may feel **Stress** after killing (acting against one's nature, A13).
+- **Revenge can spread:** killing the one-eyed soldier may give **his** brother a revenge intent. Feuds are good
+  story.
+- **AI_CHARACTERS.md §5.1** already lists revenge as an intent type ("a memory of a serious wrong"). This report
+  adds the **shock degree** and the **life goal** form (only when Final).
+
+#### 3.9.4 A life goal is hard to remove or change (the owner, 2026-12-12; the details were proposed and accepted the same day)
+**The owner's rule:** a life goal is **hard to remove or change**, even when he **often fails** to move forward.
+
+**A life goal ends in only three ways:**
+
+| Way | When | Effect |
+|---|---|---|
+| **1. Achieved** | Its end condition is met | Satisfaction **+60** or more (§3.9). An Ambitious man may choose a new, bigger one |
+| **2. Impossible** | It can **never** be reached: the target dies by another hand, the chapel's town is gone, the country falls to someone else | Satisfaction **−20 to −40**. It may **turn into a new goal**: *"They took my revenge from me, so I will destroy their whole company."* |
+| **3. Given up** (rare) | Only at a **Breaking** stress breakdown (A13 §4.4), or at a **new huge turning point** at one quarter of the chance (15% / 10% / 5%, §3.9.2) | Satisfaction −20, Stress +5. A Breaking man who gives up may get a lasting bad trait (A13) |
+
+**Special cases:**
+- **Losing Ambitious:** a dream is **not** dropped at once; a **10% chance each week** to give it up (§3.9).
+- **Forgiving revenge:** easy for a revenge **intent**, **very rare** for a revenge **life goal** (§3.9.3).
+
+**Failing often keeps the goal:**
+- Each **failed step** costs Satisfaction as usual (§3.4: a failed plan −2 to −10, a setback −5 to −20).
+- He then makes **a new intent by another path** (the new-aim rule, §3.7): if the captain won't promote him, he
+  tries to win the lord's favour instead.
+- **Long failure** brings low Satisfaction, then **Stress** (A13 §4.1), then breakdowns. An obsessed man may become
+  **Paranoid** or **Cruel** through the Breaking rules (A13 §4.4). **That is a story, not a bug**: the man who
+  never gives up his revenge, even when it destroys him.
+
+#### 3.9.5 Age: young people are more Ambitious, old people more Content (the owner, 2026-12-12; numbers accepted the same day)
+**The owner's idea:** **old** people have **more chance** to get **Content** and **less chance** to get
+**Ambitious**. **Young** people are the opposite. (Ambitious / Content are a pair of opposites, TRAITS.md §3, so a
+character has at most one of them.)
+
+**1. When a character is made** (accepted, 2026-12-12): the chance of each trait by age.
+
+| Age | Ambitious | Content | Neither |
+|---|---|---|---|
+| 16–25 | **18%** | 4% | 78% |
+| 26–40 | 12% | 8% | 80% |
+| 41–55 | 7% | 14% | 79% |
+| 56+ | 3% | **22%** | 75% |
+
+(Overall, for a normal town, this is close to the 10% / 10% used in the simulation, §3.5.2.)
+
+**2. As time passes** (accepted, 2026-12-12): a small chance to **move one step** along the pair, checked **once a game
+year** (and at the start of each new chapter, if years pass between chapters):
+
+| Age | Ambitious → neither | Neither → Content | Neither → Ambitious |
+|---|---|---|---|
+| Under 30 | 2% | 2% | 4% |
+| 30–50 | 5% | 5% | 2% |
+| Over 50 | 10% | 10% | 1% |
+
+- **Events count more than age** (the owner, 2026-12-12). A turning point, a big success or long Jealousy can give Ambitious at any
+  age (§3.9; A09 §4.11). **A turning point can shock anyone** (§3.9.2).
+- **Losing Ambitious with age** follows §3.9.4: a dream is **not** dropped at once (10% a week to give it up).
+  So an old man may keep the dream of his youth for a long time: a good story.
+- **Chapter 1 is about 30 game days**, so this matters mostly **between chapters** and when making characters.
+  The **player** follows the same rules (question 10).
 
 **Love and marriage are intents, not a life goal** (my advice, **accepted by the owner, 2026-12-11**):
 - **Marriage is an intent, open to everyone** ("win Mira's heart", "marry Mira"). It is born from **love** (a
@@ -337,7 +712,9 @@ a strong emotion (Furious, Terrified) or danger skips **always** until level 3.
 - **Satisfaction is not lowered** by skipping (proposal). Skipping is a **price paid for a desire**: Aldric skips
   dinner to finish his patrol report; he gets hungrier, but his satisfaction may go **up** from the report.
 - **Exception:** being at level 2–3 for long **can** lower satisfaction a little (−1 per 6 game hours), because a
-  hungry, tired man is not happy (question 8).
+  hungry, tired man is not happy (question 8). Proposal (2026-12-12): **only Hunger, Thirst and Tiredness**, the
+  needs that threaten the body. Fun and Horny cost **Stress only** (§4.7, A15 §4.5.1), never Satisfaction. This
+  keeps the rule in §1: needs only take away when the body is in real trouble; they never give.
 
 ### 4.4 Habits: the daily timetable
 The prototype uses fixed timetables. Proposal: keep them as **habits**, not orders.
@@ -521,12 +898,16 @@ Every moment, the rules pick the character's next action in this order (proposal
 - **The prompt grows** by ~60 tokens (satisfaction, band, trend, 3 reasons). Small.
 
 ## 7. Recommendation (proposal)
-- **Desire:** **D3**, one Satisfaction number (0–100) with reasons; fades −3 a day, speed changed by traits; low
+- **The rule (owner, 2026-12-12, §1):** desire drives long-term aims; daily needs only compete for time and never
+  create Satisfaction.
+- **Desire:** **D3**, one Satisfaction number (0–100) with reasons; fades −3 a day **to a resting value (R2)**, speed changed by traits; low
   bands bring riskier choices, coping actions and raise the **Stress degree** (the owner's design, [A13](A13-stress-system.md)); an achieved aim
-  gives a big gain and is removed; below 40 with no aim, a **daily chance that grows** → a new aim.
+  gives a big gain and is removed; below 40 with no aim, a **daily chance that grows** → a new aim. Life goals
+  of three kinds: **dream, ideal world, better self** (owner, §3.9.1).
 - **Daily needs:** **N1**, Hunger, Thirst and Tiredness (adds **Tired** to body status); a chance to skip at levels
   1–2, **forced at level 3**; skipping does **not** lower satisfaction directly. Plus **Fun** (Boredom), the
-  owner's decision (2026-12-11, §4.7): not forced, but risky choices when Fed up.
+  owner's decision (2026-12-11, §4.7): not forced, but risky choices when Fed up. Plus **Horny** (A15 §4.5.1),
+  kept small. Only Hunger, Thirst and Tiredness can lower Satisfaction (when bad for long).
 - **Daily timetable** becomes **habits**, which needs and plans can override.
 - **Test it in the small demo** first (when the owner says to build it).
 
@@ -535,6 +916,11 @@ Every moment, the rules pick the character's next action in this order (proposal
    tell me if you want another word.
 2. ~~Raises and lowers~~ (§3.3, §3.4): **yes** (owner, 2026-12-10).
 3. **Fading** (§3.5): −3 a day? **Fade to 0 (R1), to a resting value (R2), or to 0 plus small daily joys (R3)?**
+   **Advice (2026-12-12): R2.** R3 goes against the owner's rule in §1 (needs do not create Satisfaction).
+   **The owner's idea (2026-12-12):** Fun adds to Satisfaction and fades with it. Proposal: **R2 + the fun bonus**
+   (up to +10, from Boredom; the new-aim rule ignores it) **+ recovery** (+1 a day back up to the resting value).
+   The simulation (§3.5.2): about **35 of 50** pursue an intent at any time. Also: rename the band 25–49 (most
+   people sit there), or raise the resting value?
    (Explained in §3.5.1, 2026-12-10.) Is the trait table right (with **Lazy ×0.6** and **Diligent ×1.2**,
    proposals)?
 4. ~~Low satisfaction~~ (§3.6): the bands, the riskier choices and the coping actions: **accepted** (owner,
@@ -554,7 +940,7 @@ Every moment, the rules pick the character's next action in this order (proposal
 13. **Life goal and intents** (§3.9, the owner's design): check the details: 1–2 intents (Diligent, Greedy,
     Ambitious: a chance of one more; Lazy, Content: 1); middle term = 3–20 game days; measurable intents; life
     goal milestones +10 to +20, achieved +60; losing or gaining Ambitious; **progress pays out** in parts (+40 ×
-    strength in total)? Does the **player** have a life goal (only if Ambitious)?
+    strength in total)? Does the **player** have a life goal (by the same chances as others, §3.9.2, or chosen at creation)?
 14. **Tiredness from actions** (§4.5, the owner's rule, 2026-12-11): are the **amounts** right (still +0, light +1,
     normal work +2, hard +4, very hard +8, battle +15 per hour; `recall` +2, a fight +10 to +20, `make_love` +5
     per use)? The trait changes (Strong ×0.8, Sickly/Ill/Wounded ×1.5, age 50+ ×1.2)? And **one number**
@@ -567,7 +953,27 @@ Every moment, the rules pick the character's next action in this order (proposal
     hour (+1.5 dull, 0 in exciting times); the fun actions and amounts, with new actions `gamble`, `dance`, `play`;
     the trait changes; at Fed up **not forced** but risky choices; Stress +0.5 a day when Bored for long; fun does
     **not** raise Satisfaction. Also: with Fun added, do we still want **R3** (small daily joys raise
-    Satisfaction, question 3)?
+    Satisfaction, question 3)? (Advice 2026-12-12: no, R3 goes against the rule in §1.)
+17. **Kinds of life goal** (§3.9.1, the owner, 2026-12-12: dream, ideal world, better self, **revenge**). Check the examples
+    and where they come from. ~~Who can have one~~: **few people**; Ambitious a high chance (owner, 2026-12-12,
+    §3.9.2). Check the numbers: ordinary 5%, Ambitious 80%, a very strong value +15%, a flaw he hates +10%,
+    Content / Lazy ×0.3; turning points (high chance, owner): lost or saved 60%, took part 40%, saw it 20%; a lost Ambitious drops only a dream. **Revenge** (§3.9.3): the shock degree (small / serious / huge, by the wrong
+    and how close it is); small → maybe an intent, serious → a strong intent, huge → a life goal by the turning
+    point chances; the target (person, group, country) sets how long it takes; Kind or Fair may forgive?
+    ~~How a life goal ends~~: **hard to remove or change** (owner, 2026-12-12); only achieved, impossible, or
+    given up at Breaking or a new turning point (15% / 10% / 5%); losing Ambitious: 10% a week; revenge life
+    goal rarely forgiven; failing often keeps the goal (accepted, 2026-12-12, §3.9.4).
+18. ~~Age and Ambitious / Content~~ (§3.9.5): old people more Content, young people more Ambitious; the numbers
+    are **OK**; **events count more than age** (owner, 2026-12-12).
+19. **How the rules make an intent** (§3.7.1, proposal): templates, weights by source, a **difficulty** (Easy /
+    Normal / Hard / Very hard, from the chance of success), the amount, strength, and a check. **Content** rarely
+    picks a difficult intent (the owner's rule, 2026-12-12): Easy 55%, Normal 43%, Hard 2%, Very hard 0%? A harder
+    intent pays more (×0.7 to ×2)? The other trait rows? **The chance of success** (owner asked, 2026-12-12):
+    the gap ratio r (expected ÷ needed) → a base chance (r 1.0 = 65%); obstacles multiply; he judges by his
+    **perception**; Proud / Ambitious / Impulsive +10–15, Cautious / Craven / Paranoid −10–15?
+    ~~AI for rule-run characters?~~ No AI for their intents; **a rare AI call writes the life goal at a turning
+    point** (owner, 2026-12-12). Check: several characters per call; templates if no AI; cost under $0.50 a
+    chapter; the chance of success also goes into AI characters' prompts?
 
 ## 9. The owner's decision
 *(to be filled in when Final)*

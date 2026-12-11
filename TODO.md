@@ -25,6 +25,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-10) Q2: what raises and lowers it: yes
   - [ ] Q3 fading: −3 a day; to 0 (R1), to a resting value (R2), or to 0 plus small daily joys (R3)? (explained
     in A12 §3.5.1); the trait table (Lazy slower: owner; ×0.6?)
+    Advice (2026-12-12): **R2**; R3 goes against the new rule (needs do not create Satisfaction)
+    Owner's idea (2026-12-12): Fun adds to Satisfaction and fades with it. Proposal: R2 + fun bonus (up to +10)
+    + recovery; simulation: ~35 of 50 pursue intents (A12 §3.5.2). Rename the band 25–49?
   - [x] **Solved** (2026-12-10) Q4: bands, risky choices, coping actions accepted (Stress: now in A13)
   - [ ] Q5 a new aim below 40: a chance that grows each day without an aim (owner); +10% a day, Lazy +5%,
     Diligent +15%? Only intents are replaced; the life goal stays (§3.9)
@@ -34,7 +37,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q9 the priority order
   - [ ] Q10 the player: same needs? Satisfaction?
   - [ ] Q11 animals use the same needs later?
-  - [ ] Q13 life goal and intents (§3.9, the owner's design 2026-12-10: life goal only for Ambitious, single;
+  - [ ] Q13 life goal and intents (§3.9, the owner's design 2026-12-10: life goal single, few people have one (mostly Ambitious, Q17);
     intents for everyone, several, reasonable, middle term): check the details (how many intents, 3–20 days,
     milestones, losing or gaining Ambitious, progress pays out in parts; the player's life goal?)
   - [x] Q12 the Stress details: **moved to A13** (see the stress system below)
@@ -44,9 +47,37 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q15 how long actions take (§4.6, the owner's rule 2026-12-11: each action takes time, by the action):
     check the lengths; can long actions be interrupted and keep part of the result; Quick / Tired / Exhausted
     change the speed?
+  - [x] **Solved** (2026-12-12) **The rule for both systems** (owner): desire and Satisfaction drive long-term
+    aims (dream, ideal world, better self); daily needs are body-and-mind needs that only compete for time and
+    never create Satisfaction (A12 §1)
   - [x] **Solved** (2026-12-11) Q16 a Joy degree? **No**; instead a **fourth need, Fun** (owner)
   - [ ] Q16b Fun details (§4.7): Boredom 0–100 (Restless / Bored / Fed up), how fast it rises, the fun actions
     (new: `gamble`, `dance`, `play`), traits; Fed up = risky choices, not forced; still want R3 (Q3)?
+  - [x] **Solved** (2026-12-12) Q17a: life goals have **three kinds**: dream, ideal world, better self (owner)
+  - [x] **Solved** (2026-12-12) Q17b who has a life goal: **few people**; most live a normal life with little
+    happiness; **Ambitious** has a high chance (owner)
+  - [ ] Q17c check the numbers (A12 §3.9.2): ordinary 5%, Ambitious 80%, strong value +15%, a flaw he hates +10%,
+    Content / Lazy ×0.3; examples of the three kinds (§3.9.1)
+  - [x] **Solved** (2026-12-12) turning points (big events) have a **high chance** to give a life goal (owner).
+    Check the numbers: lost or saved 60%, took part 40%, saw it 20%, only heard 0
+    Traits do **not** change these chances: a shock can turn even a Lazy man Diligent (owner, 2026-12-12)
+  - [x] **Solved** (2026-12-12) **Revenge** on a person, group or country is a fourth kind of life goal, or just an
+    intent, by the **shock degree** (owner)
+  - [ ] Check the revenge details (A12 §3.9.3): small / serious / huge shock; how close (self and family full,
+    friend one step less); target sets the length; Vengeful lasts longer; Kind or Fair may forgive
+  - [x] **Solved** (2026-12-12) a life goal is **hard to remove or change**, even after many failures (owner).
+    It ends only when achieved, impossible, or given up (at Breaking, or a new turning point at 15% / 10% / 5%);
+    losing Ambitious: 10% a week; a revenge life goal is rarely forgiven (accepted, A12 §3.9.4)
+  - [x] **Solved** (2026-12-12) Q18a: **age** changes Ambitious / Content: old people more Content and less
+    Ambitious, young people the opposite (owner)
+  - [x] **Solved** (2026-12-12) Q18b: the numbers are OK; events count more than age (owner)
+  - [x] **Solved** (2026-12-12) Q19a: **Content people rarely make a difficult intent**; they always make a
+    possible one (owner)
+  - [ ] Q19b how the rules make an intent (A12 §3.7.1): templates, weights, difficulty (Easy / Normal / Hard /
+    Very hard), the trait table (Content: Easy 55%, Normal 43%, Hard 2%), harder intents pay more?
+    The chance of success: gap ratio → base chance, obstacles, perception, trait bias (A12 §3.7.1)
+  - [x] **Solved** (2026-12-12) rule-run characters make intents **without AI**; **a rare AI call** writes a life
+    goal at a turning point, a few times a chapter (owner)
 - **The owner's idea:**
   - Each character has a **desire degree**, a measure of how satisfied they are.
   - It goes **up** when the character does something related to what they desire, for example:
