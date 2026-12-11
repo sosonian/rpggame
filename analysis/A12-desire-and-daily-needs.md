@@ -299,7 +299,7 @@ progress can pay out** satisfaction. Proposal: an intent is worth a total gain (
   reaches his aim. A clear answer to "what counts as a step" (§3.5.1, point 2).
 - It still needs to be checked against R1, R2 and R3 (question 3).
 
-## 4. System 2: Daily needs (eat, drink, sleep)
+## 4. System 2: Daily needs (eat, drink, sleep, fun, sex)
 
 ### 4.1 Options: one degree, or one per need? (the owner asked)
 
@@ -315,7 +315,7 @@ progress can pay out** satisfaction. Proposal: an intent is worth a total gain (
 |---|---|---|---|
 | **Hunger** | +3 (hard work +5; Cold ×1.3) | 40 / 65 / 85 | `eat` (a meal −60) |
 | **Thirst** | +4 (heat, work, battle +7) | 40 / 65 / 85 | `drink` (−70) |
-| **Tiredness** | +4 awake (hard work +6) | 40 / 65 / 85 | `sleep` (−12 per hour asleep), `rest` (a little) |
+| **Tiredness** | +4 awake (hard work +6); **depends on the action** (§4.5) | 40 / 65 / 85 | `sleep` (−12 per hour asleep), `rest` (−3 per hour) |
 
 (The same thresholds as the prototype today: 40 / 65 / 85.)
 
@@ -345,6 +345,159 @@ The prototype uses fixed timetables. Proposal: keep them as **habits**, not orde
 - A plan action or a level-3 need **overrides** the habit.
 - So a calm day looks the same as today's timetable, but a busy or desperate day breaks it.
 
+### 4.5 Tiredness from actions (the owner's rule, 2026-12-11; amounts are a proposal)
+**The owner's rule:** doing an action **raises the Tiredness degree** (the "exhaust degree"), and **how much
+depends on the action**.
+
+**How it adds up (proposal):** Tiredness per game hour = **+2 for being awake** + **the action's cost**. This keeps
+§4.2: a normal working day is +4 an hour, hard work +6 an hour.
+
+**Ongoing actions** (cost per game hour of doing them):
+
+| Effort | Cost / hour | Total with being awake | Examples |
+|---|---|---|---|
+| **Rest** | −5 (instead of the +2) | **−3** | `rest` (sitting, lying awake) |
+| **Sleep** | −14 (instead of the +2) | **−12** | `sleep` (as §4.2) |
+| **Still** | +0 | +2 | `talk`, `chat`, `gossip`, `eat`, `drink`, `wait`, `read`, `pray`, `trade`, being on watch while sitting |
+| **Light** | +1 | +3 | `go_to` (walking), shopping, writing, light crafts (tailor, scribe), `guard` (standing) |
+| **Normal work** | +2 | +4 | most jobs' `work` (A10), `patrol`, riding, `gather`, `make` |
+| **Hard** | +4 | +6 | smithing, field work at harvest, building, carrying loads, `train`, `hunt`, marching |
+| **Very hard** | +8 | +10 | running, `flee`, chasing, climbing, swimming |
+| **Battle** | +15 | +17 | fighting in a battle (WARFARE.md) |
+
+**Short actions** (a cost **per use**, on top of the hour they happen in):
+
+| Action | Cost per use | Why |
+|---|---|---|
+| `recall` | +2 | The owner's rule: it **costs stamina** (ACTIONS.md decision 15). A mental effort |
+| A fight: `brawl`, a duel, an attack | +10 to +20 (longer fight = more) | A few minutes of all-out effort |
+| `make_love` | +5 | A body effort (A15) |
+| `fondle` | +1 | Small |
+| `steal`, a fast `escape` | +3 | A short burst of tension and movement |
+| Most talk actions: `seduce`, `threaten`, `insult`, `request`… | +0 | No body effort (their strain goes into **Stress**, A13) |
+
+**Who tires faster or slower (proposal):**
+
+| Who | Change to the action cost (not to sleep or rest) |
+|---|---|
+| **Strong** | ×0.8 |
+| **Sickly**, **Ill**, **Wounded** | ×1.5 (as A07: "Tired faster") |
+| Age **50+** | ×1.2 |
+| Hungry or Thirsty at level 2 or more | ×1.2 |
+| Used to it: a job's normal work (a smith smithing) | ×0.8 *(maybe later, with skills)* |
+
+**Tiredness also limits actions (proposal):**
+- **Level 2 (Tired):** hard, very hard and battle actions **work worse** (TRAITS.md §2.3).
+- **Level 3 (Exhausted):** he **cannot start** hard actions, and is forced to sleep (§4.3), except in **danger**
+  (§5, priority 1). In a battle or a chase, an Exhausted man fights badly and may fall.
+
+**Examples (proposal numbers):**
+- **A harvest day:** a farmer is awake 15 hours: 10 hours of field work (10 × 6 = 60) and 5 still or light hours
+  (about 12). Tiredness 0 → **72 (Tired)** by evening. 7 hours of sleep (−84) bring him back to 0.
+- **The day of the attack:** Aldric has walked and talked all morning (5 hours, about 15). Then he `flee`s from the
+  market for 30 minutes (+5), and fights at the gate for 2 hours (+34) and in 3 brawls (+45). He is at **99
+  (Exhausted)**: once the danger ends, he falls asleep where he stands.
+
+**One question here:** is the exhaust degree the **same number as Tiredness** (proposal, simpler: one number;
+"stamina" in ACTIONS.md and MEMORIES.md means the same thing), or a **second, short-term "stamina"** that a few
+minutes' rest refills, while Tiredness needs sleep (more real, but one more number)? (Question 14.)
+
+### 4.6 How long actions take (the owner's rule, 2026-12-11; amounts are a proposal)
+**The owner's rule:** an action also **takes time**, and how long depends on the action. While he does it, the
+character does nothing else, and the world goes on around him.
+
+The time unit is **10 game minutes = 5 real seconds** (AI_CHARACTERS.md decision 4). So 1 game hour = 30 real
+seconds, and 1 game day ≈ 12 real minutes.
+
+| Length | Game time | Real time | Examples |
+|---|---|---|---|
+| **A moment** | about 2 game minutes (several fit in one time unit) | about 1 second | `greet`, `give`, `pay`, `insult`, `threaten`, `steal` (a purse), a drink of water |
+| **Short** | 10 game minutes (1 unit) | 5 seconds | one exchange of `talk` / `chat` / `gossip`, `request`, `seduce` (one try), buying one thing, `fondle`, `recall` (one memory), a short `pray` |
+| **A fight** | 2–10 game minutes | 1–5 seconds | `brawl`, a duel (battles use finer steps, WARFARE.md) |
+| **Medium** | 30–60 game minutes | 15–30 seconds | `eat` a meal (30 min), a long talk or a deal (30 min), `make_love` (30–60 min), `read`, shopping at the market, a church service |
+| **Long, length chosen** | hours | minutes | `work` (a shift of 4–10 hours), `sleep` (until rested, or a set hour), `rest`, `train` (1–3 hours), `patrol` (2–4 hours), `gather`, `hunt` (half a day) |
+| **Set by the thing made** | from the recipe | — | `make`: a loaf, a horseshoe, a sword each take their own time (ITEMS.md) |
+| **Set by distance** | from walking speed | — | `go_to`: about 12 game minutes across the town (A06); riding is faster |
+
+**Tiredness and time together:** a long action pays its **cost per hour** (§4.5) for each hour it lasts; a short
+action pays its **cost per use** once.
+
+**Rules around time (proposal):**
+- **Long actions can be interrupted** by danger, a forced need, a strong emotion or someone talking to him (§5).
+  He keeps what he has done so far: 3 hours of a 6-hour shift give half the pay.
+- **Faster or slower:** **Quick** ×0.8 for body actions (fight, run, work by hand); **Tired** (level 2) ×1.2;
+  **Exhausted** ×1.5; later, **skill** in a job makes work faster.
+- **The player** chooses how long for the "length chosen" actions (e.g. "work until noon", "sleep until dawn"), and
+  can stop them at any time. While the player sleeps or works, the game may run faster (AI_CHARACTERS.md: speed
+  control).
+
+### 4.7 A fourth need: Fun (the owner's decision, 2026-12-11; details are a proposal)
+**The owner's decision (2026-12-11):**
+- **No separate Joy degree.** Joy stays the **Joyful emotion** (hours). Lasting happiness is **Satisfaction** (days
+  and weeks).
+- **Add a fourth daily need: Fun.** Characters **seek pleasure** when life is dull. This brings the tavern, games
+  and festivals to life.
+
+**How it works (proposal):** the same form as the other needs (§4.2): a number **0–100, 100 = worst**, with 3
+levels at **40 / 65 / 85**. The number is called **Boredom** (it rises, like Hunger); the need is **Fun**.
+
+| Level | Name (proposal) | Effect |
+|---|---|---|
+| 1 | **Restless** | Looks for something to do in free time; a small chance to drift to the tavern |
+| 2 | **Bored** | Works a little worse; Annoyed comes more easily (TRAITS.md §2.4); fun actions get a high chance in free time |
+| 3 | **Fed up** | **Not forced** like hunger (it does not kill), but **risky choices**: a drinking bout, gambling too much, picking a fight, leaving a post early, an affair. A story driver |
+
+**What raises it (per game hour awake):**
+
+| Situation | Boredom |
+|---|---|
+| Normal day | **+1** (so a dull life reaches Restless in about 2.5 days, Bored in about 4) |
+| The same work every day, or idle with nothing to do (a guard on a quiet wall, a prisoner) | +1.5 |
+| Something new is happening (news, a stranger, danger, a battle) | **0**: no boredom in exciting times |
+| Asleep | 0 |
+
+**What lowers it: fun actions** (they also take time, §4.6, and some cost Tiredness, §4.5, or money):
+
+| Action | Boredom | Notes |
+|---|---|---|
+| `relax` at the tavern: drinking, songs, talk | −15 per hour | Costs money (a drink); a chance to meet people (ACTIONS.md) |
+| `chat` / `gossip` with friends | −8 per hour | Free |
+| *`gamble`* (new, proposal) | −25 per hour | Money won or lost; Greedy and Impulsive like it |
+| *`dance`* / a festival, a feast, a wedding (new, proposal) | −30 per hour | Events (A14 §4.7: the wedding); Tiredness +1 per hour |
+| *`play`*: music, dice, stories, games (new, proposal) | −15 per hour | Free; some need an item (a lute, dice) |
+| `make_love` | −30 per use | With Joyful (A15 §4.2.2) |
+| `hunt` (for pleasure), `train` for a Brave soldier | −10 per hour | Work that some enjoy |
+| `pray` (only Zealous) | −10 per hour | A Zealous man finds joy in faith |
+
+**Traits change it (proposal):**
+
+| Trait | Effect |
+|---|---|
+| **Diligent** | Boredom rises ×0.7; work lowers it a little (−3 per hour of work) |
+| **Lazy** | Boredom rises ×1.3 |
+| **Content** | ×0.7 (simple pleasures are enough) |
+| **Impulsive**, **Lustful** | ×1.2; at Fed up, risky choices are more likely |
+| **Zealous** | Sees drinking and gambling as sin: uses `pray`, `chat`, festivals instead |
+
+**Links to the other systems (proposal):**
+- **Joyful:** a fun action has a chance to give **Pleased** (+1 level of Joyful), more for the best ones (a
+  festival, `make_love`).
+- **Stress (A13):** Bored or Fed up for long adds a little Stress (**+0.5 a day**), like other needs at level 2–3.
+- **Satisfaction:** a fun action is **not** an aim, so it does not raise Satisfaction (unless an intent is about
+  it). This keeps Fun separate from Satisfaction.
+- **Priority (§5):** Fun is a **level 1–2 need**, chosen by the skip chance (§4.3). At level 3 it is not
+  forced, but its risky choices get a much higher chance.
+- **The player** has the same need (question 10). The player sees Restless / Bored / Fed up as a body-and-mind
+  status.
+
+### 4.8 A fifth need: Horny (the owner's decision, 2026-12-11)
+Sex is a fifth daily need, for characters **18 or over** only: young, male and Lustful characters need it more. It
+works like Fun (§4.7): not forced, but risky choices at level 3. It is **kept small** (owner, 2026-12-11): an ordinary
+young man about **once every 2 days**, the lowest-priority need, mostly handled quietly in the rules. Because it is 18+ content, the details are in
+**[A15 §4.5.1](A15-intimacy.md)**.
+
+**So the daily needs are now five:** Hunger, Thirst, Tiredness, Fun (Boredom), Horny.
+
 ## 5. How the two systems work together: who wins?
 Every moment, the rules pick the character's next action in this order (proposal):
 
@@ -372,7 +525,8 @@ Every moment, the rules pick the character's next action in this order (proposal
   bands bring riskier choices, coping actions and raise the **Stress degree** (the owner's design, [A13](A13-stress-system.md)); an achieved aim
   gives a big gain and is removed; below 40 with no aim, a **daily chance that grows** → a new aim.
 - **Daily needs:** **N1**, Hunger, Thirst and Tiredness (adds **Tired** to body status); a chance to skip at levels
-  1–2, **forced at level 3**; skipping does **not** lower satisfaction directly.
+  1–2, **forced at level 3**; skipping does **not** lower satisfaction directly. Plus **Fun** (Boredom), the
+  owner's decision (2026-12-11, §4.7): not forced, but risky choices when Fed up.
 - **Daily timetable** becomes **habits**, which needs and plans can override.
 - **Test it in the small demo** first (when the owner says to build it).
 
@@ -401,6 +555,19 @@ Every moment, the rules pick the character's next action in this order (proposal
     Ambitious: a chance of one more; Lazy, Content: 1); middle term = 3–20 game days; measurable intents; life
     goal milestones +10 to +20, achieved +60; losing or gaining Ambitious; **progress pays out** in parts (+40 ×
     strength in total)? Does the **player** have a life goal (only if Ambitious)?
+14. **Tiredness from actions** (§4.5, the owner's rule, 2026-12-11): are the **amounts** right (still +0, light +1,
+    normal work +2, hard +4, very hard +8, battle +15 per hour; `recall` +2, a fight +10 to +20, `make_love` +5
+    per use)? The trait changes (Strong ×0.8, Sickly/Ill/Wounded ×1.5, age 50+ ×1.2)? And **one number**
+    (Tiredness = stamina) or **two** (a short-term stamina, plus Tiredness)?
+15. **How long actions take** (§4.6, the owner's rule, 2026-12-11): are the lengths right (a moment ≈ 2 game
+    minutes, short = 10 minutes, a meal 30 minutes, `make_love` 30–60 minutes, work shifts 4–10 hours)? Can long
+    actions be **interrupted** and keep part of the result? Quick ×0.8, Tired ×1.2, Exhausted ×1.5?
+16. ~~A Joy degree?~~ **No separate Joy degree**; instead a **fourth need, Fun** (owner, 2026-12-11, §4.7). Check
+    the details: the number called **Boredom** (0–100, levels Restless / Bored / Fed up at 40 / 65 / 85); +1 an
+    hour (+1.5 dull, 0 in exciting times); the fun actions and amounts, with new actions `gamble`, `dance`, `play`;
+    the trait changes; at Fed up **not forced** but risky choices; Stress +0.5 a day when Bored for long; fun does
+    **not** raise Satisfaction. Also: with Fun added, do we still want **R3** (small daily joys raise
+    Satisfaction, question 3)?
 
 ## 9. The owner's decision
 *(to be filled in when Final)*

@@ -124,10 +124,9 @@ Names are plain and non-explicit, so they fit dialogue menus.
 |---|---|---|
 | `seduce` | Tries to raise someone's **attraction** to you (through looks and `pretend`, A14 §4.2.1). Not intimacy itself | Being able to talk; the result depends on their perception of you |
 | `fondle` (owner, 2026-12-11) | Touching, a lesser intimacy | **Both 18+**; the other person **agrees**; fairly private |
-| `make_love` (owner, 2026-12-11) | Intimacy **with love**: between partners who feel affection (A14) | **Both 18+**; the other person **agrees**; a private place |
-| `lie_with` | Intimacy **without love**: a bargain, paid, or desire only (proposal: this is how it differs from `make_love`) | **Both 18+**; the other person **agrees** (a response, A08); a private place |
-| Offering intimacy **as a price** | Uses `request` or `trade` (A08 §4.6): *"Spare the town, and I will stay with you tonight."* The deed asked for becomes a **promise** | As `lie_with` |
-| Paying for intimacy | Uses `pay` + `lie_with` with a prostitute (§4.5) | As `lie_with`; money |
+| `make_love` (owner, 2026-12-11) | Intimacy (sex), **with or without love**: between partners who feel affection (A14), or as a bargain, paid, or from desire only. The **one** action for sex (owner, 2026-12-11: no separate `lie_with`). Whether there is love comes from the two characters' feelings (A14), not from the action's name | **Both 18+**; the other person **agrees** (a response, A08); a private place |
+| Offering intimacy **as a price** | Uses `request` or `trade` (A08 §4.6): *"Spare the town, and I will stay with you tonight."* The deed asked for becomes a **promise** | As `make_love` |
+| Paying for intimacy | Uses `pay` + `make_love` with a prostitute (§4.5) | As `make_love`; money |
 
 **Consent:** the other person always **answers** (`agree` / `refuse`), by their feelings, traits and situation.
 Rules forbid these actions without agreement. **Scenes** use short frank lines (§3.1, question 10).
@@ -162,6 +161,7 @@ is common in adult novels and films and within store and rating rules.
 
 | On | Effect |
 |---|---|
+| **Emotions** (TRAITS.md §2.4; the owner's rule, 2026-12-11: `make_love` brings joy) | **Joyful**, by how it went (§4.2.2) |
 | **Affection and attraction** (A14) | Affection +5 to +15 for both, if both wanted it; little or none in a paid or forced-by-need bargain |
 | **Satisfaction** (A12) | A gain if it fits his intents or desires (e.g. Lustful); none or a loss if it goes against his values |
 | **Stress** (A13) | **Acting against one's nature**: +3 to +10 for **Chaste**, Zealous or Devoted characters (unless married to the partner); 0 for Lustful |
@@ -169,13 +169,36 @@ is common in adult novels and films and within store and rating rules.
 | **Secrets and reputation** | Outside marriage: a secret others can learn and use (PLAN.md §6.3); the town's opinion may change (§4.6) |
 | **Pregnancy and illness** | Proposal: a chance of pregnancy (a later topic, like children in A14 §4.10); illness from the **body health system** (TODO idea 1c) |
 
+#### 4.2.2 Which degree for joy? (the owner asked, 2026-12-11; proposal)
+The owner's rule: `make_love` should make the character **joyful**. There are three places joy could go:
+
+| Option | What it is | Good | Bad |
+|---|---|---|---|
+| **J1. The Joyful emotion** *(recommended)* | The emotion that already exists (TRAITS.md §2.4): Pleased → Joyful → Elated, **fades in hours** (TRAITS.md §2.4: one step at a time; the speed is not decided yet; the prototype uses about 7 game hours from Elated to none) | Already built; it is exactly "joy"; it already pushes **Sad** and **Angry** down one level; others **see** it | Short: mostly gone after a night's sleep |
+| **J2. Satisfaction** (A12) | The long-term desire degree | Lasts days | Satisfaction is about **aims** (intents, desires). Adding pleasure to it makes every pleasant act an "aim" |
+| **J3. Stress down** (A13) | Relief, like `relax` | Real: it calms people | It is relief, not joy; Stress is slow (−0.5 a day) |
+
+**Proposal: J1 as the main effect, plus a small J3**, and J2 only as A15 already says (when it fits an intent, e.g.
+a Lustful man, or a long-wanted love).
+
+| Situation | Joyful | Stress (A13) |
+|---|---|---|
+| **With love** (both feel affection, A14) | **+2 levels** (Joyful; Elated if already Pleased) | −2 |
+| **Desire only**, both wanted it | +1 level (Pleased) | −1 |
+| **Lustful** | +1 more level | — |
+| **A bargain or paid**, without wanting it (e.g. the general's bargain) | **None**: Ashamed or Sad +1 instead, by his traits | +3 to +5 |
+| **Chaste**, outside marriage | Pleased at most, **and** Ashamed +1 | +3 to +10 (as above) |
+
+Joyful then **fades one step at a time** as usual (TRAITS.md §2.4). Other emotions are possible from the same act:
+**Comforted** (with a long-time partner), **Jealous** in a third person who learns of it.
+
 ### 4.3 The trait pair: Lustful / Chaste
 **Name advice:** **Lustful / Chaste** (plain words, the same form as Brave / Craven). Other options: *Passionate /
 Pure* (softer), *Wanton / Chaste* (harsher, judging).
 
 | | **Lustful** | Normal | **Chaste** |
 |---|---|---|---|
-| Seeking intimacy | More often; `seduce` and `lie_with` chances ×2 | Normal | Rarely; ×0.2, mostly only within marriage |
+| Seeking intimacy | More often; `seduce` and `make_love` chances ×2 | Normal | Rarely; ×0.2, mostly only within marriage |
 | Stress from intimacy | None | Small, only against his values | **+3 to +10** outside marriage (A13) |
 | Satisfaction from it | A gain | Small | None |
 | Being seduced | Easier (×1.5) | Normal | Harder (×0.3) |
@@ -242,6 +265,94 @@ traits (Kind, Cruel, Honest, Proud), his army's state (losses, anger, hunger), a
 **over 50: none** (at creation). A general aged 30–50 **may** have one; for an important AI general, the owner can
 also set it by hand (A14 §4.1).
 
+### 4.5.1 A fifth daily need: Horny (the owner's decision, 2026-12-11; details are a proposal)
+**The owner's decision (2026-12-11):** sex is a **strong human need**. Some people need it, or masturbation,
+**every day**. So there is a **fifth daily need** (with Hunger, Thirst, Tiredness and Fun, A12 §4). **Young**,
+**male** and **Lustful** characters need it **more**.
+
+**The owner's rule (2026-12-11): keep it small.** It is a big part of real life, but it must **not** be a major
+part of a character's daily life in the game. **The normal level:** an ordinary **young man** wants sex
+(masturbation included) **about once every 2 days**. Sex-related actions and events happen **less often** in
+general (below, "Keeping it small").
+
+**How it works (proposal):** the same form as the other needs (A12 §4.2): a number **0–100, 100 = worst**, with
+3 levels at **40 / 65 / 85**. Working name: **Horny** (the owner's word). Another name for the menus could be
+**Lust** (question 12).
+
+| Level | Name (proposal) | Effect |
+|---|---|---|
+| 1 | **Wanting** | Notices attractive people more; `seduce` and `make_love` a little more likely (×1.3) |
+| 2 | **Horny** | Distracted: work and attention a little worse; seeks a partner, a lover or a prostitute, or relief alone |
+| 3 | **Burning** | **Not forced** (like Fun, A12 §4.7), but **risky choices**: cheating on a spouse, spending his last coins on a prostitute, an unwise approach to someone of high rank, saying yes to a bargain. **Never violence**: the need never leads a character to sexual violence (§4.2.1) |
+
+**Only adults:** only characters **18 or over** have this need (§4.1).
+
+**How fast it rises (proposal):** **+1 per game hour awake**, times these factors:
+
+| Factor | × | |
+|---|---|---|
+| **Age** 18–30 | ×1.5 | |
+| Age 30–45 | ×1.0 | |
+| Age 45–60 | ×0.6 | |
+| Age 60+ | ×0.3 | |
+| **Male** | ×1.3 | The owner's rule |
+| Female | ×1.0 | |
+| **Lustful** | ×1.5 | §4.3 (lowered from ×2 by the owner's rule: keep it small) |
+| **Chaste** | ×0.5 | He still has it, but **resists** it: Stress if he gives in outside marriage (§4.3) |
+| **Personal factor** | ×0.5 to ×1.5 | Set at birth, so not every young man is the same; some people simply want it less or more |
+| Danger, Afraid or Sad (level 2+), Ill, Wounded, Starving, Exhausted | ×0 | The body has other worries |
+
+**Examples:**
+(16 waking hours a day. He acts on it at about level 2, Horny = 65.)
+
+| Who | Per hour | Per day | Reaches Horny (65) | Acts on it about |
+|---|---|---|---|---|
+| **An ordinary young man** (the owner's normal level) | 1 × 1.5 × 1.3 ≈ **2** | ~31 | ~2 days | **every 2 days** |
+| A young Lustful man | ≈ 2.9 | ~47 | ~1.4 days | every 1–2 days |
+| A young woman | 1.5 | ~24 | ~2.7 days | every 3 days |
+| An ordinary man of 35 | 1.3 | ~21 | ~3 days | every 3 days |
+| A man of 50 | 0.8 | ~12 | ~5 days | about once a week |
+| A Chaste woman of 50 | 0.3 | ~5 | ~13 days | rarely; often resists |
+
+**Keeping it small (the owner's rule, 2026-12-11; the details are a proposal):**
+- **The lowest-priority need.** At levels 1–2, it gives way to work, plans, other needs and almost anything else.
+  Chance to skip: level 1 **90%** if busy, 50% if not; level 2 **60%** if busy, 20% if not (other needs: A12 §4.3).
+- **Mostly at private times:** the chance to act comes mainly **at night, at home**, not in the middle of the day.
+- **Most of it is quiet:** for most characters, the need is met by a spouse at home or by `relieve_self`. These
+  happen **in the rules only**: no line in the chronicle, no event, no AI call. The game shows only what
+  **matters to the story** (a new affair, a visit to a prostitute that someone sees, a bargain).
+- **Fewer events:** sex-related **events and plans** (seducing someone new, an affair, the brothel) are rare.
+  Proposal: an AI character makes **at most one sex-driven plan a game week**, and story events about sex get a
+  **low weight** (EVENTS.md).
+- **Burning is rare:** with these speeds and the quiet ways to meet it, few characters reach level 3. Even there,
+  the risky choices have a **small chance** (about **5% a day**), not a high one.
+
+**What lowers it:**
+
+| Action | Horny | Time (A12 §4.6) | Notes |
+|---|---|---|---|
+| `make_love` | **−80** | 30–60 min | With a partner who agrees (§4.2); Joyful (§4.2.2); Boredom −30 (A12 §4.7) |
+| *`relieve_self`* (new action, proposal) | **−50** | 10–20 min | Masturbation. Alone, in a **private place**. **Never shown**: at most one line (*"He found relief alone."*) |
+| `fondle` | −15 | 10 min | Can also raise it in the other person (+10) if she or he wants more |
+| Being near someone very attractive (A14 attraction 60+) | **+5** | — | A stimulus: it rises, not falls |
+
+**The faith (modelled on the Christian Middle Ages, question 6):** sex outside marriage and `relieve_self` are
+**sins**. **Zealous** and **Chaste** characters get **Ashamed** (+1 level) and **Stress +1 to +3** after them.
+They also use `pray` to resist (−10 an hour, but it comes back). Others do not care, or hide it.
+
+**Links to the other systems (proposal):**
+- **Stress (A13):** Horny or Burning for long adds Stress **+0.5 a day** (as Fun). Chaste characters who resist
+  get **+1 a day**: the struggle itself is a strain.
+- **Married couples** with an agreeing partner lower it easily. A cold marriage, or a spouse away at war, is a
+  **story driver**: temptation, a secret romance (A14 §4.9).
+- **The prostitute job** (§4.4) gets its customers from this need.
+- **The hidden desire** (A14 §4.2.3) is a **different thing**: it is **who** he is drawn to. The Horny need is
+  **how much** he wants sex now.
+
+**The player:** a player who **said no to sexual content** at creation (§4.1) does not have this need. For AI and
+rule characters, the need still runs in the rules, but the player sees only its **results** (a rumour of an
+affair), never a scene. *(proposal: question 12)*
+
 ### 4.6 The AI part
 - The AI decides the **general's answer** (an important decision, AI_CHARACTERS.md §4), from his profile, his
   feelings and the offer. The rules check it.
@@ -255,9 +366,10 @@ also set it by hand (A14 §4.1).
 ## 6. Recommendation (proposal)
 - An **18+** game; intimate scenes **written by the AI** at the agreed level (§3.1, the IMPORTANT box); **every character in
   sexual actions 18 or over**, and the player chooses at creation (§4.1).
-- **Actions:** `seduce`, `fondle`, `make_love`, `lie_with`, and bargains through `request` / `trade`; **always with
+- **Actions:** `seduce`, `fondle`, `make_love`, and bargains through `request` / `trade`; **always with
   consent**; sexual violence **never** a player action and **never shown** (§4.2.1).
 - **Lustful / Chaste** as a personality pair, separate from Amorous / Devoted.
+- A fifth daily need, **Horny** (the owner's decision, §4.5.1), with the action `relieve_self`; adults only.
 - **Prostitute** as a job in the shady trades (or trade), once the law and faith are decided.
 - **The general's bargain** as a possible path that the rules allow, not a scripted scene: looks, his attraction
   (maybe his hidden desire), reaching him, his traits, and a promise he may keep or break.
@@ -266,8 +378,8 @@ also set it by hand (A14 §4.1).
 1. ~~How much is shown~~: **text only, a few frank words** (owner, 2026-12-11). How to write them: question 10.
 2. ~~Age~~: **sexual content only for characters 18 and over**; the player is asked at creation (owner,
    2026-12-11). Required addition: the rule covers **all** characters, not only the player (§3.1).
-3. ~~The actions~~: yes, plus **`make_love`** and **`fondle`** (owner). Check: `make_love` = with love, `lie_with`
-   = without love (proposal)?
+3. ~~The actions~~: yes, plus **`make_love`** and **`fondle`** (owner). **No `lie_with`**: `make_love` is the one
+   action for sex, with or without love (owner, 2026-12-11).
 4. ~~Sexual violence~~: the story needs it, but it is **never described**: only a short report in words
    (*"Mira told Aldric that she had been raped by the soldier with one eye."*). Never a player action; adults
    only; consequences played (owner, 2026-12-11, §4.2.1).
@@ -282,6 +394,17 @@ also set it by hand (A14 §4.1).
 10. ~~How to write the scenes~~: **Claude writes them**, at the level in the IMPORTANT box in §3.1 (manner,
     feelings, reactions; no anatomy, no step-by-step detail) (owner, 2026-12-11). **Add it to the AI prompt when
     we build the game.**
+11. **Joy from `make_love`** (§4.2.2, the owner's rule, 2026-12-11): use the **Joyful emotion** (J1) plus a small
+    Stress drop (J3)? The amounts by situation (with love +2 levels, desire only +1, a bargain: no joy)?
+12. **The Horny need** (§4.5.1, the owner's decision, 2026-12-11: a fifth daily need; young, male and Lustful
+    need it more). Check the details: the name (**Horny** or **Lust**), the levels (Wanting / Horny / Burning);
+    +1 an hour with the factors for age, sex, Lustful / Chaste and a personal factor; at Burning **not forced**
+    but risky choices, **never violence**; the new action **`relieve_self`** (masturbation, never shown); the
+    faith calls it a sin; a player who said no to sexual content does not have the need?
+    **Keep it small** (the owner's rule, 2026-12-11): an ordinary young man about **once every 2 days**; Lustful
+    ×1.5 (not ×2); the lowest-priority need (skip 90% / 60% when busy); mostly at night; spouse and
+    `relieve_self` handled quietly in the rules; at most one sex-driven plan a game week; Burning risky choices
+    about 5% a day. Right?
 
 ## 8. The owner's decision
 *(to be filled in when Final)*

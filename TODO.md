@@ -38,6 +38,15 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     intents for everyone, several, reasonable, middle term): check the details (how many intents, 3–20 days,
     milestones, losing or gaining Ambitious, progress pays out in parts; the player's life goal?)
   - [x] Q12 the Stress details: **moved to A13** (see the stress system below)
+  - [ ] Q14 Tiredness from actions (§4.5, the owner's rule 2026-12-11: each action raises the exhaust degree, by
+    how hard it is): check the amounts per action and the trait changes; one number (Tiredness = stamina) or
+    two (a short-term stamina plus Tiredness)?
+  - [ ] Q15 how long actions take (§4.6, the owner's rule 2026-12-11: each action takes time, by the action):
+    check the lengths; can long actions be interrupted and keep part of the result; Quick / Tired / Exhausted
+    change the speed?
+  - [x] **Solved** (2026-12-11) Q16 a Joy degree? **No**; instead a **fourth need, Fun** (owner)
+  - [ ] Q16b Fun details (§4.7): Boredom 0–100 (Restless / Bored / Fed up), how fast it rises, the fun actions
+    (new: `gamble`, `dance`, `play`), traits; Fed up = risky choices, not forced; still want R3 (Q3)?
 - **The owner's idea:**
   - Each character has a **desire degree**, a measure of how satisfied they are.
   - It goes **up** when the character does something related to what they desire, for example:
@@ -146,8 +155,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-11) Q1: text only, a few frank words (no pictures)
   - [x] **Solved** (2026-12-11) Q2: sexual content only for characters 18+; the player is asked at creation
     (the rule covers all characters)
-  - [x] **Solved** (2026-12-11) Q3: the actions, plus `make_love` and `fondle` (check: make_love = with love,
-    lie_with = without?)
+  - [x] **Solved** (2026-12-11) Q3: the actions, plus `make_love` and `fondle`; **no `lie_with`**: `make_love`
+    is the one action for sex, with or without love
   - [x] **Solved** (2026-12-11) Q4 sexual violence: needed by the story, but never described: only a short report
     in words; never a player action; adults only; consequences played
   - [x] **Solved** (2026-12-11) Q5: Lustful / Chaste OK
@@ -161,6 +170,13 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-11) Q9: effects accepted
   - [x] **Solved** (2026-12-11) Q10: Claude writes the scenes: the manner, feelings and reactions; no anatomy,
     no step-by-step detail
+  - [ ] Q11 joy from `make_love` (§4.2.2, the owner's rule 2026-12-11): the Joyful emotion plus a small Stress
+    drop? The amounts by situation?
+  - [ ] Q12 the **Horny** need (§4.5.1, the owner's decision 2026-12-11: a fifth daily need; young, male and
+    Lustful need it more): the name (Horny or Lust), levels, how fast it rises, the new action `relieve_self`
+    (masturbation, never shown), the faith calls it a sin, off for a player who said no to sexual content?
+    **Keep it small** (owner, 2026-12-11): an ordinary young man about once every 2 days; check the lower
+    speeds, the skip chances, and fewer sex-related events
 - [ ] **⚠ IMPORTANT, when we build the game:** add the intimacy writing rule to the **AI prompt** (the box in
   [A15 §3.1](analysis/A15-intimacy.md))
 
