@@ -27,7 +27,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     intents** by a **high chance** (Normal 80%, Content 85%, Diligent 95%, Lazy 50%, Ambitious / Greedy 0%); a
     good work day is a step of **+4** × strength; the next work intent by a daily chance (40%, Diligent 60%,
     Lazy 25%); ~35 of 50 pursue intents (A12 §3.5.3)
-  - [ ] Q3b the rest of fading: the fun bonus (up to +10), recovery (+1 a day back up), a **new-intent bonus**
+  - [ ] Q3b the rest of fading: the fun bonus (up to +10), recovery (+1 a day back up; **advised** 2026-12-12
+    after the bad-circle test, A12 §3.5.4: without recovery a big failure leaves people stuck low; the resting
+    value is still needed: without it ~1 in 3 reach Breaking by day 60), the sizes of "worse at work" from Stress
+    (A13 §4.4; the test used good work days 75% / 65% / 50% / 35%), a **new-intent bonus**
     (owner's idea: a new plan is exciting; +10 to +20 × strength?), rename the band 25–49, the trait table
     (Lazy slower: owner; ×0.6?)
   - [x] **Solved** (2026-12-10) Q4: bands, risky choices, coping actions accepted (Stress: now in A13)

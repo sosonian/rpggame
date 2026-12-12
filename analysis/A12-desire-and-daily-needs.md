@@ -309,6 +309,66 @@ work is not enough for them, so they drive the story.
 **Still open** (question 3): the fun bonus, recovery, the new-intent bonus, the name of the band 25–49, and the
 trait table for fading.
 
+#### 3.5.4 Do we still need the resting value? The bad circle (the owner asked, 2026-12-12)
+**The owner's question:** with work intents (§3.5.3), do we still need the resting value? And how fragile is a
+balance without it: how many bad days push a character into a **bad circle**, and how many people fall in?
+
+**Why work intents alone are not enough:** +4 is paid only on good work days (about 3 of 4, one rest day a week),
+× strength (65% on average), so a worker really gains about **+1.7 a day** against fading of **−3 a day**. The
+step that balances fading **without** a resting value is about **+9** (+7 is a little too low).
+
+**How many bad days to fall.** A **bad day** = a day with no gain (a rest day, a bad work day, a day between
+intents). From Satisfaction 50, bad days in a row to fall below 25:
+
+| Who | Fading a day | Without a resting value | With a resting value |
+|---|---|---|---|
+| Ambitious | −4.5 | 6 days | rests at 20: already low (by design) |
+| Greedy | −3.9 | 7 days | stops at 25 |
+| Diligent | −3.6 | 7 days | **never** (stops at 30) |
+| Normal | −3 | 9 days | **never** (stops at 30) |
+| Lazy | −1.8 | 14 days | **never** (stops at 35) |
+| Content | −1.5 | 17 days | **never** (stops at 40) |
+
+With a resting value, bad days alone never push an ordinary person into trouble; only a **big hit** does (a
+failed intent, about −15 to −35, or a setback).
+
+**The bad circle:** below 25, Stress rises each day (A13 §4.1); Stress makes him worse at work (A13 §4.4:
+Strained = "a little worse at work") → fewer good work days → fewer gains; low Satisfaction also means riskier
+plans (§3.6), which fail more → he sinks further. A13 gives no sizes, so the test assumed (proposal):
+
+| Stress level | Good work days | Other |
+|---|---|---|
+| none | 75% | plan failures 5% a day |
+| Strained (40+) | 65% | Frustrated: plan failures 7.5% a day; Desperate: 10% |
+| Stressed (60+) | 50% | |
+| Breaking (80+) | 35% | a 30% chance a day to miss work (breakdown) |
+
+**How many fall in** (a throwaway script, 200 runs × 50 rule-run characters, the rules of §3.5.3, Stress by A13):
+ordinary people only (Normal, Content, Lazy, Diligent: about 42 of 50), **stuck below 25 for 7+ days**:
+
+| Rule | Day 30 | Day 60 | Reached Breaking (all 50), by day 60 |
+|---|---|---|---|
+| Resting value, +4 (**decided**) | 4 | 9 | 2 |
+| Resting value, +4, **plus recovery** | 3 | 5 | 0.4 |
+| No resting value, +7 | 8 | 14 | 17 |
+| No resting value, +9 (balanced) | 9 | 14 | 16 |
+
+(Ambitious people are below 25 in every version: their resting value is 20 by design. Greedy people sit at the
+edge: 35–100% stuck, by version.)
+
+**What this shows:**
+1. **Without a resting value, nothing stops the fall.** About **60%** of falls come from ordinary bad days, not a
+   big hit. Once in the circle, people rarely get out. By day 60 about **1 in 3** of all people reach Breaking.
+2. **"Balanced" (+9) does not help.** The average stays at 50, but each person goes up and down by luck; with no
+   floor, the unlucky ones drift down and the circle catches them.
+3. **The decided design has a weak point too:** with a resting value but **no recovery**, a big failure leaves a
+   person stuck low (about **80%** of falls come from a big hit), because nothing brings him back up. By day 60
+   about 9 ordinary people. **Recovery** (+1 a day back up to the resting value, question 3b) cuts this about in
+   half.
+
+**Advice (2026-12-12):** keep the resting value (decided) **and add recovery**. Not decided yet: the owner will
+continue later.
+
 ### 3.6 Low satisfaction: unreasonable behaviour and Stress
 **When Frustrated or Desperate, the character's choices change** (accepted by the owner, 2026-12-10):
 - **Re-plans sooner.** For AI characters, falling into a lower band is an **AI trigger** (AI_CHARACTERS.md §5.4):
@@ -982,6 +1042,8 @@ Every moment, the rules pick the character's next action in this order (proposal
    **Decided (owner, 2026-12-12): R2**, plus **work intents** for ordinary people (§3.5.3): a high chance to have
    one (Normal 80%, Content 85%, Diligent 95%, Lazy 50%, Ambitious / Greedy 0%); a good work day is a step of
    **+4** × strength; the next work intent by a daily chance (40%, Diligent 60%, Lazy 25%).
+   **The owner asked (2026-12-12):** do we still need the resting value? The bad-circle test (§3.5.4): yes;
+   without it about 1 in 3 reach Breaking by day 60. **Advice: add recovery** (+1 a day back up), not decided.
    **Still open:** a **new-intent bonus** (the owner's idea, 2026-12-12: a new plan is exciting; proposal +10 to
    +20 × strength)?
    **Advice (2026-12-12): R2.** R3 goes against the owner's rule in §1 (needs do not create Satisfaction).
