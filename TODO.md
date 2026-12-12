@@ -305,7 +305,14 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   ago"); when he learns that a price changed, his **mood** changes, by how much it matters to him
 - [ ] Answer A18's questions (§12):
   - [ ] Q1 two prices: the **true price** (the world) and the **known price** (his memory)?
-  - [ ] Q2 how prices move: supply, demand, story, the seller's traits; at most 25% a day except big events?
+  - [x] **Solved** (2026-12-13) part of Q2: **no fixed base value**; an **initial value per chapter**; the reference
+    price is **announced** by an administrative officer or a guild; Chapter 1 has neither and uses the price
+    announced by the guilds of the provincial capital ("Weldly" is only an example name, not formal) (owner,
+    A18 §4.1)
+  - [ ] Q2 the rest: the seller's price = the announced price × supply, demand, local story, distance, his traits;
+    at most 25% a day except big events?
+  - [ ] Q2a the announcement: every 7 days plus after big events; reaches the town as news on market day; in
+    Chapter 1 changed only by the story?
   - [ ] Q3 the **price note**: one per item per seller; only for things he buys often or wants; base value if none?
   - [ ] Q4 the **bite**: price change × the item's share of his daily cost, plus his money situation; the levels?
   - [ ] Q5 which emotion: Angry (blames the seller), Afraid (nobody to blame), Joyful (a price falls)?

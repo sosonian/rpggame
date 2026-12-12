@@ -53,17 +53,42 @@ merchant who cheats a stranger, a rumour that makes the whole town rush to buy g
 traits: what one character believes about the world is **perception**, not the truth (CLAUDE.md words, EVENTS.md §8).
 
 ## 4. The true price: how prices move (proposal)
+### 4.1 No fixed base value: the announced price (the owner's rule, 2026-12-13)
+**The owner's rule:**
+- There is **no fixed base value** for an item. Instead, **every chapter has an initial value** for each item type
+  (set in the chapter's data).
+- During play, the **reference price** (the "dynamic base value") is **calculated and announced** by people whose job
+  this is: an **administrative officer** (a job), or a **guild** for each kind of trade (the cotton guild, the
+  bakers' guild, …). *(Note: the English spelling is **guild**.)*
+- **Chapter 1 is a small town:** it has **no such officer and no guild**. The town uses the price announced in the
+  **provincial capital** (called **Weldly** here; this is **only an example name, not a formal name**: the real
+  name is not chosen yet). The game describes it like this: *"Based on the price announced by the cotton guild
+  of Weldly, the capital of our province, 1 pound of cotton is …"*
+
+**How it works (proposal):**
+
+| Part | Rule (proposal) |
+|---|---|
+| **Start of a chapter** | The announced price of each item = the chapter's **initial value** |
+| **Who announces** | Chapter 1: the guilds and officers of **Weldly** (off the map; not simulated characters). Later chapters (a city): a real **officer** or **guild master** in town, a job (A10) that a character, even the player, can hold |
+| **How often** | A new announcement every **7 days** (proposal), plus a special one after a big story event (the invasion) |
+| **How it changes** | Chapter 1: set by the **story** (the chapter's data and events: *"the enemy is on the border: Weldly's iron price +40%"*), because Weldly is not simulated. Later chapters: the officer's or guild's rule, from what was sold in town and the story (proposal; to design later) |
+| **How it reaches the town** | As **news**: a merchant, a messenger or the lord's crier brings it, usually on **market day**; it is posted at the market. People who hear it store it as a price note "told, fairly sure" (§5). So news from Weldly arrives **late**, and not everyone hears it |
+| **Stories (later chapters)** | A corrupt officer or a greedy guild can **set a false price** for their own profit; a guild can forbid outsiders to sell; this is a lever for the player's rise to power |
+
+### 4.2 The price a seller asks
 Every **seller** (a shop, a stall, a merchant, a craftsman who sells his own work) keeps a price for each item type he
 sells. Once a game day (at night, together with memory fading, MEMORIES.md decision 12):
 
-**Price today = base value × supply × demand × story × the seller's own factor**
+**Price today = the announced price × supply × demand × story × the seller's own factor**
 
 | Factor | Rule (proposal) | Range |
 |---|---|---|
-| **Base value** | From the item data file (ITEMS.md §9) | — |
+| **The announced price** | The **latest announcement the seller knows** (§4.1). A seller who has not heard the new announcement still uses the old one | — |
 | **Supply** | His stock compared with his normal stock: (normal ÷ stock)^0.5. Little stock → higher price | ×0.6 to ×2.5 |
 | **Demand** | How much he sold yesterday compared with a normal day: (sold ÷ normal)^0.3 | ×0.8 to ×1.5 |
-| **Story** | Modifiers from events, as in ITEMS.md §6 (rumours of invasion: weapons ×1.5; siege: food ×2–3) | set by events |
+| **Story (local)** | Local events that the announcement does not cover yet, as in ITEMS.md §6 (a siege of this town: food ×2–3; the road to Weldly closed) | set by events |
+| **Distance** | Goods made far away cost more here (carrying, risk); goods made here cost a little less than in Weldly (proposal) | ×0.9 to ×1.3 |
 | **The seller's factor** | His traits: Greedy ×1.15, Generous ×0.95, Thrifty ×1.05; and his **own cost** (what he paid for materials, by his own known prices) as a floor | — |
 
 - **A price moves at most 25% a day**, unless a big story event says otherwise (a siege, the enemy at the gate).
@@ -72,8 +97,8 @@ sells. Once a game day (at night, together with memory fading, MEMORIES.md decis
   bad harvest raises flour, then bread, and the whole town feels it through rules alone (ITEMS.md §5 production chains).
 - **Prices in coins:** stored in **bronze** (the smallest coin, ITEMS.md §3.8). Shown as gold / silver / bronze.
   Very cheap things are sold in bundles: *"2 loaves for 1 bronze"*.
-- **Market day** (MAP.md): more sellers and more buyers, so prices are closer to the base value, and outside goods
-  appear (proposal).
+- **Market day** (MAP.md): more sellers and more buyers, so prices are closer to the announced price; outside goods and
+  **the news from Weldly** arrive (proposal).
 
 ## 5. The known price: the price note (the owner's idea)
 When a character **learns** a price, he stores a **price note** in his memory storage (MEMORIES.md decision 9). This
@@ -105,8 +130,9 @@ is the owner's example made into a memory:
   or two (MEMORIES.md §3).
 - **Price notes are ordinary memories:** they fade over days to weeks. An old note becomes **"fairly sure"**, then
   **"unsure"**. Good Memory keeps them longer; Forgetful loses them faster (MEMORIES.md decision 5).
-- **The usual price:** if he has **no note** (or it has faded), he uses what everyone roughly knows: the **base
-  value**, "unsure". A newcomer to town has only usual prices, so he is easy to cheat (§8.3).
+- **The usual price:** if he has **no note** (or it has faded), he uses **the announced price he last heard** (§4.1),
+  "unsure"; if he never heard one, the chapter's initial value. A newcomer to town knows only the announced price, not
+  the local one, so he is easier to cheat (§8.3).
 
 ### 5.3 Which price he uses to plan
 For his **daily cost** (A17 §5.3) he uses the **cheapest seller he knows**, by his newest notes. If two notes disagree,
@@ -267,13 +293,20 @@ One roll, not a long talk, for rule-run characters:
 3. Accept the **bite** rule for the mood effect, with Angry / Afraid / Joyful by who is to blame (§6).
 4. Accept the **`trade` deal by rules**, with one haggling roll (§7).
 5. When this report is Final, move the agreed parts into **ITEMS.md** (§4.1, §6, §7.3, §9) and **MEMORIES.md**
-   (price notes as knowledge).
+   (price notes as knowledge). Also: **the provincial capital** is a new place for STORY.md / MAP.md (its name is not chosen; "Weldly" is only
+   an example),
+   and the **administrative officer** and **guild master** are new jobs for A10.
 
 ## 12. Questions for the owner
 1. **Two prices** (true and known, §3): accept?
-2. **How prices move** (§4): supply, demand, story, the seller's traits; at most 25% a day except big events?
+2. **How prices move** (§4.2): the announced price × supply, demand, local story, distance, the seller's traits; at
+   most 25% a day except big events?
+   **Partly decided 2026-12-13:** no fixed base value; an **initial value per chapter**; the reference price is
+   **announced** by an officer or a guild; in Chapter 1, by the guilds of **Weldly** (§4.1). Still open: 2a.
+2a. **The announcement** (§4.1): every 7 days plus after big events? It reaches the town as news on market day?
+   In Chapter 1 it changes only by the story (Weldly is not simulated)?
 3. **The price note** (§5): one per item per seller, the newest replaces the old; only for things he buys often or
-   wants; the base value when he has no note?
+   wants; the last announced price when he has no note?
 4. **The bite** (§6.1): the change × the item's share of his costs, plus his money situation. The levels?
 5. **Which emotion** (§6.2): Angry if he blames the seller, Afraid if nobody is to blame, Joyful when a price falls?
 6. **Traits** (§6.3): Greedy and Thrifty ×1.5, Improvident less worry, Paranoid blames more?
@@ -284,7 +317,12 @@ One roll, not a long talk, for rule-run characters:
 10. **Coins** (ITEMS.md §3.8): prices stored in bronze; 1 gold = 10 silver = 100 bronze?
 
 ## 13. The owner's decision
-*(Not decided yet.)*
+**Decided so far (the report stays a Draft until the rest is decided):**
+- **2026-12-13:** **no fixed base value.** Every chapter has an **initial value** for each item. The dynamic reference
+  price is calculated and announced by an **administrative officer** (a job) or a **guild** for each kind of trade.
+  **Chapter 1** (a small town) has neither; it uses the price **announced in Weldly, the capital of the province**:
+  *"Based on the price announced by the cotton guild of Weldly, the capital of our province, 1 pound of cotton is …"*
+  (owner). **"Weldly" is only an example name, not a formal name** (owner, 2026-12-13). When Final, ITEMS.md §4.1 ("base value") must change to match.
 
 ## 14. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
