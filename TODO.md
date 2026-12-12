@@ -1,6 +1,6 @@
 # To-do: questions not decided yet
 
-The owner's list of open questions from the analysis reports. Updated: **2026-12-12**.
+The owner's list of open questions from the analysis reports. Updated: **2026-12-13**.
 
 - `[ ]` = still open. `[x] **Solved**` = decided (with the date and the answer).
 - When a question is decided, it is marked here **and** recorded in its report.
@@ -33,6 +33,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     (A13 §4.4; the test used good work days 75% / 65% / 50% / 35%), a **new-intent bonus**
     (owner's idea: a new plan is exciting; +10 to +20 × strength?), rename the band 25–49, the trait table
     (Lazy slower: owner; ×0.6?)
+    **60-day test of the current rules (2026-12-13): [A16](analysis/A16-satisfaction-60-days.md)** (with a chart
+    page). ~40 of 50 pursue intents; 6.5 intents each, 61% achieved, 26% failed. **63% of Ambitious people reach
+    Breaking**; Content people very happy (avg 62); recovery halves breakdowns. **Version B, no resting value**
+    (2026-12-13): half the town Desperate by day 60, 24 of 50 reach Breaking. Answer A16's questions (§8)
   - [x] **Solved** (2026-12-10) Q4: bands, risky choices, coping actions accepted (Stress: now in A13)
   - [ ] Q5 a new aim below 40: a chance that grows each day without an aim (owner); +10% a day, Lazy +5%,
     Diligent +15%? Only intents are replaced; the life goal stays (§3.9)
@@ -83,6 +87,19 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     The chance of success: gap ratio → base chance, obstacles, perception, trait bias (A12 §3.7.1)
   - [x] **Solved** (2026-12-12) rule-run characters make intents **without AI**; **a rare AI call** writes a life
     goal at a turning point, a few times a chapter (owner)
+- [ ] **Daily life without a routine** (owner, 2026-12-13): work, eat, sleep, rest and fun come from intents and
+  needs, not from a timetable. **Test: [A17](analysis/A17-life-without-routine.md)** (with a chart page). People
+  with a work intent still work 26 of 30 days, about 7 hours, all starting at dawn; people without one work
+  1.6 hours a day, only for money. Answer A17's questions (§7): drop the habit timetable (A12 §4.4)? tie the work
+  intent to having a job? personal wake times, morning hunger, a night pull to sleep, a holy day as a rest day?
+  - [x] **Solved** (2026-12-13) why no-habit people work little: only money for food pulls them, and it stops at
+    2 days of food money (the beggar / day-labourer model, A17 §5.1). **Owner's rule:** normal people think about
+    **5 days** of necessities (food, money, tools, materials); **"Save for a rainy day"** makes it bigger,
+    **Improvident** smaller (keeps the beggar type) (A17 §5.2)
+  - [x] **Solved** (2026-12-13) A17 Q8: margins **Improvident 1 / Normal 5 / Thrifty 10 days**; trait chances
+    10% each; the name **Thrifty** (owner)
+  - [x] **Solved** (2026-12-13) A17 Q9: tools, materials, family, rent, taxes count as daily costs; ITEMS.md balances
+    them so normal people must work 6–8 hours; calculated **only by rules, no AI** (A17 §5.3) (owner)
 - **The owner's idea:**
   - Each character has a **desire degree**, a measure of how satisfied they are.
   - It goes **up** when the character does something related to what they desire, for example:
@@ -281,6 +298,22 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - morale, and the A09 outcome spill (for example, being maimed in battle);
   - battle effects grouped for AI spill ([A11 §4.4](analysis/A11-ai-spill-cost.md));
   - the A10 Soldiering and Command fields.
+
+### 5. Trade and prices (owner, 2026-12-13)
+- [x] **Solved** (2026-12-13): report opened: [A18](analysis/A18-trade-and-prices.md) (Draft). **The owner's idea:**
+  a character knows a price from his **memory** of his last deal ("2 loaves from the baker for 1 bronze, 3 days
+  ago"); when he learns that a price changed, his **mood** changes, by how much it matters to him
+- [ ] Answer A18's questions (§12):
+  - [ ] Q1 two prices: the **true price** (the world) and the **known price** (his memory)?
+  - [ ] Q2 how prices move: supply, demand, story, the seller's traits; at most 25% a day except big events?
+  - [ ] Q3 the **price note**: one per item per seller; only for things he buys often or wants; base value if none?
+  - [ ] Q4 the **bite**: price change × the item's share of his daily cost, plus his money situation; the levels?
+  - [ ] Q5 which emotion: Angry (blames the seller), Afraid (nobody to blame), Joyful (a price falls)?
+  - [ ] Q6 traits: Greedy / Thrifty ×1.5, Improvident less worry, Paranoid blames more?
+  - [ ] Q7 a **market panic** by rules (rumour → fear → hoarding → higher prices)? With a limit?
+  - [ ] Q8 the deal: tolerance 10% (Greedy / Thrifty 5%, Improvident / Generous 20%); one haggling roll?
+  - [ ] Q9 credit, debt and cheating: in the Chapter 1 demo, or later?
+  - [ ] Q10 coins: prices stored in bronze; 1 gold = 10 silver = 100 bronze?
 
 ---
 

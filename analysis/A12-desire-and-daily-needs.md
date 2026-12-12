@@ -843,6 +843,11 @@ The prototype uses fixed timetables. Proposal: keep them as **habits**, not orde
 - A plan action or a level-3 need **overrides** the habit.
 - So a calm day looks the same as today's timetable, but a busy or desperate day breaks it.
 
+**Test with no timetable at all (2026-12-13): [A17](A17-life-without-routine.md).** The owner's idea is that daily
+life comes from needs and intents, not from a timetable. In the test, people with a work intent still worked on 26 of
+30 days; people without one hardly worked. A17 lists the gaps (everyone starts at dawn, no breakfast, naps, idle
+evenings) and asks whether to drop this habit timetable.
+
 ### 4.5 Tiredness from actions (the owner's rule, 2026-12-11; amounts are a proposal)
 **The owner's rule:** doing an action **raises the Tiredness degree** (the "exhaust degree"), and **how much
 depends on the action**.
@@ -1046,6 +1051,8 @@ Every moment, the rules pick the character's next action in this order (proposal
    without it about 1 in 3 reach Breaking by day 60. **Advice: add recovery** (+1 a day back up), not decided.
    **Still open:** a **new-intent bonus** (the owner's idea, 2026-12-12: a new plan is exciting; proposal +10 to
    +20 × strength)?
+   **60-day test of the current rules (2026-12-13):** [A16](A16-satisfaction-60-days.md): 63% of Ambitious people
+   reach Breaking; recovery halves breakdowns. Without a resting value (version B): 24 of 50 reach Breaking by day 60.
    **Advice (2026-12-12): R2.** R3 goes against the owner's rule in §1 (needs do not create Satisfaction).
    **The owner's idea (2026-12-12):** Fun adds to Satisfaction and fades with it. Proposal: **R2 + the fun bonus**
    (up to +10, from Boredom; the new-aim rule ignores it) **+ recovery** (+1 a day back up to the resting value).
