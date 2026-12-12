@@ -1,6 +1,6 @@
 # To-do: questions not decided yet
 
-The owner's list of open questions from the analysis reports. Updated: **2026-12-10**.
+The owner's list of open questions from the analysis reports. Updated: **2026-12-12**.
 
 - `[ ]` = still open. `[x] **Solved**` = decided (with the date and the answer).
 - When a question is decided, it is marked here **and** recorded in its report.
@@ -23,11 +23,13 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 - [ ] Answer A12's questions (§8):
   - [x] **Solved** (2026-12-10) Q1: D3, one number with reasons. (The name: "Satisfaction" for now.)
   - [x] **Solved** (2026-12-10) Q2: what raises and lowers it: yes
-  - [ ] Q3 fading: −3 a day; to 0 (R1), to a resting value (R2), or to 0 plus small daily joys (R3)? (explained
-    in A12 §3.5.1); the trait table (Lazy slower: owner; ×0.6?)
-    Advice (2026-12-12): **R2**; R3 goes against the new rule (needs do not create Satisfaction)
-    Owner's idea (2026-12-12): Fun adds to Satisfaction and fades with it. Proposal: R2 + fun bonus (up to +10)
-    + recovery; simulation: ~35 of 50 pursue intents (A12 §3.5.2). Rename the band 25–49?
+  - [x] **Solved** (2026-12-12) Q3a fading: **R2, a resting value** (owner). Ordinary people have **work
+    intents** by a **high chance** (Normal 80%, Content 85%, Diligent 95%, Lazy 50%, Ambitious / Greedy 0%); a
+    good work day is a step of **+4** × strength; the next work intent by a daily chance (40%, Diligent 60%,
+    Lazy 25%); ~35 of 50 pursue intents (A12 §3.5.3)
+  - [ ] Q3b the rest of fading: the fun bonus (up to +10), recovery (+1 a day back up), a **new-intent bonus**
+    (owner's idea: a new plan is exciting; +10 to +20 × strength?), rename the band 25–49, the trait table
+    (Lazy slower: owner; ×0.6?)
   - [x] **Solved** (2026-12-10) Q4: bands, risky choices, coping actions accepted (Stress: now in A13)
   - [ ] Q5 a new aim below 40: a chance that grows each day without an aim (owner); +10% a day, Lazy +5%,
     Diligent +15%? Only intents are replaced; the life goal stays (§3.9)

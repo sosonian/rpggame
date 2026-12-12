@@ -1,7 +1,7 @@
 # A12 — Desire (satisfaction) and daily needs: what moves a character
 
 > **Status:** Draft
-> **Date:** 2026-12-10
+> **Date:** 2026-12-10 (updated 2026-12-12)
 > **Asked by the owner:** "Let's do the desired system first. I want this system to become the main power that
 > moves a character in the long term. And there is another system to drive them to do regular life, like eat,
 > drink, sleep (a character has the chance to skip eat, drink, sleep, but it would lower some degrees (or one
@@ -76,6 +76,7 @@ What should each one look like, and how do they work together?
 | A **goal** of a plan done (A08) | **+ worth × 3** (worth 1–5 → +3 to +15) | Aldric gets the captain's praise (worth 3 → +9) |
 | An **intent achieved** | **+30 to +50** (by intent strength) | Aldric is promoted to Captain → +45 |
 | Something good that fits a desire, by luck | +2 to +10 | A rival for the same post leaves town |
+| A **good work day**, as a step of a **work intent** (§3.5.3, owner, 2026-12-12) | **+4** (Lazy ×0.6, Diligent ×1.3) | Hedda bakes a good batch for the inn's order |
 
 The change is scaled by the **intent's strength** (strength 100 = full change; strength 40 = 40%).
 
@@ -251,6 +252,63 @@ time** after an aim (§3.7): enjoying it, drifting, waiting for a new aim.
 6. **Frustrated people who remain** are mostly **Ambitious** (resting value 20) and **Greedy** (25), as designed
    (§3.5.1): they can't sit still.
 
+#### 3.5.3 Work intents for ordinary people (the owner's decision, 2026-12-12)
+**The owner's question:** "Content people make only possible intents, so most people will not sink to a low
+level. Do we still need the resting value?"
+
+**What the tests showed** (throwaway scripts, 300–400 runs of 30 game days, 50 rule-run characters):
+
+| Rule | Desperate (0–9) on day 30 | Frustrated (10–24) | Pursuing an intent |
+|---|---|---|---|
+| Fade to 0 (R1), with possible intents for Content | **37 of 50** | 7 | ~31 |
+| Resting value (R2) | **1** | 8 | ~29 |
+
+1. **Fading does not stop while a character pursues an intent.** Progress pays about +1 to +2 a day; fading takes
+   −3 a day. So even with possible intents, fading to 0 leaves most people Desperate by the end of Chapter 1.
+2. **A bonus when a new intent starts** (the owner's idea: a new plan is an exciting moment) helps, but not alone:
+   with a +30 bonus and fading to 0, still 20 of 50 end Desperate. (Not decided; see question 3.)
+3. **Gains from work** keep people up. But if work pays more than fading, people climb above 40 and **never start
+   a new aim** (a new aim comes only below 40): at +4 a work day as a plain gain, 31 of 50 were Satisfied and
+   **none** of them had an intent on day 30. Happy, but no stories.
+
+**The owner's design (2026-12-12):** ordinary people **still have intents**, and their **daily work is part of a
+possible intent** (e.g. "finish the mill's big order", "save money for a new roof"). Each good work day is a
+**step** of that intent, so a little progress in work encourages them to keep going. Not "always": **a high
+chance**, so there is some variety (a Lazy son, a man between jobs).
+
+**The rules** (proposed and accepted by the owner, 2026-12-12):
+- **The resting value (R2) stays** as the floor (§3.5.1).
+- **Who keeps a work intent** (a habit set once, at creation):
+
+| Who | Chance to have the work-intent habit |
+|---|---|
+| Normal | 80% |
+| Content | 85% |
+| Diligent | 95% |
+| Lazy | 50% |
+| Ambitious, Greedy | 0%: they use the normal rules (§3.7), with bigger intents |
+
+  Characters **without** the habit use the normal new-aim rule (§3.7: below 40, a growing chance).
+- **A work intent is a possible intent** (it succeeds most of the time; cf. the Content rule, §3.7.1).
+- **A step = +4 for a good work day** (about 3 of 4 work days are good), × the intent's strength; Lazy ×0.6,
+  Diligent ×1.3. Bad work days give nothing; plan failures and setbacks still count (§3.4).
+- **The next work intent:** after one ends (achieved or failed), a **chance each day** to start the next:
+  **40%** (Diligent 60%, Lazy 25%). Most start again within 1–3 days; some take a week. The 40-rule (§3.7) does
+  **not** apply to work intents.
+
+**The result** (300 runs, step +4):
+
+| | Below 25 | Restless (25–49) | Satisfied or better | Pursuing intents |
+|---|---|---|---|---|
+| Work intents "always" | 7 | 37 | 6 | 38 |
+| **Work intents by a high chance** (decided) | **7** | **38** | **4** | **35** |
+
+About **35 of 50** pursue intents at any time. The people below 25 are mostly **Ambitious and Greedy**, as designed:
+work is not enough for them, so they drive the story.
+
+**Still open** (question 3): the fun bonus, recovery, the new-intent bonus, the name of the band 25–49, and the
+trait table for fading.
+
 ### 3.6 Low satisfaction: unreasonable behaviour and Stress
 **When Frustrated or Desperate, the character's choices change** (accepted by the owner, 2026-12-10):
 - **Re-plans sooner.** For AI characters, falling into a lower band is an **AI trigger** (AI_CHARACTERS.md §5.4):
@@ -296,6 +354,9 @@ only his job, his meals and his habits (§4.4).
 **This changes AI_CHARACTERS.md §5.1** ("Achieved: a new ambition grows from it" **at once**). With the owner's
 rule, there is first a **quiet time of enjoying it**, and the new aim comes only when satisfaction falls. It feels
 more human: after the promotion, Aldric celebrates for a while before he wants more.
+
+**Work intents** (§3.5.3, owner, 2026-12-12) follow their own rule: the next one comes by a daily chance
+(40%; Diligent 60%, Lazy 25%), not only below 40.
 
 **What about the life goal?** Only **intents** are removed and replaced this way. The **life goal** stays: it is
 **hard to remove or change**, even after many failures (the owner, 2026-12-12). How it can end: §3.9.4.
@@ -900,7 +961,9 @@ Every moment, the rules pick the character's next action in this order (proposal
 ## 7. Recommendation (proposal)
 - **The rule (owner, 2026-12-12, §1):** desire drives long-term aims; daily needs only compete for time and never
   create Satisfaction.
-- **Desire:** **D3**, one Satisfaction number (0–100) with reasons; fades −3 a day **to a resting value (R2)**, speed changed by traits; low
+- **Desire:** **D3**, one Satisfaction number (0–100) with reasons; fades −3 a day **to a resting value (R2)**
+  (decided, 2026-12-12), speed changed by traits; ordinary people have **work intents** by a high chance, a good
+  work day = a step of +4 (decided, 2026-12-12, §3.5.3); low
   bands bring riskier choices, coping actions and raise the **Stress degree** (the owner's design, [A13](A13-stress-system.md)); an achieved aim
   gives a big gain and is removed; below 40 with no aim, a **daily chance that grows** → a new aim. Life goals
   of three kinds: **dream, ideal world, better self** (owner, §3.9.1).
@@ -915,7 +978,12 @@ Every moment, the rules pick the character's next action in this order (proposal
 1. ~~Desire~~: **D3**, one number with reasons (owner, 2026-12-10). *The name:* "Satisfaction" is used for now;
    tell me if you want another word.
 2. ~~Raises and lowers~~ (§3.3, §3.4): **yes** (owner, 2026-12-10).
-3. **Fading** (§3.5): −3 a day? **Fade to 0 (R1), to a resting value (R2), or to 0 plus small daily joys (R3)?**
+3. **Fading** (§3.5): −3 a day? ~~Fade to 0 (R1), to a resting value (R2), or to 0 plus small daily joys (R3)?~~
+   **Decided (owner, 2026-12-12): R2**, plus **work intents** for ordinary people (§3.5.3): a high chance to have
+   one (Normal 80%, Content 85%, Diligent 95%, Lazy 50%, Ambitious / Greedy 0%); a good work day is a step of
+   **+4** × strength; the next work intent by a daily chance (40%, Diligent 60%, Lazy 25%).
+   **Still open:** a **new-intent bonus** (the owner's idea, 2026-12-12: a new plan is exciting; proposal +10 to
+   +20 × strength)?
    **Advice (2026-12-12): R2.** R3 goes against the owner's rule in §1 (needs do not create Satisfaction).
    **The owner's idea (2026-12-12):** Fun adds to Satisfaction and fades with it. Proposal: **R2 + the fun bonus**
    (up to +10, from Boredom; the new-aim rule ignores it) **+ recovery** (+1 a day back up to the resting value).
