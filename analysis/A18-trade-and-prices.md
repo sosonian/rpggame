@@ -38,7 +38,7 @@ All of it must work **by rules, without AI** for rule-run characters (the owner'
 | A10 | The **Trade** field: skills **Bargaining** and **Appraising** (judging what things are worth). Jobs: innkeeper, stall keeper, merchant, pedlar |
 | A17 §5.3 | Each character's **daily cost** and **days he can live**, from the prices he knows; the safety margin (Improvident 1, Normal 5, Thrifty 10 days) |
 
-## 3. The main idea: two prices (proposal)
+## 3. The main idea: two prices (decided 2026-12-13)
 There are **two kinds of price**, and the game keeps them apart:
 
 | | **The true price** | **The known price** |
@@ -298,7 +298,7 @@ One roll, not a long talk, for rule-run characters:
    and the **administrative officer** and **guild master** are new jobs for A10.
 
 ## 12. Questions for the owner
-1. **Two prices** (true and known, §3): accept?
+1. **Two prices** (true and known, §3): accept? **Decided 2026-12-13: yes** (owner).
 2. **How prices move** (§4.2): the announced price × supply, demand, local story, distance, the seller's traits; at
    most 25% a day except big events?
    **Partly decided 2026-12-13:** no fixed base value; an **initial value per chapter**; the reference price is
@@ -323,6 +323,8 @@ One roll, not a long talk, for rule-run characters:
   **Chapter 1** (a small town) has neither; it uses the price **announced in Weldly, the capital of the province**:
   *"Based on the price announced by the cotton guild of Weldly, the capital of our province, 1 pound of cotton is …"*
   (owner). **"Weldly" is only an example name, not a formal name** (owner, 2026-12-13). When Final, ITEMS.md §4.1 ("base value") must change to match.
+- **2026-12-13:** **two prices** (Q1): the **true price** in the world (each seller's price list) and the
+  **known price** in each character's memory, as proposed in §3 (owner: "your proposal is good, use them").
 
 ## 14. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

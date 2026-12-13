@@ -304,7 +304,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   a character knows a price from his **memory** of his last deal ("2 loaves from the baker for 1 bronze, 3 days
   ago"); when he learns that a price changed, his **mood** changes, by how much it matters to him
 - [ ] Answer A18's questions (§12):
-  - [ ] Q1 two prices: the **true price** (the world) and the **known price** (his memory)?
+  - [x] **Solved** (2026-12-13) Q1 two prices: yes, the **true price** (the world) and the **known price** (his
+    memory), as proposed in A18 §3 (owner)
   - [x] **Solved** (2026-12-13) part of Q2: **no fixed base value**; an **initial value per chapter**; the reference
     price is **announced** by an administrative officer or a guild; Chapter 1 has neither and uses the price
     announced by the guilds of the provincial capital ("Weldly" is only an example name, not formal) (owner,
