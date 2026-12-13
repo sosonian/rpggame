@@ -121,7 +121,7 @@ sells. Once a game day (at night, together with memory fading, MEMORIES.md decis
 |---|---|
 | **Who changes it** | The mayor (Chapter 1), or the officer and the guild of that market (later). It is an ordinary decision of an AI-played or rule-run character, so **the player could change it** if he holds that job one day |
 | **Why it changes** | A big event (the invasion: the mayor closes the market or makes it every 3 days so people can stock up), a request from the merchants, a bad harvest, a festival. Each reason is in the event's data |
-| **Sellers** | A seller stocks goods for **one interval**: shorter interval → smaller stock, bought or made more often. A longer interval → bigger stock, more money tied up, more risk of spoiling (food) |
+| **Sellers** | **Not a fixed rule: each seller decides how much to stock**, as a real businessman does (owner, 2026-12-14). A stall keeper may buy for 3 days of selling and rest for the other 3 days. The interval only sets **when he can restock** goods that come on market day. For a rule-run seller, a simple **default choice** (proposal): stock what he expects to sell before he can restock, changed by his money, his traits (Thrifty and Cautious keep less; Greedy and Ambitious more) and his plans (an intent like *"rest for 3 days"*). A big stock ties up money and food can spoil |
 | **Buyers** | A household does **not** need to stock for one interval: it can buy daily goods **from the producer** on any day (bread from the baker, coal from the collier) (owner, 2026-12-14). Market day matters for goods that **only** come to the market (outside goods, travelling merchants, stalls); for those, a longer interval means bigger shopping and more coins needed at once |
 | **Outside goods and news** | Travelling merchants and the news from Weldly come on market day, so a **shorter interval brings news sooner**; a closed market cuts the town off (a good story for the siege) |
 | **Mood** | People learn of a change as **news**; a change that hurts them gives an emotion with the mayor as target (Angry), as in §6.2 |
@@ -409,6 +409,8 @@ One roll, not a long talk, for rule-run characters:
   stock for one interval, news and outside goods come sooner with a shorter interval, a closed market cuts the town
   off, Angry at the mayor, shops sell every day), **except** one: **households do not need to stock for one
   interval**; they can buy from the **producer** on any day (bread from the baker, coal from the collier) (owner).
+- **2026-12-14:** **how much a seller stocks is not a rule**: it is his own business choice. He may buy for 3 days of
+  selling and rest for the other 3 days (owner). §4.3 now gives only a default choice for rule-run sellers (proposal).
 
 ## 14. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
