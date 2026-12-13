@@ -312,8 +312,12 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     A18 §4.1)
   - [ ] Q2 the rest: the seller's price = the announced price × supply, demand, local story, distance, his traits;
     at most 25% a day except big events?
-  - [ ] Q2a the announcement: every 7 days plus after big events; reaches the town as news on market day; in
-    Chapter 1 changed only by the story?
+  - [x] **Solved** (2026-12-13) Q2a: the market opens every **7 days** at the start; the interval is dynamic: the
+    **mayor** changes it (Chapter 1), the **officer and the guilds** later (several markets by kind of trade); big
+    events can make them change it; the announcement reaches the town as **news on market day**; in Chapter 1 it
+    changes **only by the story** (owner, A18 §4.3)
+  - [ ] Q2b market interval details: sellers and households stock for one interval; a shorter interval brings news
+    sooner; a closed market in the siege; Angry at the mayor if a change hurts them?
   - [x] **Solved** (2026-12-13) part of Q3: **not everyone knows the initial value**. Only related people know it
     (for cotton: the tailor, the cotton grower or landlord of the field, the guild, the administrative office);
     others learn it by asking, reading, seeing, hearing or trading (owner, A18 §5.4)

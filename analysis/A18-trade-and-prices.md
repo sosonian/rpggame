@@ -75,9 +75,9 @@ traits: what one character believes about the world is **perception**, not the t
 |---|---|
 | **Start of a chapter** | The announced price of each item = the chapter's **initial value**. Only **related people** know it (§5.4) |
 | **Who announces** | Chapter 1: the guilds and officers of **Weldly** (off the map; not simulated characters). Later chapters (a city): a real **officer** or **guild master** in town, a job (A10) that a character, even the player, can hold |
-| **How often** | A new announcement every **7 days** (proposal), plus a special one after a big story event (the invasion) |
-| **How it changes** | Chapter 1: set by the **story** (the chapter's data and events: *"the enemy is on the border: Weldly's iron price +40%"*), because Weldly is not simulated. Later chapters: the officer's or guild's rule, from what was sold in town and the story (proposal; to design later) |
-| **How it reaches the town** | As **news**: a merchant, a messenger or the lord's crier brings it, usually on **market day**; it is posted at the market. People who hear it store it as a price note "told, fairly sure" (§5). So news from Weldly arrives **late**, and not everyone hears it |
+| **How often** | The new price reaches the town on **market day**, and market day comes every **7 days** at the start; this interval can change (§4.3, owner, 2026-12-13). Plus a special announcement after a big story event (the invasion) |
+| **How it changes** | Chapter 1: **only by the story** (the chapter's data and events: *"the enemy is on the border: Weldly's iron price +40%"*), because Weldly is not simulated (owner, 2026-12-13). Later chapters: the officer's or guild's rule, from what was sold in town and the story (proposal; to design later) |
+| **How it reaches the town** | As **news** on **market day** (owner, 2026-12-13): a merchant, a messenger or the lord's crier brings it; it is posted at the market. People who hear it store it as a price note "told, fairly sure" (§5). So news from Weldly arrives **late**, and not everyone hears it |
 | **Stories (later chapters)** | A corrupt officer or a greedy guild can **set a false price** for their own profit; a guild can forbid outsiders to sell; this is a lever for the player's rise to power |
 
 ### 4.2 The price a seller asks
@@ -103,6 +103,29 @@ sells. Once a game day (at night, together with memory fading, MEMORIES.md decis
   Very cheap things are sold in bundles: *"2 loaves for 1 bronze"*.
 - **Market day** (MAP.md): more sellers and more buyers, so prices are closer to the announced price; outside goods and
   **the news from Weldly** arrive (proposal).
+
+### 4.3 Market day and its interval (the owner's rule, 2026-12-13)
+**The owner's rule:**
+- **Chapter 1:** the town's market opens every **7 days** at the start. The **interval** (the number of days between
+  two market days) is **dynamic**: the **town mayor** can change it.
+- A change of the interval **affects everybody's life**. For example, if the interval is **shorter**, shop owners
+  prepare their goods for a **shorter period**.
+- **Big events** can make the mayor change the interval (Chapter 1).
+- **Later chapters (a big city, such as the provincial capital):** there are **several markets**, each for one kind
+  of trade: a cotton market, a horse and cow market, and so on. Each market's interval is decided by the
+  **administrative officer** and **the guilds**. Big events can make them change it too.
+
+**How it works (proposal):**
+
+| Part | Rule (proposal) |
+|---|---|
+| **Who changes it** | The mayor (Chapter 1), or the officer and the guild of that market (later). It is an ordinary decision of an AI-played or rule-run character, so **the player could change it** if he holds that job one day |
+| **Why it changes** | A big event (the invasion: the mayor closes the market or makes it every 3 days so people can stock up), a request from the merchants, a bad harvest, a festival. Each reason is in the event's data |
+| **Sellers** | A seller stocks goods for **one interval**: shorter interval → smaller stock, bought or made more often. A longer interval → bigger stock, more money tied up, more risk of spoiling (food) |
+| **Buyers** | A household buys on market day for **one interval** (A17 §5.3): a longer interval means bigger shopping and more coins needed at once; poor families feel it most (§6.1 bite) |
+| **Outside goods and news** | Travelling merchants and the news from Weldly come on market day, so a **shorter interval brings news sooner**; a closed market cuts the town off (a good story for the siege) |
+| **Mood** | People learn of a change as **news**; a change that hurts them gives an emotion with the mayor as target (Angry), as in §6.2 |
+| **Shops between market days** | Shops (the baker, the smith) still sell every day; market day adds stalls, outside sellers and more buyers (§4.2) |
 
 ## 5. The known price: the price note (the owner's idea)
 When a character **learns** a price, he stores a **price note** in his memory storage (MEMORIES.md decision 9). This
@@ -339,6 +362,12 @@ One roll, not a long talk, for rule-run characters:
    **announced** by an officer or a guild; in Chapter 1, by the guilds of **Weldly** (§4.1). Still open: 2a.
 2a. **The announcement** (§4.1): every 7 days plus after big events? It reaches the town as news on market day?
    In Chapter 1 it changes only by the story (Weldly is not simulated)?
+   **Decided 2026-12-13:** the market opens every **7 days** at the start; the interval is dynamic: the **mayor**
+   changes it (Chapter 1), the **officer and the guilds** in later chapters (several markets, one per kind of
+   trade); big events can make them change it; the announcement reaches the town as **news on market day**; in
+   Chapter 1 it changes **only by the story** (owner, §4.3). Still open: 2b.
+2b. **Market interval details** (§4.3): sellers and households stock for one interval; a shorter interval brings
+   news sooner; a closed market in the siege; a change that hurts people makes them Angry at the mayor?
 3. **The price note** (§5): one per item per seller, the newest replaces the old; only for things he buys often or
    wants; the last announced price when he has no note?
    **Partly decided 2026-12-13:** not everyone knows the initial value; only related people do (§5.4). Still open: 3a.
@@ -367,6 +396,13 @@ One roll, not a long talk, for rule-run characters:
   initial value of a kilogram of cotton; he learns it from others: asked, read, seen, heard, traded. Only the
   **tailor**, the **cotton grower** (or the **landlord** of the cotton field), the related **guild**, the
   **administrative office**, or other related people know the initial value (owner). Written into §4.1 and §5.4.
+- **2026-12-13:** **market day and its interval** (Q2a). The market opens every **7 days** at the start of Chapter 1.
+  The interval is **dynamic**: the **town mayor** can change it, and big events can make him do it. It affects
+  everybody's life: with a shorter interval, shop owners prepare their goods for a shorter period. In later chapters
+  a big city (the provincial capital) has **several markets** by kind of trade (cotton market, horse and cow market,
+  …); the **administrative officer** and **every guild** decide their intervals. The announced price reaches the town
+  as **news on market day**; in Chapter 1 it changes **only by the story** (Weldly is not simulated) (owner).
+  Written into §4.1 and §4.3.
 
 ## 14. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
