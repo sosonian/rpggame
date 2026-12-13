@@ -43,6 +43,7 @@ WARFARE.md, ITEMS.md) hold only the **agreed design**.
 | A16 | [Satisfaction of 50 rule-run characters over 60 days, with and without a resting value](A16-satisfaction-60-days.md) ([charts](A16-satisfaction-60-days.html)) | 2026-12-13 | **Draft** | — |
 | A17 | [Daily life without a routine: do people still go to work?](A17-life-without-routine.md) ([charts](A17-life-without-routine.html)) | 2026-12-13 | **Draft** | — |
 | A18 | [Trade and prices: how characters know prices, and how they trade](A18-trade-and-prices.md) | 2026-12-13 | **Draft** | — |
+| A19 | [The skill system: know-how, strategies and perks learned by work](A19-skill-system.md) | 2026-12-14 | **Draft** | — |
 
 ## Template for a new report
 

@@ -1,6 +1,6 @@
 # To-do: questions not decided yet
 
-The owner's list of open questions from the analysis reports. Updated: **2026-12-13**.
+The owner's list of open questions from the analysis reports. Updated: **2026-12-14**.
 
 - `[ ]` = still open. `[x] **Solved**` = decided (with the date and the answer).
 - When a question is decided, it is marked here **and** recorded in its report.
@@ -334,6 +334,23 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q8 the deal: tolerance 10% (Greedy / Thrifty 5%, Improvident / Generous 20%); one haggling roll?
   - [ ] Q9 credit, debt and cheating: in the Chapter 1 demo, or later?
   - [ ] Q10 coins: prices stored in bronze; 1 gold = 10 silver = 100 bronze?
+
+
+### 6. The skill system (owner, 2026-12-14)
+- [x] **Solved** (2026-12-14): report opened: [A19](analysis/A19-skill-system.md) (Draft). **The owner's idea:**
+  every type of work has its own skills, learned by doing the work, from another character or from a book; some
+  skills need another skill; three kinds: **know-how** (to create), **strategy** (a better way to decide), **perk**
+  (like a trait). Example: *"stock until the next market day"* is a common Trade strategy
+- [ ] Answer A19's questions (§6):
+  - [ ] Q1 names: **skill** (new) and **proficiency** (A10's numbers), or **techniques**, or "skill level"?
+  - [ ] Q2 the three kinds and their effects; without know-how, a rough copy or nothing?
+  - [ ] Q3 the plain habit without a strategy: buy all he can pay, or the same as last time?
+  - [ ] Q4 learning chances: common 1/30 per working day, rare 1/300; teaching 1/3 and 1/10?
+  - [ ] Q5 learning by seeing, for common skills only?
+  - [ ] Q6 guild secrets: some rare skills taught only inside a guild?
+  - [ ] Q7 skills never forgotten, proficiency numbers fade?
+  - [ ] Q8 perks vs lifestyle traits (Blacksmith, Hunter)?
+  - [ ] Q9 size for Chapter 1: about 60–100 skills?
 
 ---
 
