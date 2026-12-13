@@ -115,14 +115,14 @@ sells. Once a game day (at night, together with memory fading, MEMORIES.md decis
   of trade: a cotton market, a horse and cow market, and so on. Each market's interval is decided by the
   **administrative officer** and **the guilds**. Big events can make them change it too.
 
-**How it works (proposal):**
+**How it works (decided 2026-12-14, Q2b):**
 
-| Part | Rule (proposal) |
+| Part | Rule |
 |---|---|
 | **Who changes it** | The mayor (Chapter 1), or the officer and the guild of that market (later). It is an ordinary decision of an AI-played or rule-run character, so **the player could change it** if he holds that job one day |
 | **Why it changes** | A big event (the invasion: the mayor closes the market or makes it every 3 days so people can stock up), a request from the merchants, a bad harvest, a festival. Each reason is in the event's data |
 | **Sellers** | A seller stocks goods for **one interval**: shorter interval → smaller stock, bought or made more often. A longer interval → bigger stock, more money tied up, more risk of spoiling (food) |
-| **Buyers** | A household buys on market day for **one interval** (A17 §5.3): a longer interval means bigger shopping and more coins needed at once; poor families feel it most (§6.1 bite) |
+| **Buyers** | A household does **not** need to stock for one interval: it can buy daily goods **from the producer** on any day (bread from the baker, coal from the collier) (owner, 2026-12-14). Market day matters for goods that **only** come to the market (outside goods, travelling merchants, stalls); for those, a longer interval means bigger shopping and more coins needed at once |
 | **Outside goods and news** | Travelling merchants and the news from Weldly come on market day, so a **shorter interval brings news sooner**; a closed market cuts the town off (a good story for the siege) |
 | **Mood** | People learn of a change as **news**; a change that hurts them gives an emotion with the mayor as target (Angry), as in §6.2 |
 | **Shops between market days** | Shops (the baker, the smith) still sell every day; market day adds stalls, outside sellers and more buyers (§4.2) |
@@ -368,6 +368,8 @@ One roll, not a long talk, for rule-run characters:
    Chapter 1 it changes **only by the story** (owner, §4.3). Still open: 2b.
 2b. **Market interval details** (§4.3): sellers and households stock for one interval; a shorter interval brings
    news sooner; a closed market in the siege; a change that hurts people makes them Angry at the mayor?
+   **Decided 2026-12-14:** yes, except households: they buy daily goods from the producer on any day, so they do
+   not stock for one interval (owner, §4.3).
 3. **The price note** (§5): one per item per seller, the newest replaces the old; only for things he buys often or
    wants; the last announced price when he has no note?
    **Partly decided 2026-12-13:** not everyone knows the initial value; only related people do (§5.4). Still open: 3a.
@@ -403,6 +405,10 @@ One roll, not a long talk, for rule-run characters:
   …); the **administrative officer** and **every guild** decide their intervals. The announced price reaches the town
   as **news on market day**; in Chapter 1 it changes **only by the story** (Weldly is not simulated) (owner).
   Written into §4.1 and §4.3.
+- **2026-12-14:** **market interval details** (Q2b). The proposals in §4.3 are accepted (who changes it, why, sellers
+  stock for one interval, news and outside goods come sooner with a shorter interval, a closed market cuts the town
+  off, Angry at the mayor, shops sell every day), **except** one: **households do not need to stock for one
+  interval**; they can buy from the **producer** on any day (bread from the baker, coal from the collier) (owner).
 
 ## 14. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
