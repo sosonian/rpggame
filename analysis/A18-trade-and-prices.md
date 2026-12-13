@@ -369,7 +369,7 @@ One roll, not a long talk, for rule-run characters:
 2b. **Market interval details** (§4.3): sellers and households stock for one interval; a shorter interval brings
    news sooner; a closed market in the siege; a change that hurts people makes them Angry at the mayor?
    **Decided 2026-12-14:** yes, except households: they buy daily goods from the producer on any day, so they do
-   not stock for one interval (owner, §4.3).
+   not stock for one interval (owner, §4.3). And a seller's stock is **his own choice**, not a rule (owner).
 3. **The price note** (§5): one per item per seller, the newest replaces the old; only for things he buys often or
    wants; the last announced price when he has no note?
    **Partly decided 2026-12-13:** not everyone knows the initial value; only related people do (§5.4). Still open: 3a.
@@ -405,8 +405,7 @@ One roll, not a long talk, for rule-run characters:
   …); the **administrative officer** and **every guild** decide their intervals. The announced price reaches the town
   as **news on market day**; in Chapter 1 it changes **only by the story** (Weldly is not simulated) (owner).
   Written into §4.1 and §4.3.
-- **2026-12-14:** **market interval details** (Q2b). The proposals in §4.3 are accepted (who changes it, why, sellers
-  stock for one interval, news and outside goods come sooner with a shorter interval, a closed market cuts the town
+- **2026-12-14:** **market interval details** (Q2b). The proposals in §4.3 are accepted (who changes it, why, news and outside goods come sooner with a shorter interval, a closed market cuts the town
   off, Angry at the mayor, shops sell every day), **except** one: **households do not need to stock for one
   interval**; they can buy from the **producer** on any day (bread from the baker, coal from the collier) (owner).
 - **2026-12-14:** **how much a seller stocks is not a rule**: it is his own business choice. He may buy for 3 days of
