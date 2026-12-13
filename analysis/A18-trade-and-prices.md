@@ -64,12 +64,16 @@ traits: what one character believes about the world is **perception**, not the t
   **provincial capital** (called **Weldly** here; this is **only an example name, not a formal name**: the real
   name is not chosen yet). The game describes it like this: *"Based on the price announced by the cotton guild
   of Weldly, the capital of our province, 1 pound of cotton is …"*
+- **Not everyone knows the initial value of everything** (owner, 2026-12-13). Only **related people** know it: for
+  cotton, the **tailor**, the **cotton grower** (or the **landlord** of the cotton field), the related **guild**, the
+  **administrative office**, and others whose work touches cotton. A **soldier** does not know the price of a
+  kilogram of cotton; he learns it from others: he **asks**, **reads**, **sees**, **hears** or **trades** (§5.4).
 
 **How it works (proposal):**
 
 | Part | Rule (proposal) |
 |---|---|
-| **Start of a chapter** | The announced price of each item = the chapter's **initial value** |
+| **Start of a chapter** | The announced price of each item = the chapter's **initial value**. Only **related people** know it (§5.4) |
 | **Who announces** | Chapter 1: the guilds and officers of **Weldly** (off the map; not simulated characters). Later chapters (a city): a real **officer** or **guild master** in town, a job (A10) that a character, even the player, can hold |
 | **How often** | A new announcement every **7 days** (proposal), plus a special one after a big story event (the invasion) |
 | **How it changes** | Chapter 1: set by the **story** (the chapter's data and events: *"the enemy is on the border: Weldly's iron price +40%"*), because Weldly is not simulated. Later chapters: the officer's or guild's rule, from what was sold in town and the story (proposal; to design later) |
@@ -120,6 +124,8 @@ is the owner's example made into a memory:
 | **He buys or sells** (did) | Sure | *"I paid 3 bronze for flour today."* |
 | **He sees** the price (a stall, someone else buying) | Sure, or fairly sure if far away | He stands at the market and hears the baker call his price |
 | **He is told** (a friend, gossip, his wife) | Fairly sure | *"Bread is 2 bronze now, Hedda says."* |
+| **He asks** someone (owner, 2026-12-13) | Sure if he asks the seller; fairly sure if he asks someone else | *"What does a pound of cotton cost?" "4 bronze," says the tailor.* |
+| **He reads** it (the announcement posted at the market; owner, 2026-12-13) | Fairly sure (it may be old news) | Only if he can read (proposal: most commoners cannot; see question 3a) |
 | **A rumour** | Unsure | *"They say grain will double when the enemy comes."* This can be false (MEMORIES.md §2) |
 | **His job** (a seller knows his own prices and his suppliers') | Sure | The baker always knows his flour price |
 
@@ -131,12 +137,38 @@ is the owner's example made into a memory:
 - **Price notes are ordinary memories:** they fade over days to weeks. An old note becomes **"fairly sure"**, then
   **"unsure"**. Good Memory keeps them longer; Forgetful loses them faster (MEMORIES.md decision 5).
 - **The usual price:** if he has **no note** (or it has faded), he uses **the announced price he last heard** (§4.1),
-  "unsure"; if he never heard one, the chapter's initial value. A newcomer to town knows only the announced price, not
-  the local one, so he is easier to cheat (§8.3).
+  "unsure". If he **never heard one, he does not know the price** (§5.4); he does **not** get the chapter's initial
+  value for free. A newcomer to town knows only the announced price, not the local one, so he is easier to cheat (§8.3).
 
 ### 5.3 Which price he uses to plan
 For his **daily cost** (A17 §5.3) he uses the **cheapest seller he knows**, by his newest notes. If two notes disagree,
 the newer and surer one wins. This is a few comparisons and no AI.
+
+### 5.4 Who knows a price at the start (the owner's rule, 2026-12-13)
+**The owner's rule:** not everyone knows the initial value of everything. A soldier does not know what a kilogram of
+cotton costs. He learns it from others: he **asks**, **reads**, **sees**, **hears** or **trades** (§5.1). Only
+**related people** know the initial value: for cotton, the tailor, the cotton grower (or the landlord of the cotton
+field), the related guild, the administrative office, and other people whose work touches cotton.
+
+**How the game does it (proposal):**
+
+| Part | Rule (proposal) |
+|---|---|
+| **Starting price notes** | At the start of a chapter, each character gets price notes ("sure") **only** for: the items of **his job** (what he makes, sells or uses; A10), the items of **his daily life** (his food, firewood, rent; A17 §5.3), and items tied to **his land or office** (a landlord knows the crops of his fields; an officer knows the items he taxes) |
+| **Everything else** | **No note.** He does not know the price, and he knows that he does not know it |
+| **Who counts as related** | Read from the item's data: each item type lists the **jobs** and **places** linked to it (cotton: tailor, weaver, cotton grower, cloth merchant, the cotton guild). No AI is needed |
+| **A merchant** | Knows many prices, but only of goods he **trades** in; a pedlar knows a little of everything, "fairly sure" |
+| **Appraising skill** (A10) | When he has no note, a good Appraising skill gives a **rough guess** ("unsure", within ±30%; better skill, closer). With no skill, no guess |
+
+**When he wants to buy something whose price he does not know (proposal):**
+- First, if there is time, he **asks** someone he thinks may know (a related person he knows, or the seller's
+  neighbour). This is an ordinary `talk` and gives a "fairly sure" note.
+- If he must buy now, he has **nothing to compare** in the deal (§7.2): he accepts the asking price if he can pay it
+  and it is not far above his Appraising guess. So **not knowing a price makes him easy to cheat** (§8.3). This is good
+  for stories: a soldier who buys cloth for the first time pays too much, and learns later that he was cheated
+  (Angry, §6.2).
+- **The player** sees a price only as *"you don't know what cotton costs"* until he learns it. The UI shows his
+  known prices, never the true ones (the same rule as perception).
 
 ## 6. Learning a price change: the mood effect (the owner's idea)
 When a new note **replaces** an old one, the game compares the two prices. A **big enough change** gives an
@@ -210,6 +242,8 @@ makes a deal; it needs **no AI**.
    × **(1 + his tolerance)**:
    - tolerance 10% (Normal); Greedy and Thrifty 5%; Improvident and Generous 20%;
    - if he is **in need** (food runs out today), tolerance ×2.
+   - if he has **no known price** (§5.4), he uses his Appraising guess, or, with no guess, he accepts any price he can
+     pay (or asks someone first, if there is time).
 3. **If it is too high:** he **haggles** once (§7.3), or **walks away** to another seller he knows, or buys **less**.
 4. **He pays** and stores a new **price note** (§5), and the mood check (§6) runs if the price changed.
 5. **Both sides** learn: the seller notes what the buyer paid; both may gain Trade experience (A10: Bargaining).
@@ -307,6 +341,10 @@ One roll, not a long talk, for rule-run characters:
    In Chapter 1 it changes only by the story (Weldly is not simulated)?
 3. **The price note** (§5): one per item per seller, the newest replaces the old; only for things he buys often or
    wants; the last announced price when he has no note?
+   **Partly decided 2026-12-13:** not everyone knows the initial value; only related people do (§5.4). Still open: 3a.
+3a. **Who knows a price at the start** (§5.4): starting notes only for his job, his daily life, his land or office;
+   "related" read from each item's list of jobs and places; Appraising gives a rough guess (±30%); reading the posted
+   announcement needs the skill of reading (most commoners cannot)?
 4. **The bite** (§6.1): the change × the item's share of his costs, plus his money situation. The levels?
 5. **Which emotion** (§6.2): Angry if he blames the seller, Afraid if nobody is to blame, Joyful when a price falls?
 6. **Traits** (§6.3): Greedy and Thrifty ×1.5, Improvident less worry, Paranoid blames more?
@@ -325,6 +363,10 @@ One roll, not a long talk, for rule-run characters:
   (owner). **"Weldly" is only an example name, not a formal name** (owner, 2026-12-13). When Final, ITEMS.md §4.1 ("base value") must change to match.
 - **2026-12-13:** **two prices** (Q1): the **true price** in the world (each seller's price list) and the
   **known price** in each character's memory, as proposed in §3 (owner: "your proposal is good, use them").
+- **2026-12-13:** **not everyone knows the initial value of everything** (part of Q3). A soldier does not know the
+  initial value of a kilogram of cotton; he learns it from others: asked, read, seen, heard, traded. Only the
+  **tailor**, the **cotton grower** (or the **landlord** of the cotton field), the related **guild**, the
+  **administrative office**, or other related people know the initial value (owner). Written into §4.1 and §5.4.
 
 ## 14. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

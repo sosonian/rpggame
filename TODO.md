@@ -314,7 +314,13 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     at most 25% a day except big events?
   - [ ] Q2a the announcement: every 7 days plus after big events; reaches the town as news on market day; in
     Chapter 1 changed only by the story?
-  - [ ] Q3 the **price note**: one per item per seller; only for things he buys often or wants; base value if none?
+  - [x] **Solved** (2026-12-13) part of Q3: **not everyone knows the initial value**. Only related people know it
+    (for cotton: the tailor, the cotton grower or landlord of the field, the guild, the administrative office);
+    others learn it by asking, reading, seeing, hearing or trading (owner, A18 §5.4)
+  - [ ] Q3 the rest: one price note per item per seller; only for things he buys often or wants; the last
+    announced price if he has no note?
+  - [ ] Q3a who knows a price at the start: starting notes only for his job, daily life, land or office; "related"
+    from each item's list of jobs and places; Appraising gives a rough guess (±30%); reading needs literacy?
   - [ ] Q4 the **bite**: price change × the item's share of his daily cost, plus his money situation; the levels?
   - [ ] Q5 which emotion: Angry (blames the seller), Afraid (nobody to blame), Joyful (a price falls)?
   - [ ] Q6 traits: Greedy / Thrifty ×1.5, Improvident less worry, Paranoid blames more?
