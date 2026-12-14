@@ -1,0 +1,222 @@
+# A20 — Jobs, works and skills: the job system re-designed
+
+> **Status:** Draft
+> **Date:** 2026-12-14
+> **Asked by the owner** (while answering A19 question 1): "I want to re-design the job system." The owner's 12
+> points are in §3.
+> **Related:** [A10](A10-jobs.md) (the job list stays; its experience system is removed), [A19](A19-skill-system.md)
+> (skills), [A08](A08-plan-goals-and-responses.md) (plans and intents), [A18](A18-trade-and-prices.md) §5.4 (who
+> knows a price), [ACTIONS.md](../ACTIONS.md) (`patrol`, `work`), [MEMORIES.md](../MEMORIES.md) (knowledge in
+> memory), [IDEAS.md](../IDEAS.md) (ideas written by AI, checked by rules)
+
+## 1. The question
+The owner re-designs how jobs work. A job no longer **limits** what a character does, and the A10 experience system
+(fields and numbered skills) is **removed**. In its place come three clear things: **jobs**, **works** and **skills**.
+
+## 2. The three words (owner, 2026-12-14)
+These three words now have one meaning each, in every document:
+
+| Word | What it is | Example | Has a number? |
+|---|---|---|---|
+| **Job** | A **name that people recognize**: *"he makes tables, so he might be a carpenter"*. A label, not a limit | Carpenter, soldier, scout, farmer | No |
+| **Work** | A **set of actions**, like a plan, that a character knows how to do | **Patrol**: walk from the town gate to the armoury, look around, walk from the armoury to the barracks door, look around | **Yes: work experience**, which grows each time he does it |
+| **Skill** | A **thing he has learned** (A19): know-how, a strategy or a perk | *How to organize a patrol team*; *Familiar with the area* | **Yes: skill experience**, which grows when he uses it (owner's point 10; see question 2) |
+
+And two more words, already in use:
+- **Action:** one step a character does (`walk`, `observe`, `make`, `trade`), as in ACTIONS.md. A work is made of
+  actions.
+- **Experience:** now always **of a work** or **of a skill**. There is **no job experience** and no field
+  experience any more.
+
+## 3. The owner's rules (2026-12-14)
+1. **Keep the jobs already discussed** (the list in A10 §4.2).
+2. **New types of job can be created**, and there are **initial jobs** (the ones the game starts with).
+3. **A job is not a limit.** It does not stop a person from having other work, and does not force him to do only
+   the job's work. The initial job list is a **recognition system**.
+4. **Recognition:** when a rule-run (non-AI) character knows that someone is good at some work, he **looks it up**
+   in this system: *"someone who makes a good wooden table might be a **carpenter**."*
+5. **Recognition depends on the character.** Each character's **background** is designed at the start. Everyone
+   knows that a person who makes tables might be a carpenter. But only a character with a **soldier-related**
+   background knows that a person who is good at **tracking** might be a **scout**. People can **learn** this as
+   the story goes on.
+6. **A character can do any work he wants, but he must know the work first.**
+7. **A work is not a skill. A work is a set of actions, like a plan.** Example: **patrol** is one work of the job
+   soldier. **`patrol` is no longer an action**: it is a set of actions: walk from the town gate to the armoury,
+   look around; walk from the armoury to the barracks door, look around.
+8. **Doing a work gives experience of that work.** When the experience passes a **threshold**, he has a **chance to
+   learn a skill.** Examples from patrol:
+   - *"How to organize a patrol team"*: a skill **required to become a captain**;
+   - *"Familiar with the area"*: when he is in that area, he gets a trait-like benefit, like **Hawk Eye**.
+9. **A job is linked to several works.** A qualified **junior carpenter** must know how to **craft wood**; a
+   **master engineer** must also know **iron craft**, so that he can build a **ballista**. A good **farmer** grows
+   wheat well, but also knows how to raise chickens and ducks.
+10. **A character gains experience of a skill by using it.**
+11. **The player or an AI-played character can name a new job or a new work**, and define its works, skills and
+    actions. **It is not a real thing until he lets some people know about it.**
+12. **Remove the job experience system** designed in A10 (fields, numbered skills, the working level).
+
+## 4. How it could work (proposal)
+### 4.1 A work (proposal)
+A work is one entry in a data file, like a recipe (ITEMS.md §5) or a plan (A08). The rules run it step by step; no
+AI is needed.
+
+| Part | Example: **Patrol the walls** | Example: **Make a wooden table** |
+|---|---|---|
+| **Steps** (actions) | `walk` gate → armoury, `observe`; `walk` armoury → barracks door, `observe` | get timber, `walk` to the workshop, `make` (the table recipe), `rest` |
+| **Needs** | — (anyone who knows it) | tools (saw, plane), a workshop, timber; know-how skill *Joinery* (A19) |
+| **Time** | about 2 game hours | about 1 game day |
+| **Gives** | patrol experience; may spot people and events (`observe`) | a table; table-making experience |
+| **Quality / success** | how much he notices: by his work experience, traits (Observant), skills (*Familiar with the area*) | the table's quality: by his work experience, skills, tools, materials, traits (ITEMS.md §4.2) |
+| **Skills it can teach** (A19) | *Familiar with the area* (at experience 20), *Organize a patrol team* (at 50) | *Fine joinery* (at 40), *Building a cart* (at 60, needs *Joinery*) |
+
+- **Works can be general or narrow.** *Craft wood* can be one big work, or many small ones (make a table, make a
+  door). Proposal: a few **broad works** per job for Chapter 1, each with several recipes inside (question 3).
+- **A work can be done for oneself, for a master, or for pay.** That is the job's business, not the work's.
+
+### 4.2 Work experience (proposal)
+- **0 to 100** per work. Each time he finishes the work: **+1** (harder or more important work more; a work he has
+  done a hundred times gives less, so the number grows slowly near the top).
+- **Thresholds** (owner's point 8): at **20, 50 and 80** the work opens the **chance** to learn its skills (A19 §4.6).
+  Each skill entry says at which threshold it opens.
+- **Experience helps the work itself:** a higher number gives a better chance of success and better quality.
+- **Fading (proposal):** work experience not used for a long time (a game year) slowly falls, never below half.
+- **Hard moments** (A09 §4.11.1, 3c): the old rule gave **field** experience for a hard moment (a farm boy who
+  survives a battle). Now it gives experience of the **work he was doing** at that moment (fighting on the wall),
+  question 8.
+
+### 4.3 A job: a name with a list of works and skills (proposal)
+A job definition says **which works and skills** make a person that job, and at which **rank**:
+
+| Job and rank | Must know (works) | Must have (skills) | Signs others notice |
+|---|---|---|---|
+| **Junior carpenter** | Craft wood (experience 20) | *Joinery* | He makes tables, doors, carts |
+| **Master carpenter** | Craft wood (50) | *Joinery*, *Fine joinery* | Fine furniture; takes apprentices |
+| **Master engineer** | Craft wood (60), **iron craft** (40) | *Building siege engines* (to build a **ballista**) | He builds ballistas and cranes |
+| **Farmer** | Grow wheat (20), raise poultry (10) | — | He works fields, keeps chickens and ducks |
+| **Soldier** | Patrol (10), stand guard (10), drill (10) | — | He wears the lord's colours, patrols |
+| **Captain** | Patrol (50), command a squad (40) | *Organize a patrol team* | He leads soldiers |
+| **Scout** | Track (30), move quietly (20) | — | He is good at **tracking** |
+
+- **Anyone can do any work he knows** (owner's point 6). A soldier who knows *Craft wood* can make a table; he is not
+  a carpenter by **job**, but people who see it may **think** he could be one.
+- **A post is different from a job (proposal).** Some ranks are **posts** given by someone with power: the lord
+  makes a captain, the guild makes a master. The job definition says what is **needed** (the captain needs *Organize
+  a patrol team*); the person with power still **chooses**. Other jobs need no one's approval: if you farm, you are
+  a farmer.
+- **Being paid** for a work (the A10 job list's wages) comes from a post or from customers: details later.
+
+### 4.4 Recognition: "he might be a carpenter" (owner's points 3–5; details are a proposal)
+- **Each character knows some job definitions**, partly or fully. This is **knowledge in his memory**
+  (MEMORIES.md decision 9), set by his **background** at the start:
+  - **common jobs** (carpenter, farmer, baker, soldier, priest, smith): known to **everyone**;
+  - **special jobs** (scout, engineer, fence, guild master): known only by people with a related background (a
+    soldier knows scouts; a merchant knows fences).
+- **The lookup (no AI):** when he notices that someone is good at a work (he sees it, or is told), he checks the
+  **signs** of the jobs he knows: *"Corin tracks well → Corin might be a scout"* (soldier background) or nothing (a
+  baker sees only *"Corin is good at following tracks"*).
+- **The result is a perception**, "fairly sure" or "unsure", stored in memory. It can be **wrong**: a soldier who
+  makes tables is not a carpenter.
+- **Learning job definitions:** by being told (*"a man who tracks like that is a scout"*), by seeing a known
+  scout at work, by a new job (a soldier's background is added when someone joins the army).
+- **What it is used for:**
+  - **who to ask:** *"I need a table: who is a carpenter?"* (A08 intents);
+  - **hiring and promotion:** the lord looks for someone he believes can organize a patrol;
+  - **prices:** the people who know an item's price are those who know its **works** (A18 §5.4: the tailor and the
+    cotton grower know the cotton price);
+  - **story:** a man hiding his past is recognized by his skills (a deserter who patrols like a soldier).
+
+### 4.5 Knowing a work (owner's point 6; how he learns it is a proposal)
+A character **cannot do a work he does not know.** He knows a work by:
+
+| Way | Example |
+|---|---|
+| **His background** (at the start) | A farmer's son knows *Grow wheat* and *Raise poultry* |
+| **Being taught** (`ask_to_teach`, an apprentice, a sergeant drilling recruits) | The sergeant shows a recruit how to patrol |
+| **Watching** someone do it a few times | A farmhand who helps at the stall learns *Run a market stall* |
+| **A book or written orders** (needs Reading) | *The garrison's patrol orders* |
+| **Being told the steps** | *"Walk the walls, check the gate, report to me."* Simple works only |
+| **Making it up** (point 11) | The player designs a new work (§4.6) |
+
+- A newly learned work starts at **experience 0**; he can do it, but badly.
+
+### 4.6 New jobs and new works (owner's point 11; details are a proposal)
+- **The player** names a new work or job in a simple editor: its **steps** (existing actions), the **skills** it
+  needs and teaches, and for a job the **works and skills** that make it.
+- **An AI-played character** can do the same: the AI writes it, and the **rules check it** (only existing actions,
+  in a sensible order), as for ideas (IDEAS.md §3.2–3.3).
+- **It is not real until others know** (owner): at first it lives only in the creator's memory. It **spreads** like
+  any knowledge: he tells people, teaches the work, or others see him do it.
+  - Proposal: a new **work** is real for each person who **knows** it (he can do it).
+  - Proposal: a new **job** is recognized by a person once he knows its definition; it becomes **a public thing**
+    (in everyone's common knowledge) when, for example, **5 people** know it, or a **person with power** (the mayor,
+    a guild) accepts it (question 7).
+- **Example:** the player invents *"Night watch on the river ford"* (a work: walk the bank, observe, light the signal
+  fire). He teaches it to three militia men. Now they can do it, and it can open a skill, *Reading the river at
+  night*.
+
+### 4.7 What is removed from A10 (owner's point 12)
+- The **12 fields** (Soldiering, Craft, Trade, …) and their numbers.
+- The **numbered skills** under the fields (Smithing 70, Bargaining 40, …): their meaning moves to **works** (with
+  experience) and **skills** (A19).
+- The **working level** (skill + field × 0.5).
+- **Lifestyle traits gained at 70:** replaced by **perk** skills (A19) opened by work experience (question 9).
+- **Kept from A10:** the **job list** (§4.2, about 50 jobs in 10 groups; the owner said "about 30": all are kept),
+  natural actions as a guide, ranks, starting positions (P), the faith jobs and their special actions.
+
+### 4.8 What changes in other documents when this is Final (proposal)
+
+| Where | Change |
+|---|---|
+| ACTIONS.md | `patrol` (and maybe `guard`, `hunt`, `work`) stop being single actions and become **works**; `work` becomes *"do a work"* |
+| A08, A12, A17 | Work intents point to a **work** (*"patrol the walls"*, *"run my stall"*) |
+| A09 §4.11.1 3c, Q9 | Experience that hardens opinions: from **work experience**, not fields |
+| A13 | *"his lifestyle skill"* → a work he likes |
+| A18 | Bargaining and Appraising become works or skills (question 10); *related people* = those who know the item's works |
+| A19 | Skills open by **work experience thresholds** (done in A19 already) |
+| PLAN.md §6.1 | The five **core skills** (Diplomacy, Martial, …): keep, replace or work out from work experience? (A10 Q10, still open) |
+| ITEMS.md §5 | Recipes are used inside works; know-how skills unlock them |
+
+### 4.9 Size and cost (proposal)
+- **Chapter 1:** about **30–50 jobs**, **60–100 works** (2–4 per job, many shared), **60–100 skills** (A19).
+- **Each character:** knows 5–15 works (with a number each), 3–15 skills, and 10–40 job definitions. For 100
+  townspeople: a few thousand small entries.
+- **Night checks:** only works he did that day (experience, skill chances). The lookup is a few comparisons. No AI
+  except when an AI-played character invents a new work or job.
+
+## 5. Recommendation (proposal)
+1. Use the **three words** with one meaning each: **job** (a recognized name), **work** (a set of actions with
+   experience), **skill** (learned, A19) (§2).
+2. **Works** are data entries with steps, needs, time, results and the skills they can teach (§4.1).
+3. **Work experience 0–100**, with thresholds 20 / 50 / 80 for skill chances (§4.2).
+4. **Jobs** list the works and skills for each rank; posts are given by someone with power (§4.3).
+5. **Recognition** is knowledge in each character's memory, set by background, learned in the story (§4.4).
+6. **New works and jobs** are real for those who know them; a job is public when enough people know it (§4.6).
+7. Remove A10's experience system; keep its job list (§4.7).
+
+## 6. Questions for the owner
+1. **The three words** (§2): job, work, skill, each with one meaning: OK?
+2. **Skill experience** (point 10): what does it do? (a) a skill has **levels** (novice, good, master) that make its
+   effect stronger; (b) skill experience only opens **better skills** that need it; (c) both?
+3. **How big is a work** (§4.1): a few broad works per job (*Craft wood*, with many recipes inside), or many small
+   works (*make a table*, *make a door*)?
+4. **Work experience** (§4.2): 0–100, +1 per finished work, thresholds 20 / 50 / 80; fades slowly if unused?
+5. **Job ranks and posts** (§4.3): ranks defined by works and skills; some ranks are posts given by someone with
+   power (captain, guild master)?
+6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
+   can be wrong?
+7. **A new job becomes public** (§4.6): when about 5 people know it, or when a person with power accepts it?
+8. **Hard moments** (§4.2): they give experience of the work he was doing at that moment?
+9. **Lifestyle traits** (Blacksmith, Hunter…, TRAITS.md): replace them with perk skills, or keep them as traits?
+10. **Bargaining and Appraising** (used in A18): are they **works** (with experience) or **skills**?
+11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
+
+## 7. The owner's decision
+**Decided so far (the report stays a Draft until the rest is decided):**
+- **2026-12-14:** the owner's 12 rules in §3: jobs are a **recognition system**, not a limit; a character can do any
+  **work** he knows; a work is a **set of actions** (patrol is no longer an action); doing a work gives **work
+  experience**, and past a threshold a chance to learn **skills**; a job links several works; skills gain
+  experience by use; characters can **create new jobs and works**, which are real only once others know them;
+  **the A10 experience system is removed**, its job list is kept (owner).
+
+## 8. Changes made to the plan documents
+*(None yet: this report is a Draft.)*

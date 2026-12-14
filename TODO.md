@@ -8,8 +8,8 @@ The owner's list of open questions from the analysis reports. Updated: **2026-12
   document; they are not copied here, except for the battle system (new idea 4).
 
 ## Most urgent
-1. **A10 (jobs)** blocks the most: A08 becomes Final only after A10, and A09 Q9 (experience by field) uses its
-   fields.
+1. **A20 (jobs, works, skills)** now blocks the most: it replaces A10's experience system. A08 becomes Final
+   only after A10/A20, and A09 Q9 (experience) now uses **work experience** instead of fields.
 2. **A11 test**: measure AI spill in the small demo, but **no code** until the open questions below are checked.
 
 ---
@@ -297,7 +297,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 - **Links to check:**
   - morale, and the A09 outcome spill (for example, being maimed in battle);
   - battle effects grouped for AI spill ([A11 §4.4](analysis/A11-ai-spill-cost.md));
-  - the A10 Soldiering and Command fields.
+  - soldiers' **works** and **skills** ([A20](analysis/A20-jobs-works-skills.md); A10's fields are removed).
 
 ### 5. Trade and prices (owner, 2026-12-13)
 - [x] **Solved** (2026-12-13): report opened: [A18](analysis/A18-trade-and-prices.md) (Draft). **The owner's idea:**
@@ -342,7 +342,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   skills need another skill; three kinds: **know-how** (to create), **strategy** (a better way to decide), **perk**
   (like a trait). Example: *"stock until the next market day"* is a common Trade strategy
 - [ ] Answer A19's questions (§6):
-  - [ ] Q1 names: **skill** (new) and **proficiency** (A10's numbers), or **techniques**, or "skill level"?
+  - [x] **Solved** (2026-12-14) Q1 names: A10's fields and numbered skills are **removed** (the job re-design,
+    [A20](analysis/A20-jobs-works-skills.md)). **Skill** means only the learned thing in A19; how practised he is,
+    is **work experience** (owner)
   - [ ] Q2 the three kinds and their effects; without know-how, a rough copy or nothing?
   - [ ] Q3 the plain habit without a strategy: buy all he can pay, or the same as last time?
   - [ ] Q4 learning chances: common 1/30 per working day, rare 1/300; teaching 1/3 and 1/10?
@@ -351,6 +353,25 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q7 skills never forgotten, proficiency numbers fade?
   - [ ] Q8 perks vs lifestyle traits (Blacksmith, Hunter)?
   - [ ] Q9 size for Chapter 1: about 60–100 skills?
+
+
+### 7. Jobs, works and skills: the job system re-designed (owner, 2026-12-14)
+- [x] **Solved** (2026-12-14): report opened: [A20](analysis/A20-jobs-works-skills.md) (Draft). **The owner's 12
+  rules:** a **job** is a name people recognize, not a limit; a **work** is a set of actions (patrol is no longer an
+  action) with **work experience**; past a threshold, a chance to learn **skills** (A19); characters can create new
+  jobs and works, real once others know them; A10's experience system is removed, its job list kept
+- [ ] Answer A20's questions (§6):
+  - [ ] Q1 the three words: **job**, **work**, **skill**, one meaning each?
+  - [ ] Q2 skill experience: skill levels, opening better skills, or both?
+  - [ ] Q3 how big is a work: a few broad works (*Craft wood*) or many small ones (*make a table*)?
+  - [ ] Q4 work experience 0–100, +1 per finished work, thresholds 20 / 50 / 80, fades slowly?
+  - [ ] Q5 job ranks by works and skills; some ranks are posts given by someone with power?
+  - [ ] Q6 recognition: common jobs known to all, special jobs by background; a perception that can be wrong?
+  - [ ] Q7 a new job becomes public when about 5 people know it, or a person with power accepts it?
+  - [ ] Q8 hard moments give experience of the work he was doing?
+  - [ ] Q9 lifestyle traits: replace with perk skills, or keep?
+  - [ ] Q10 Bargaining and Appraising (A18): works or skills?
+  - [ ] Q11 which actions become works: `patrol`, `guard`, `hunt`, `work`, …?
 
 ---
 
@@ -372,7 +393,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 - [ ] **Q9 Outcome spill** (§4.11.1):
   - [ ] the table of traits and values that resist change, and the ×0.1 floor;
   - [ ] the age factors (×1.5 to ×0.6), for every opinion change?
-  - [ ] experience by field (×1.0 to ×0.4). *Needs A10 fields.*
+  - [ ] experience (×1.0 to ×0.4): now by **work experience** ([A20](analysis/A20-jobs-works-skills.md) Q8), not fields.
 - [ ] **Q10 Trait changes** (§4.11.2):
   - [ ] the lines (+10, +60, −40, −10) and the nightly chances;
   - [ ] only personality traits?
@@ -380,16 +401,19 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 
 ## [A10 — Jobs, fields and skills](analysis/A10-jobs.md)
 - [x] **Solved** (2026-12-09) Q1: several experiences per job; fields and skills.
-- [ ] Q2 The fields: 10 job groups + People + Learning = 12? Merge Command into Soldiering?
+- [x] **Solved** (2026-12-14): **the experience system is removed** (owner, re-design in
+  [A20](analysis/A20-jobs-works-skills.md)); the **job list is kept**. So **Q2, Q6, Q7, Q8 and Q9 are no longer
+  needed**; Q10 (core skills) moves into A20. Q3, Q4 and Q5 (the jobs themselves) stay open.
+- [x] ~~Q2 The fields: 10 job groups + People + Learning = 12? Merge Command into Soldiering?~~ (removed)
 - [ ] Q3 Religious jobs for Chapter 1? A monastery near the town? The wise woman?
 - [ ] Q4 Which 20–25 jobs for the Chapter 1 demo? Which are starting positions?
 - [ ] Q5 Design the world's religion first (maybe a new report)? (Owner, 2026-12-11: the faith and law are
   **modelled on the Christian Middle Ages of Western Europe**, A15.)
-- [ ] Q6 Is the skill list under each field right?
-- [ ] Q7 Growth: skill +2 / field +1 per finished piece; less for easy work; teachers ×2?
-- [ ] Q8 Working level = skill + field × 0.5; learning ×(1 + field / 100)?
-- [ ] Q9 Lifestyle trait at skill 70; unused skills fade (fields don't)?
-- [ ] Q10 The five core skills (PLAN.md §6.1): (a) keep both, (b) replace with fields, (c) work out from fields?
+- [x] ~~Q6 Is the skill list under each field right?~~ (removed)
+- [x] ~~Q7 Growth: skill +2 / field +1 per finished piece; less for easy work; teachers ×2?~~ (removed)
+- [x] ~~Q8 Working level = skill + field × 0.5; learning ×(1 + field / 100)?~~ (removed)
+- [x] ~~Q9 Lifestyle trait at skill 70; unused skills fade (fields don't)?~~ (removed)
+- [ ] Q10 The five core skills (PLAN.md §6.1): keep, replace, or work out from work experience? (now part of A20)
 
 ## [A11 — AI spill cost](analysis/A11-ai-spill-cost.md)
 - [x] **Solved** (2026-12-10) Q1: Option D, with the flow for every effect and learning new rules from the log.

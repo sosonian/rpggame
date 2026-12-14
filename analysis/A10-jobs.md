@@ -1,6 +1,10 @@
 # A10 — Jobs, and the experience they give
 
 > **Status:** Draft
+> **Note (2026-12-14):** the owner **removed the experience system** in this report (fields, numbered skills, the
+> working level, §3–§4.1, §4.3–§4.5) and re-designed jobs in [A20](A20-jobs-works-skills.md): a **job** is a name
+> people recognize, a **work** is a set of actions with work experience, a **skill** is learned ([A19](A19-skill-system.md)).
+> **The job list (§4.2) is kept.**
 > **Date:** 2026-12-09
 > **Asked by the owner:** "How many jobs we have designed in this game?" (Answer: none yet, only about 30 names
 > mentioned as examples.) Then: "The type of experience should match to the jobs we have, we should have
@@ -324,7 +328,11 @@ Tobin learns Bowyery ×1.6 as fast as Brann.
     out from the fields (§4.5.6)?
 
 ## 7. The owner's decision
-*(to be filled in when Final)*
+**Decided so far:**
+- **2026-12-09:** several experiences per job; fields and skills (Q1).
+- **2026-12-14:** **the experience system is removed** (fields, numbered skills, working level, lifestyle traits at
+  70). Jobs are re-designed in [A20](A20-jobs-works-skills.md). **The job list in §4.2 is kept** (owner). Questions
+  2, 6, 7, 8 and 9 are no longer needed; question 10 moves into A20.
 
 ## 8. Changes made to the plan documents
 *(to be filled in when Final)*

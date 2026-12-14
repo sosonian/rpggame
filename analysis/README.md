@@ -34,7 +34,7 @@ WARFARE.md, ITEMS.md) hold only the **agreed design**.
 | A07 | [A tiny prototype: 10 characters reacting to each other](A07-tiny-prototype.md) | 2026-12-03 | Final | PLAN.md §8, §9; CLAUDE.md |
 | A08 | [Goals of a plan, and responses to actions](A08-plan-goals-and-responses.md) | 2026-12-09 | **Draft** | — |
 | A09 | [A richer opinion system: opinions about anything](A09-opinion-system.md) | 2026-12-09 | **Draft** | — |
-| A10 | [Jobs, and the experience they give](A10-jobs.md) | 2026-12-09 | **Draft** | — |
+| A10 | [Jobs, and the experience they give](A10-jobs.md) (experience system removed: see A20; job list kept) | 2026-12-09 | **Draft** | — |
 | A11 | [Performance and cost of using AI for spill](A11-ai-spill-cost.md) | 2026-12-10 | **Draft** | — |
 | A12 | [Desire (satisfaction) and daily needs](A12-desire-and-daily-needs.md) | 2026-12-10 | **Draft** | — |
 | A13 | [The stress system](A13-stress-system.md) | 2026-12-10 | **Draft** | — |
@@ -44,6 +44,7 @@ WARFARE.md, ITEMS.md) hold only the **agreed design**.
 | A17 | [Daily life without a routine: do people still go to work?](A17-life-without-routine.md) ([charts](A17-life-without-routine.html)) | 2026-12-13 | **Draft** | — |
 | A18 | [Trade and prices: how characters know prices, and how they trade](A18-trade-and-prices.md) | 2026-12-13 | **Draft** | — |
 | A19 | [The skill system: know-how, strategies and perks learned by work](A19-skill-system.md) | 2026-12-14 | **Draft** | — |
+| A20 | [Jobs, works and skills: the job system re-designed](A20-jobs-works-skills.md) | 2026-12-14 | **Draft** | — |
 
 ## Template for a new report
 
