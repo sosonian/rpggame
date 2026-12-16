@@ -170,9 +170,23 @@ owner will find them, and set each work's rate, **as the works are designed**.
   are partly decided: it drains only the points **inside the current level**, never a whole level (owner,
   2026-12-16, above); it starts after **one game year** unused and drains to the level's start in **half a year**
   (owner).
-- **Hard moments** (A09 §4.11.1, 3c): the old rule gave **field** experience for a hard moment (a farm boy who
-  survives a battle). Now it gives experience of the **work he was doing** at that moment (fighting on the wall),
-  question 8.
+- **Hard moments give a trait, not work experience** (owner, 2026-12-17, question 8). A hard moment is a related
+  outcome he lives through or sees (A09 §4.11.1): a battle, a friend killed beside him. If he **survives it and is
+  not broken** (his value and trait did not turn), he **gains a related trait**. That trait gives him a **high
+  chance to pass through the next related hard moment** (the next battle). This replaces the old **field**
+  experience (A09 §4.11.1, 3c). Work experience stays only for how **good** he is at the work.
+  - **The owner's example:** a farm boy is sent to defend the wall. He survives the battle and sees his friend
+    killed, but does not break. He gains a trait that lets him hold more easily in the next battle.
+  - **Details (proposal):**
+    - **One trait per kind of hard moment**, from A09's kinds: battle and death → **Blooded**; a patient dies →
+      **Steady-handed** (healers); sins heard and deaths seen → **Unshaken** (priests); a cheat or a big loss →
+      **Hard-nosed** (traders). The names are only examples.
+    - **It can grow in steps:** surviving more hard moments of the same kind may raise it (**Blooded** →
+      **Battle-hardened** → **Veteran**), each step lowering the chance to break (×0.8 → ×0.6 → ×0.4, the old A09
+      factors). Gaining a step is a **chance** after each hard moment, not certain.
+    - **The other side:** if he **does** break, he may gain a **bad** trait instead (A09 already names
+      **Battle-scarred**: nightmares, more Stress), which makes the next hard moment **worse**.
+    - **Starting characters** get these traits from their **background** (Aldric and Old Wat start as Veterans).
 
 ### 4.3 Jobs and ranks
 **Jobs and ranks are two different things (owner, 2026-12-16):**
@@ -337,7 +351,7 @@ A character **cannot do a work he does not know.** He knows a work by:
 |---|---|
 | ACTIONS.md | `patrol` (and maybe `guard`, `hunt`, `work`) stop being single actions and become **works**; `work` becomes *"do a work"* |
 | A08, A12, A17 | Work intents point to a **work** (*"patrol the walls"*, *"run my stall"*) |
-| A09 §4.11.1 3c, Q9 | Experience that hardens opinions: from **work experience**, not fields |
+| A09 §4.11.1 3c, Q9 | Experience that hardens opinions: from **hard-moment traits** (Q8), not fields or work experience |
 | A13 | *"his lifestyle skill"* → a work he likes |
 | A18 | Bargaining and Appraising become works or skills (question 10); *related people* = those who know the item's works |
 | A19 | Skills open by **work experience thresholds** (done in A19 already) |
@@ -401,6 +415,10 @@ A character **cannot do a work he does not know.** He knows a work by:
    (option D) and never becomes "common" by a rule, not even at the next chapter: the people who know it carry it
    on (owner).
 8. **Hard moments** (§4.2): they give experience of the work he was doing at that moment?
+   **Partly decided 2026-12-17:** no: a hard moment he **survives without breaking** gives a **related trait**, which
+   gives a **high chance to pass the next related hard moment** (owner). Still open: one trait per kind, growing in
+   steps (Blooded → Battle-hardened → Veteran); a bad trait (Battle-scarred) if he breaks; starting traits from
+   background (proposal).
 9. **Lifestyle traits** (Blacksmith, Hunter…, TRAITS.md): replace them with perk skills, or keep them as traits?
 10. **Bargaining and Appraising** (used in A18): are they **works** (with experience) or **skills**?
 11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
@@ -504,6 +522,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-17:** **who can create** (correction to Q7): only the **player** and **AI-played characters** can make a
   new job, work, title or post; **rule-run characters cannot** (they can learn, use and accept them) (owner).
   Written into §4.6.
+- **2026-12-17:** **hard moments** (part of Q8): a hard moment does **not** give work experience. If he **survives it
+  and is not broken**, he gains a **related trait**, which gives him a **high chance to pass the next related hard
+  moment** (the farm boy who survives a battle and sees his friend killed) (owner). Written into §4.2.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

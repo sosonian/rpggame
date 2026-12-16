@@ -389,7 +389,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-16/17) Q7: the player or an AI-played character (**not** rule-run ones) can make a new title or post, real for those who accept it, official
     when power accepts it; he must persuade people; a new **job name** spreads **person by person** only (option D),
     no switch to common knowledge, not even at the next chapter (owner, A20 §4.6)
-  - [ ] Q8 hard moments give experience of the work he was doing?
+  - [x] **Solved** (2026-12-17) part of Q8: a hard moment survived **without breaking** gives a **related trait**,
+    with a high chance to pass the next related hard moment; not work experience (owner, A20 §4.2)
+  - [ ] Q8 the rest: one trait per kind; steps (Blooded → Battle-hardened → Veteran); Battle-scarred if he breaks;
+    starting traits from background?
   - [ ] Q9 lifestyle traits: replace with perk skills, or keep?
   - [ ] Q10 Bargaining and Appraising (A18): works or skills?
   - [ ] Q11 which actions become works: `patrol`, `guard`, `hunt`, `work`, …?
