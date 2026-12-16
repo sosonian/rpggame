@@ -134,6 +134,11 @@ master steps at 20 / 50 / 80 for every work). Instead:
   all reach high levels and look alike. (A third one, "losing a level by fading feels harsh", is solved: levels are
   never lost.)
 
+**The default pace (owner, 2026-12-16):** **most works** follow about **level 20 after 2 years**, **50 after 8
+years** and **80 after 20 years** of steady work (why: about 2 years makes a decent apprentice, about 8 a solid
+journeyman, and 20 years is the whole game; 100 stays rare). **Some works are different** (faster or slower); the
+owner will find them, and set each work's rate, **as the works are designed**.
+
 **Numbers (proposal), set by game years:**
 - **Levels 0 to 100** per work (above). The gain per finished work is **small** and **shrinks near the top**. It is set so that
   steady work (most days) gives about: **20 after 2 years**, **50 after 8 years**,
@@ -296,9 +301,10 @@ A character **cannot do a work he does not know.** He knows a work by:
    recognition (owner); an **unused work slowly fades** (owner). **Also decided 2026-12-16:** work experience is a
    **work level** with **experience points** under it; to level up he must do enough work; each next level needs
    more points; the gain is **different for each work** (owner). **Also decided 2026-12-16:** levels **0 to 100**;
-   fading drains only the points **inside the current level**, never a whole level (owner). Still open: the pace
-   (about level 20 / 50 / 80 after 2 / 8 / 20 years); points per time unit and the rate per work; when fading starts
-   (after about a year unused?) and how fast.
+   fading drains only the points **inside the current level**, never a whole level (owner). **Also decided
+   2026-12-16:** the **default pace** is about level **20 / 50 / 80 after 2 / 8 / 20 years** of steady work, for
+   **most** works; some works differ, and their rates are set as each work is designed (owner). Still open: points
+   per time unit; when fading starts (after about a year unused?) and how fast.
 5. **Job ranks and posts** (§4.3): ranks defined by works and skills; some ranks are posts given by someone with
    power (captain, guild master)?
 6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
@@ -354,6 +360,9 @@ A character **cannot do a work he does not know.** He knows a work by:
   fits (owner; written into A19 §3 and §4.1 here).
 - **2026-12-16:** **level range and fading** (part of Q4): levels go from **0 to 100**. Fading **only drains the
   points inside the current level**: a character never loses a level (owner). Written into §4.2.
+- **2026-12-16:** **the default pace** (part of Q4): about level **20 / 50 / 80 after 2 / 8 / 20 years** of steady
+  work for **most** works; some works differ, and each work's rate is set when it is designed (owner). Written into
+  §4.2.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
