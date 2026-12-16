@@ -239,10 +239,12 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
   - **common jobs** (carpenter, farmer, baker, soldier, priest, smith): known to **everyone**;
   - **special jobs** (scout, engineer, fence, guild master): known only by people with a related background (a
     soldier knows scouts; a merchant knows fences).
-- **The default job list never fades** (owner, 2026-12-17): the job definitions a character knows from the start
-  are a memory that **cannot fade**. (Not yet decided: whether job definitions **learned later** in the story can
-  fade, question 6.) The **perceptions** made with it (*"Corin might be a scout"*) are ordinary memories and fade
-  as usual (proposal).
+- **Job knowledge never fades** (owner, 2026-12-17): the job definitions a character knows from the start, **and
+  those he learns later** in the story, are a memory that **cannot fade**. The **guesses** made with them (*"Corin
+  might be a scout"*) are ordinary memories and **fade as usual** (owner).
+- **Cost:** no problem. Job knowledge is limited by the number of jobs in the world (about 30–50 in Chapter 1, plus
+  invented ones), so it stops growing; it needs **no nightly fading check**; it can be stored as a list of job ids
+  (a few bytes per character).
 - **The lookup (no AI):** when he notices that someone is good at a work (he sees it, or is told), he checks the
   **signs** of the jobs he knows: *"Corin tracks well → Corin might be a scout"* (soldier background) or nothing (a
   baker sees only *"Corin is good at following tracks"*).
@@ -377,8 +379,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
    can be wrong? **Partly decided 2026-12-16:** two ways to recognize a skilled worker: seeing what he made, or
    watching him work (only with high work experience); higher experience is easier to recognize; it stays a
-   perception that can be wrong (owner). **Also decided 2026-12-17:** the **default job list never
-   fades** (owner). Still open: common vs special jobs; can job definitions learned later fade?
+   perception that can be wrong (owner). **Also decided 2026-12-17:** **job knowledge never fades**,
+   the default list and jobs learned later; guesses made with it fade as usual (owner). Still open: common vs
+   special jobs.
 7. **A new job becomes public** (§4.6): when about 5 people know it, or when a person with power accepts it?
    **Decided 2026-12-16 (related):** the player or an AI-played character can also make a **new title or post**,
    even **without authority** (owner). **Also decided 2026-12-16:** such a post is **real only for the people who
@@ -471,6 +474,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   (owner). Written into §4.3.
 - **2026-12-17:** **the default job list never fades** (part of Q6): the job-recognition knowledge a character
   starts with is a memory that **cannot fade** (owner). Written into §4.4.
+- **2026-12-17:** **job definitions learned later never fade** either; **guesses** made with the job list (*"Corin
+  might be a scout"*) **fade as usual** (owner). Written into §4.4.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
