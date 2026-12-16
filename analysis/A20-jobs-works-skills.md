@@ -266,6 +266,13 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
 2. **He watches him work.** Only when the worker has **high work experience**: his skill shows in how he works
    (sure hands, fast and clean). So even without seeing the finished violin, the watcher thinks *"his handwork is so
    skilful, he might be a carpenter"*. A beginner's work looks like ordinary work and tells nothing.
+   **It also depends on the watcher** (owner, 2026-12-17): his **related traits** and his own **work experience in
+   the same work**. People who are good at this work themselves **know how good the work is**: an old carpenter sees
+   at once that a young man planes like a master; a baker watching the same man sees only "a man planing wood".
+   How it works (proposal): the chance to recognize rises with the watcher's work level in that work (or a close
+   one), and with traits such as **Observant** (Oblivious lowers it); a watcher with no experience in the work needs
+   the worker to be **very** high before he notices anything. An expert's judgement is also **surer** ("sure" or
+   "fairly sure"; a layman's "unsure").
 - **Higher experience = easier to recognize**, and more likely to be judged "good". The result is still a
   **perception** and can be wrong (owner). How high "high" is, and the exact chances, are a **(proposal)** for later.
 
@@ -379,7 +386,8 @@ A character **cannot do a work he does not know.** He knows a work by:
    tell others he is one, and they believe it or not (owner, 2026-12-17).
 6. ~~**Recognition** (§4.4)~~: **Decided 2026-12-16/17:** **common jobs** are known to everyone (the **default job
    list**); **special jobs** only by people with a related background; a skilled worker is recognized by **seeing
-   what he made** or **watching him work** (only with high work experience); **job knowledge never fades**, but
+   what he made** or **watching him work** (only with high work experience, and it depends on the watcher's
+   related traits and own experience in that work); **job knowledge never fades**, but
    the **guesses** made with it fade as usual and can be wrong (owner).
 7. **A new job becomes public** (§4.6): when about 5 people know it, or when a person with power accepts it?
    **Decided 2026-12-16 (related):** the player or an AI-played character can also make a **new title or post**,
@@ -478,6 +486,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-17:** **common and special jobs** (the rest of Q6): everyone knows the **common jobs** (the default job
   list); only people with a **related background** know **special jobs** (owner). **Q6 is now decided.** Written
   into §4.4.
+- **2026-12-17:** **the watcher matters** (added to Q6): recognizing a skilled worker by watching him work depends on
+  the watcher's **related traits** and his own **experience in that work**: people who are good at this work know
+  how good the work is (owner). The numbers are a proposal. Written into §4.4.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

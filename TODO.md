@@ -383,7 +383,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     **a job is only a name** for recognition; both **can be faked**; *master carpenter* is a job name in the
     default list: he can claim it, others believe it or not (owner, 2026-12-17, A20 §4.3)
   - [x] **Solved** (2026-12-16/17) Q6: everyone knows **common jobs** (the default list), only a related background
-    knows **special jobs**; recognized by seeing what he made or watching him work; job knowledge never fades,
+    knows **special jobs**; recognized by seeing what he made or watching him work (it depends on the watcher's
+    related traits and own experience in that work, 2026-12-17); job knowledge never fades,
     guesses fade as usual (owner, A20 §4.4)
   - [x] **Solved** (2026-12-16) part of Q7: the player or an AI-played character can also make a **new title or
     post, even without authority** (owner, A20 §4.6)
