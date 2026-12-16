@@ -70,7 +70,7 @@ Question 1 (names) is answered by the A20 re-design: A10's numbers are **removed
 | | **Work experience** (A20) | **Skill** (this report) |
 |---|---|---|
 | What it is | How **practised** he is at one work | **What he has learned**: one piece of know-how, a strategy or a perk |
-| Form | 0–100 per work, grows each time he does the work | He has it or not; it also gains **skill experience** when used (owner, A20 point 10; A20 question 2) |
+| Form | A **work level 0–100** per work, with **experience points** under it that grow while he does the work (A20 §4.2) | He has it or not; it also gains **skill experience** when used (owner, A20 point 10; A20 question 2) |
 | Example | *Patrol* 35, *Craft wood* 60 | *Organize a patrol team*, *Stock until the next market day*, *Familiar with the area* |
 | How it is gained | Doing the work | A **chance** once work experience passes a threshold; a teacher; a book |
 

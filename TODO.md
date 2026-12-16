@@ -396,7 +396,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-16) part of Q5: a post is **given by a superior character** (AI-played); he judges by
     what he knows, not hidden numbers; knowing **which posts he can give** is a **skill**, given as a **default
     skill** at the start (the mayor: which posts, how many) (owner, A20 §4.3)
-  - [ ] Q5 the rest: which ranks are posts, and which come just from works and skills?
+  - [x] **Solved** (2026-12-16) the rest of Q5: **every rank is a post** given from above or by another authority
+    (guild master too); **a job is only a name** for recognition (farmer is a job); both **can be faked**. **Q5 is
+    decided** (owner, A20 §4.3)
   - [x] **Solved** (2026-12-16) part of Q6: two ways to recognize a skilled worker: **seeing what he made**, or
     **watching him work** (only with high work experience); a perception that can be wrong (owner, A20 §4.4)
   - [ ] Q6 the rest: common jobs known to all, special jobs by background?

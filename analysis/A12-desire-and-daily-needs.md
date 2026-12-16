@@ -486,9 +486,9 @@ needed**. Their ratio **r** = expected ÷ needed gives a base chance:
 | Kind | Expected | Needed | Obstacles (multiply) |
 |---|---|---|---|
 | **An amount** (earn, harvest, sell, save) | His normal gain per day (wage or output, A10; minus food and rent) × days | The amount | Bad times: war, a poor harvest ×0.7 |
-| **A rank or post** (sergeant, captain, master) | His field or skill level (A10) | The level the post needs | No free post ×0.3; a rival: × his standing (below) |
+| **A rank or post** (sergeant, captain, guild master) | How good the **superior** believes he is (his perception of his work, and trust) (A20 §4.3; A10's field levels are removed) | What the superior looks for in the post | No free post ×0.3; a rival: × his standing (below) |
 | **A person** (court, marry: A14) | His **perceived** attraction and affection from her | The level for the next stage (A14 §4.4) | Her family against it ×0.5; each step of rank between them ×0.5; a rival ×0.7 |
-| **A skill** (learn to read, master the sword) | His learning speed (A10) × days of practice | The skill level wanted | No teacher ×0.5 |
+| **A skill or a work level** (learn to read, master the sword) | His learning chance (A19 §4.6) or his work level and its pace (A20 §4.2) × days of practice | The skill, or the work level wanted | No teacher ×0.5 |
 | **Revenge or a fight** (§3.9.3) | His fighting power + allies | The target's power + guards | Cannot reach the target ×0.3 |
 
 **Standing against a rival** (for posts): 0.5 + (the decider's opinion of him − the opinion of the best rival) ÷

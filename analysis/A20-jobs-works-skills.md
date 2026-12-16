@@ -100,7 +100,7 @@ AI is needed.
 
 **No fixed levels (owner, 2026-12-16):** work experience has **no shared levels** (no apprentice / journeyman /
 master steps at 20 / 50 / 80 for every work). Instead:
-- **Each skill sets its own work-experience number** to open its learning chance (for example 35 for one skill, 70
+- **Each skill sets its own work level** to open its learning chance (for example 35 for one skill, 70
   for another). This is how **most works** open their skills.
 - **A few works** (not often) open some skills by **another situation** instead. What situations is a
   **(proposal)**: a story event, a teacher, owning a certain tool or place.
@@ -162,7 +162,7 @@ owner will find them, and set each work's rate, **as the works are designed**.
 - **Between chapters** (the time jump): each character gets the experience of the years that passed **at once**,
   by the work he did in that time (one calculation, no day-by-day simulation), plus a few skill chances (question
   12).
-- **Thresholds** (owner's point 8, changed 2026-12-16): **each skill entry says at which work-experience number it
+- **Thresholds** (owner's point 8, changed 2026-12-16): **each skill entry says at which work level it
   opens** the **chance** to learn it (A19 §4.6). No shared 20 / 50 / 80 levels.
 - **Experience helps the work itself** (owner, 2026-12-16): a higher number gives a better chance of success and
   better quality.
@@ -174,27 +174,44 @@ owner will find them, and set each work's rate, **as the works are designed**.
   survives a battle). Now it gives experience of the **work he was doing** at that moment (fighting on the wall),
   question 8.
 
-### 4.3 A job: a name with a list of works and skills (proposal)
-A job definition says **which works and skills** make a person that job, and at which **rank**:
+### 4.3 Jobs and ranks
+**Jobs and ranks are two different things (owner, 2026-12-16):**
 
-| Job and rank | Must know (works) | Must have (skills) | Signs others notice |
-|---|---|---|---|
-| **Junior carpenter** | Craft wood (experience 20) | *Joinery* | He makes tables, doors, carts |
-| **Master carpenter** | Craft wood (50) | *Joinery*, *Fine joinery* | Fine furniture; takes apprentices |
-| **Master engineer** | Craft wood (60), **iron craft** (40) | *Building siege engines* (to build a **ballista**) | He builds ballistas and cranes |
-| **Farmer** | Grow wheat (20), raise poultry (10) | — | He works fields, keeps chickens and ducks |
-| **Soldier** | Patrol (10), stand guard (10), drill (10) | — | He wears the lord's colours, patrols |
-| **Captain** | Patrol (50), command a squad (40) | *Organize a patrol team* | He leads soldiers |
-| **Scout** | Track (30), move quietly (20) | — | He is good at **tracking** |
+| | **Job** | **Rank** (a post) |
+|---|---|---|
+| What it is | A **name** people use to **recognize** what someone does (§4.4) | A **post** with power: captain, sergeant, guild master, mayor |
+| How you get it | By **doing the work**: if you farm, people see a farmer. No one gives it | Only **given from above**, by a **superior** or **another authority** (the lord, the mayor, the guild) |
+| Gives power? | **No.** It is only a label | **Yes**: the post's authority |
+| Can it be faked? | **Yes**: he can claim a job he does not have | **Yes**: he can claim a rank he was never given |
+
+- **Farmer is not a rank** (owner): it is a job. **Every rank is a post** given from above (owner).
+- **Guild master is a post** given from above, **or by another authority** (owner) (for example the guild itself).
+- **Faking (owner):** because jobs and ranks are known by **recognition**, a character can **pretend** to be a
+  captain or a doctor. **(Proposal):** the lie holds until someone who **knows the truth** checks: the lord who never
+  gave that post, a real member of the guild, or a person who sees he cannot do the work. A **forged commission**
+  (ITEMS.md §3.9) makes a false rank more believable.
+
+**A job definition (proposal):** says which **works and skills** people expect, and the **signs** others notice. It is
+used for recognition, not as a limit. **A rank definition (proposal):** says what the **superior looks for** (a
+captain should know *Patrol* well and have *Organize a patrol team*); the superior still **chooses**.
+
+| Name | Job or rank? | Expected works | Expected skills | Signs others notice |
+|---|---|---|---|---|
+| **Carpenter** | Job | Craft wood (level 20) | *Joinery* | He makes tables, doors, carts |
+| **Master carpenter** | Job (a name for a very good carpenter, proposal) | Craft wood (50) | *Joinery*, *Fine joinery* | Fine furniture; takes apprentices |
+| **Master engineer** | Job (proposal) | Craft wood (60), **iron craft** (40) | *Building siege engines* (to build a **ballista**) | He builds ballistas and cranes |
+| **Farmer** | Job | Grow wheat (20), raise poultry (10) | — | He works fields, keeps chickens and ducks |
+| **Soldier** | Job | Patrol (10), stand guard (10), drill (10) | — | He wears the lord's colours, patrols |
+| **Scout** | Job | Track (30), move quietly (20) | — | He is good at **tracking** |
+| **Sergeant** | **Rank** (given by the captain, proposal) | Patrol (30), drill (30) | — | He gives soldiers orders |
+| **Captain** | **Rank** (given by the lord) | Patrol (50), command a squad (40) | *Organize a patrol team* | He leads soldiers |
+| **Guild master** | **Rank** (given from above or by another authority, owner) | The guild's works, high | — | He leads the guild |
+| **Apprentice** | **Rank** (a place given by a master, proposal) | — | — | He works and learns in a master's shop |
 
 - **Anyone can do any work he knows** (owner's point 6). A soldier who knows *Craft wood* can make a table; he is not
   a carpenter by **job**, but people who see it may **think** he could be one.
-- **A post is different from a job (proposal).** Some ranks are **posts** given by someone with power: the lord
-  makes a captain, the guild makes a master. The job definition says what is **needed** (the captain needs *Organize
-  a patrol team*); the person with power still **chooses**. Other jobs need no one's approval: if you farm, you are
-  a farmer.
 - **Posts are given by a superior (owner, 2026-12-16):** a rank such as captain is **given by a superior
-  character** (the lord, the mayor, the guild master). In Chapter 1 and in later chapters, these superiors are
+  character** (the lord, the mayor, the guild master) or another authority. In Chapter 1 and in later chapters, these superiors are
   **AI-played characters** (owner).
   - **He judges by what he knows (owner agreed):** the superior does **not** see the hidden numbers. He chooses by
     what he has **seen** the person do, what he has **heard** about him (his **perceptions**, §4.4), and how much he
@@ -293,6 +310,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 | A13 | *"his lifestyle skill"* → a work he likes |
 | A18 | Bargaining and Appraising become works or skills (question 10); *related people* = those who know the item's works |
 | A19 | Skills open by **work experience thresholds** (done in A19 already) |
+| A10 §4.2 | The job list: **sergeant, captain, knight** (and apprentice) move to a separate **list of ranks**; the "Rank" number on jobs is removed (owner 2026-12-16: every rank is a post) |
+| A12 §3.7.1 | The chance to get **a rank or post**: from the **superior's perception** of him (his work as seen, trust), not A10's field level |
+| PLAN.md §2 (pillar 1), §6.4 | "Rank is earned, never given" → **rank is given by a superior** for merit and favour; the player **starts without** it |
+| ITEMS.md §3.9 | A **forged commission** helps a character fake a rank |
 | PLAN.md §6.1 | The five **core skills** (Diplomacy, Martial, …): keep, replace or work out from work experience? (A10 Q10, still open) |
 | ITEMS.md §5 | Recipes are used inside works; know-how skills unlock them |
 | PLAN.md, STORY.md | The game covers **about 20 game years**; time jumps between chapters (PLAN.md open questions 1–2, STORY.md §2) |
@@ -347,8 +368,10 @@ A character **cannot do a work he does not know.** He knows a work by:
    power (captain, guild master)? **Partly decided 2026-12-16:** a post is **given by a superior character**, who
    is AI-played; he judges by what he **knows** (seen, heard, trust), not hidden numbers; knowing **which posts he
    can give** is a **skill**; at the start, characters like the mayor get it as a **default skill** that lists the
-   posts and how many (owner). Still open: which ranks are posts, and which come just from works and skills (a
-   farmer)?
+   posts and how many (owner). **Also decided 2026-12-16:** **every rank is a post** given from above or by another
+   authority (guild master too); **a job is only a name for recognition** (farmer is a job, not a rank); both a job
+   and a rank **can be faked** (owner). **Q5 is decided.** (Whether *master carpenter* is only a job name is a
+   proposal.)
 6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
    can be wrong? **Partly decided 2026-12-16:** two ways to recognize a skilled worker: seeing what he made, or
    watching him work (only with high work experience); higher experience is easier to recognize; it stays a
@@ -419,6 +442,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-16:** **example, the new captain** (owner): the previous captain dislikes him and will not teach him, so
   he learns from a **book in the library**, from **other people**, or by **watching** the previous captain work.
   Written into §4.3.
+- **2026-12-16:** **jobs and ranks** (the rest of Q5): **farmer is not a rank**; **every rank is a post** given by a
+  superior **or another authority** (a guild master too); **a job is only a name** for recognition, with no power;
+  because both are known by recognition, a character **can fake** a job or a rank (owner). **Q5 is now decided.**
+  Written into §4.3; other documents to change are listed in §4.8.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
