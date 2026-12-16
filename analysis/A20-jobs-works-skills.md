@@ -194,12 +194,11 @@ A character **cannot do a work he does not know.** He knows a work by:
 7. Remove A10's experience system; keep its job list (§4.7).
 
 ## 6. Questions for the owner
-1. **The three words** (§2): job, work, skill, each with one meaning: OK? **Decided 2026-12-16: yes** (owner).
-2. **Skill experience** (point 10): what does it do? (a) a skill has **levels** (novice, good, master) that make its
-   effect stronger; (b) skill experience only opens **better skills** that need it; (c) both?
-   **Decided 2026-12-16: both, by kind** (owner): it makes the skill work better (know-how: fewer failures, better
-   quality; perk: less extra Tiredness; strategy: chosen more often after successes), and enough of it may teach an
-   advanced skill. Details in [A19 §4.9](A19-skill-system.md).
+1. ~~**The three words** (§2)~~: **Decided 2026-12-16:** yes, **job**, **work** and **skill** each have one
+   meaning (owner).
+2. ~~**Skill experience** (point 10)~~: **Decided 2026-12-16:** both, by kind: it makes the skill work better
+   (know-how: fewer failures, better quality; perk: less extra Tiredness; strategy: chosen more often after
+   successes), and enough of it may teach an advanced skill. Details in [A19 §4.9](A19-skill-system.md) (owner).
 3. **How big is a work** (§4.1): a few broad works per job (*Craft wood*, with many recipes inside), or many small
    works (*make a table*, *make a door*)?
 4. **Work experience** (§4.2): 0–100, +1 per finished work, thresholds 20 / 50 / 80; fades slowly if unused?
