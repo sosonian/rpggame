@@ -386,7 +386,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     knows **special jobs**; recognized by seeing what he made or watching him work (it depends on the watcher's
     related traits and own experience in that work, 2026-12-17); job knowledge never fades,
     guesses fade as usual (owner, A20 §4.4)
-  - [x] **Solved** (2026-12-16/17) Q7: anyone can make a new title or post, real for those who accept it, official
+  - [x] **Solved** (2026-12-16/17) Q7: the player or an AI-played character (**not** rule-run ones) can make a new title or post, real for those who accept it, official
     when power accepts it; he must persuade people; a new **job name** spreads **person by person** only (option D),
     no switch to common knowledge, not even at the next chapter (owner, A20 §4.6)
   - [ ] Q8 hard moments give experience of the work he was doing?

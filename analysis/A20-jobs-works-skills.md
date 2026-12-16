@@ -295,6 +295,9 @@ A character **cannot do a work he does not know.** He knows a work by:
   needs and teaches, and for a job the **works and skills** that make it.
 - **An AI-played character** can do the same: the AI writes it, and the **rules check it** (only existing actions,
   in a sensible order), as for ideas (IDEAS.md §3.2–3.3).
+- **Only the player and AI-played characters** can create a new job, work, title or post. **Rule-run (non-AI)
+  characters cannot** (owner, 2026-12-17). They can still **learn** and use one that others made, and **accept** a
+  title or post.
 - **It is not real until others know** (owner): at first it lives only in the creator's memory. It **spreads** like
   any knowledge: he tells people, teaches the work, or others see him do it.
   - A new **work** is real for each person who **knows** it (he can do it).
@@ -391,7 +394,8 @@ A character **cannot do a work he does not know.** He knows a work by:
    what he made** or **watching him work** (only with high work experience, and it depends on the watcher's
    related traits and own experience in that work); **job knowledge never fades**, but
    the **guesses** made with it fade as usual and can be wrong (owner).
-7. ~~**A new job becomes public** (§4.6)~~: **Decided 2026-12-16/17:** anyone, even **without authority**, can make a
+7. ~~**A new job becomes public** (§4.6)~~: **Decided 2026-12-16/17:** the **player or an AI-played character** (not rule-run characters),
+   even **without authority**, can make a
    **new title or post**; it is real **only for those who accept it** and becomes **official** when a **person
    with power** accepts it; he must **persuade** people. A new **job name** only **spreads person by person**
    (option D) and never becomes "common" by a rule, not even at the next chapter: the people who know it carry it
@@ -497,6 +501,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-17:** **a new job name** (the rest of Q7): option **D**: it spreads **person by person** only; no
   switch makes it common knowledge, **even at the time jump to the next chapter**; it lasts in the memory of the
   people who know it, and they bring it into the next chapter (owner). **Q7 is now decided.** Written into §4.6.
+- **2026-12-17:** **who can create** (correction to Q7): only the **player** and **AI-played characters** can make a
+  new job, work, title or post; **rule-run characters cannot** (they can learn, use and accept them) (owner).
+  Written into §4.6.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
