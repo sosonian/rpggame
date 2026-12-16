@@ -379,8 +379,11 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     sets its own work-experience number to open; a few works open skills another way; the number gives success
     chance and quality (owner, A20 §4.2)
   - [x] **Solved** (2026-12-16) part of Q4: an unused work **slowly fades** (owner, A20 §4.2)
-  - [ ] Q4 the rest: scale 0–100, about 20 / 50 / 80 after 2 / 8 / 20 years of steady work; fading after about a
-    year unused, never below half?
+  - [x] **Solved** (2026-12-16) part of Q4: work experience is a **work level** with **experience points** under it;
+    to level up he must do enough work; each next level needs more points; the gain is **different for each work**
+    (owner, A20 §4.2)
+  - [ ] Q4 the rest: levels 0–100 or 1–99 / 1–100? about level 20 / 50 / 80 after 2 / 8 / 20 years of steady work;
+    points per time unit and the rate per work; fading after about a year unused, never below half?
   - [ ] Q5 job ranks by works and skills; some ranks are posts given by someone with power?
   - [x] **Solved** (2026-12-16) part of Q6: two ways to recognize a skilled worker: **seeing what he made**, or
     **watching him work** (only with high work experience); a perception that can be wrong (owner, A20 §4.4)
