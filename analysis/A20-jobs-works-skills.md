@@ -82,8 +82,13 @@ AI is needed.
 - **AI-played characters and the player** go faster only through **story events** (a master takes him on, a
   battle, a rare book). The rules stay the same for everyone; the owner will plan events that make the story
   astonishing.
-- **Chapter 1 lasts about one game month.** In it, **most people learn 1 skill; a few learn 2.** (This matches the
-  learning chance in A19 §4.6: about 1 in 30 per working day for a common skill.)
+- **Chapter 1 lasts about one game month.** In it, **most people learn about 2 skills**: one from their **main
+  work**, and one from **side work or daily life** (cooking, mending, a second job) (owner, changed 2026-12-16;
+  before: "most 1, a few 2", because in real life a person can learn more than one thing in a month).
+  **Traits change it:** some traits let a character learn **3 or more** in the month; other traits make him learn
+  **only 1, or none** (owner). Trait names, for example **Quick Learner** and **Slow Learner** or **Lazy**, are a
+  **(proposal)**. (The learning chances in A19 §4.6, about 1 in 30 per working day for a common skill, must be
+  checked against this: A19 Q4.)
 - **Skill experience grows faster than work experience** (A19 §4.9). So the player sees short-term progress in his
   skills (a better lyre each week), while the work (*Craft wood*) grows slowly over years.
 - **Exact numbers are hidden.** The player sees only level names (novice, apprentice, journeyman, master) or a
@@ -231,7 +236,8 @@ A character **cannot do a work he does not know.** He knows a work by:
 4. **Work experience** (§4.2): 0–100, +1 per finished work, thresholds 20 / 50 / 80; fades slowly if unused?
    **Partly decided 2026-12-16:** the game covers about **20 years**, chapters are not continuous; a master takes
    **the whole game** for a rule-run character, faster for the player and AI-played characters through **story
-   events**; Chapter 1 (one month): most people learn 1 skill, a few 2; **skill experience grows faster** than work
+   events**; Chapter 1 (one month): most people learn **about 2 skills** (main work + side work or daily life), traits
+   make it 3+ or 1–0 (changed 2026-12-16); **skill experience grows faster** than work
    experience; exact numbers are hidden, seen only with the trait **Chosen One** (owner). Still open: the numbers
    (0–100; 20 / 50 / 80 after about 2 / 8 / 20 years; fading).
 5. **Job ranks and posts** (§4.3): ranks defined by works and skills; some ranks are posts given by someone with
@@ -264,8 +270,11 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-16:** **the pace of experience** (part of Q4): the game covers about **20 game years**, and time between
   chapters is **not continuous**. Becoming a master takes **the whole game time** for a rule-run character; AI-played
   characters and the player go faster through **story events**. In Chapter 1 (one game month) most people learn
-  **1 skill**, a few **2**. **Skill experience grows faster than work experience.** Exact numbers are hidden; the
+  **1 skill**, a few **2** (changed later the same day, see below). **Skill experience grows faster than work experience.** Exact numbers are hidden; the
   trait **Chosen One** lets the player see them (owner). Written into §4.2.
+- **2026-12-16 (changed):** **skills learned in Chapter 1**: most people learn **about 2 skills**, one from their
+  main work and one from side work or daily life. Some **traits** let a character learn 3 or more; other traits make
+  him learn only 1 or none (owner). This replaces "most 1, a few 2". Written into §4.2.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
