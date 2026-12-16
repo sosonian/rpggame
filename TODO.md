@@ -388,7 +388,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     level**, never a whole level (owner, A20 §4.2)
   - [x] **Solved** (2026-12-16) part of Q4: the **default pace** is about level 20 / 50 / 80 after 2 / 8 / 20 years
     of steady work for most works; some works differ, their rates set as each work is designed (owner, A20 §4.2)
-  - [ ] Q4 the rest: points per time unit; fading starts after about a year unused, and how fast?
+  - [x] **Solved** (2026-12-16) part of Q4: **1 point per time unit** (10 game minutes) × the work's rate; model: a
+    craftsman, 10 hours a day, reaches level 20 in 2 years; each next level needs more points; fading **starts after
+    one game year** unused (owner, A20 §4.2)
+  - [ ] Q4 the rest: how fast fading drains (tune by testing in play)
   - [ ] Q5 job ranks by works and skills; some ranks are posts given by someone with power?
   - [x] **Solved** (2026-12-16) part of Q6: two ways to recognize a skilled worker: **seeing what he made**, or
     **watching him work** (only with high work experience); a perception that can be wrong (owner, A20 §4.4)
