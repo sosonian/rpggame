@@ -60,17 +60,18 @@ And two more words, already in use:
 A work is one entry in a data file, like a recipe (ITEMS.md §5) or a plan (A08). The rules run it step by step; no
 AI is needed.
 
-| Part | Example: **Patrol the walls** | Example: **Make a wooden table** |
+| Part | Example: **Patrol the walls** | Example: **Craft wood** (here making a table, one of its recipes) |
 |---|---|---|
 | **Steps** (actions) | `walk` gate → armoury, `observe`; `walk` armoury → barracks door, `observe` | get timber, `walk` to the workshop, `make` (the table recipe), `rest` |
 | **Needs** | — (anyone who knows it) | tools (saw, plane), a workshop, timber; know-how skill *Joinery* (A19) |
 | **Time** | about 2 game hours | about 1 game day |
-| **Gives** | patrol experience; may spot people and events (`observe`) | a table; table-making experience |
+| **Gives** | patrol experience; may spot people and events (`observe`) | a table; **Craft wood** experience |
 | **Quality / success** | how much he notices: by his work experience, traits (Observant), skills (*Familiar with the area*) | the table's quality: by his work experience, skills, tools, materials, traits (ITEMS.md §4.2) |
 | **Skills it can teach** (A19) | *Familiar with the area* (at experience 20), *Organize a patrol team* (at 50) | *Fine joinery* (at 40), *Building a cart* (at 60, needs *Joinery*) |
 
-- **Works can be general or narrow.** *Craft wood* can be one big work, or many small ones (make a table, make a
-  door). Proposal: a few **broad works** per job for Chapter 1, each with several recipes inside (question 3).
+- **Works are broad** (decided 2026-12-16, question 3): a few **broad works** per job, each with **many recipes
+  inside**. *Craft wood* is one work; making a table, a door or a cart are recipes in it (ITEMS.md §5), opened by
+  know-how skills (A19). Work experience is for the whole work (*Craft wood* 60), not for each item.
 - **A work can be done for oneself, for a master, or for pay.** That is the job's business, not the work's.
 
 ### 4.2 Work experience (proposal)
@@ -199,8 +200,8 @@ A character **cannot do a work he does not know.** He knows a work by:
 2. ~~**Skill experience** (point 10)~~: **Decided 2026-12-16:** both, by kind: it makes the skill work better
    (know-how: fewer failures, better quality; perk: less extra Tiredness; strategy: chosen more often after
    successes), and enough of it may teach an advanced skill. Details in [A19 §4.9](A19-skill-system.md) (owner).
-3. **How big is a work** (§4.1): a few broad works per job (*Craft wood*, with many recipes inside), or many small
-   works (*make a table*, *make a door*)?
+3. ~~**How big is a work** (§4.1)~~: **Decided 2026-12-16:** a few **broad works** per job (*Craft wood*, with
+   many recipes inside), not many small works (owner).
 4. **Work experience** (§4.2): 0–100, +1 per finished work, thresholds 20 / 50 / 80; fades slowly if unused?
 5. **Job ranks and posts** (§4.3): ranks defined by works and skills; some ranks are posts given by someone with
    power (captain, guild master)?
@@ -223,6 +224,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   document, as in §2 (owner).
 - **2026-12-16:** **skill experience** (Q2): **both**: it makes the skill work better, in a different way for each
   kind, and enough of it may teach an **advanced skill** (owner; written into A19 §4.9).
+- **2026-12-16:** **how big is a work** (Q3): **broad works**, a few per job, each with many recipes inside (*Craft
+  wood*: tables, doors, carts) (owner). Written into §4.1.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

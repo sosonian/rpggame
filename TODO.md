@@ -369,7 +369,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-16) Q2: **both, by kind**: know-how (lyre: fewer failures, better quality; a harp needs
     lyre experience), perk (Hawk Eye: extra Tiredness at first, falling to nothing), strategy (doubted at first,
     chosen more often after successes); enough experience may teach an advanced skill (owner, A19 §4.9)
-  - [ ] Q3 how big is a work: a few broad works (*Craft wood*) or many small ones (*make a table*)?
+  - [x] **Solved** (2026-12-16) Q3: **broad works**, a few per job, many recipes inside (*Craft wood*) (owner)
   - [ ] Q4 work experience 0–100, +1 per finished work, thresholds 20 / 50 / 80, fades slowly?
   - [ ] Q5 job ranks by works and skills; some ranks are posts given by someone with power?
   - [ ] Q6 recognition: common jobs known to all, special jobs by background; a perception that can be wrong?
