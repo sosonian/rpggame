@@ -382,8 +382,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-16) part of Q4: work experience is a **work level** with **experience points** under it;
     to level up he must do enough work; each next level needs more points; the gain is **different for each work**
     (owner, A20 §4.2)
-  - [ ] Q4 the rest: levels 0–100 or 1–99 / 1–100? about level 20 / 50 / 80 after 2 / 8 / 20 years of steady work;
-    points per time unit and the rate per work; fading after about a year unused, never below half?
+  - [x] **Solved** (2026-12-16) part of Q4: levels **0 to 100**; fading **only drains points inside the current
+    level**, never a whole level (owner, A20 §4.2)
+  - [ ] Q4 the rest: about level 20 / 50 / 80 after 2 / 8 / 20 years of steady work? points per time unit and the
+    rate per work; fading starts after about a year unused, and how fast?
   - [ ] Q5 job ranks by works and skills; some ranks are posts given by someone with power?
   - [x] **Solved** (2026-12-16) part of Q6: two ways to recognize a skilled worker: **seeing what he made**, or
     **watching him work** (only with high work experience); a perception that can be wrong (owner, A20 §4.4)

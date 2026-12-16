@@ -117,16 +117,19 @@ master steps at 20 / 50 / 80 for every work). Instead:
 - These levels are **numbers only**. They are **not** the shared named steps removed above (apprentice /
   journeyman / master): each skill still sets its **own** level to open (§4.2 above), and the exact level is still
   hidden (Chosen One).
+- **Levels 0 to 100** (owner, 2026-12-16). 0 = he knows the work but has no practice yet.
+- **Fading only drains points inside the level** (owner, 2026-12-16): a character **never loses a level**. Unused
+  work loses experience points, but never below the **start of his current level**. (This also removes the weak
+  point "losing a level feels harsh", below.)
 - **Details (proposal):**
-  - levels **0 to 100** (0 = never done it); the owner asked "1 to 99 or 1 to 100": still open;
   - experience points are a **whole number** that only goes up while he works: for example **+1 for each time unit**
     (10 game minutes) of work, times the work's rate. Whole numbers never get lost to rounding;
   - a **table per work** (or one curve with a rate per work) says how many points each level needs, tuned so that
     steady work gives about the levels below (20 / 50 / 80);
-  - **fading** lowers the points, never below half of his highest points.
+  - **fading** starts after about a game year unused, and drains points slowly.
 - **Weak points (told to the owner):** many curves and rates to tune by testing; after many years, older people may
-  all reach high levels and look alike; losing a **level** by fading may feel harsher to the player than a small
-  number going down.
+  all reach high levels and look alike. (A third one, "losing a level by fading feels harsh", is solved: levels are
+  never lost.)
 
 **Numbers (proposal), set by game years:**
 - **Levels 0 to 100** per work (above). The gain per finished work is **small** and **shrinks near the top**. It is set so that
@@ -144,7 +147,8 @@ master steps at 20 / 50 / 80 for every work). Instead:
 - **Experience helps the work itself** (owner, 2026-12-16): a higher number gives a better chance of success and
   better quality.
 - **Fading (owner, 2026-12-16):** work experience **not used slowly fades**; "it is natural" (owner). The details
-  are a **(proposal)**: it starts after about a game year unused, and never falls below half.
+  are partly decided: it drains only the points **inside the current level**, never a whole level (owner,
+  2026-12-16, above). When it starts (after about a game year unused) and how fast is a **(proposal)**.
 - **Hard moments** (A09 §4.11.1, 3c): the old rule gave **field** experience for a hard moment (a farm boy who
   survives a battle). Now it gives experience of the **work he was doing** at that moment (fighting on the wall),
   question 8.
@@ -288,9 +292,10 @@ A character **cannot do a work he does not know.** He knows a work by:
    number to open, a few works open skills another way; the number gives success chance and quality, and helps
    recognition (owner); an **unused work slowly fades** (owner). **Also decided 2026-12-16:** work experience is a
    **work level** with **experience points** under it; to level up he must do enough work; each next level needs
-   more points; the gain is **different for each work** (owner). Still open: levels 0–100 or 1–99 / 1–100; the
-   pace (about level 20 / 50 / 80 after 2 / 8 / 20 years); points per time unit and the rate per work; the fading
-   details (after a year unused; never below half?).
+   more points; the gain is **different for each work** (owner). **Also decided 2026-12-16:** levels **0 to 100**;
+   fading drains only the points **inside the current level**, never a whole level (owner). Still open: the pace
+   (about level 20 / 50 / 80 after 2 / 8 / 20 years); points per time unit and the rate per work; when fading starts
+   (after about a year unused?) and how fast.
 5. **Job ranks and posts** (§4.3): ranks defined by works and skills; some ranks are posts given by someone with
    power (captain, guild master)?
 6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
@@ -342,6 +347,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   years, so work experience is a **level** with **experience points** under it. To **level up**, a character must do
   enough work; each next level needs more points; the gain is **not the same for every work** (owner). The range,
   the curve and the rates are a proposal. Written into §4.2.
+- **2026-12-16:** **level range and fading** (part of Q4): levels go from **0 to 100**. Fading **only drains the
+  points inside the current level**: a character never loses a level (owner). Written into §4.2.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
