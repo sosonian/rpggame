@@ -269,7 +269,7 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
    **It also depends on the watcher** (owner, 2026-12-17): his **related traits** and his own **work experience in
    the same work**. People who are good at this work themselves **know how good the work is**: an old carpenter sees
    at once that a young man planes like a master; a baker watching the same man sees only "a man planing wood".
-   How it works (proposal): the chance to recognize rises with the watcher's work level in that work (or a close
+   How it works (approved by the owner, 2026-12-17): the chance to recognize rises with the watcher's work level in that work (or a close
    one), and with traits such as **Observant** (Oblivious lowers it); a watcher with no experience in the work needs
    the worker to be **very** high before he notices anything. An expert's judgement is also **surer** ("sure" or
    "fairly sure"; a layman's "unsure").
@@ -488,7 +488,10 @@ A character **cannot do a work he does not know.** He knows a work by:
   into §4.4.
 - **2026-12-17:** **the watcher matters** (added to Q6): recognizing a skilled worker by watching him work depends on
   the watcher's **related traits** and his own **experience in that work**: people who are good at this work know
-  how good the work is (owner). The numbers are a proposal. Written into §4.4.
+  how good the work is (owner). Written into §4.4.
+- **2026-12-17:** **how the watcher's judgement works** approved (owner): the chance rises with his level in that
+  work (or a close one) and with **Observant** (Oblivious lowers it); with no experience he notices only a **very**
+  high worker; an expert's judgement is surer ("sure" or "fairly sure"), a layman's "unsure". Written into §4.4.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
