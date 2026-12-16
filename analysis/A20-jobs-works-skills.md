@@ -198,7 +198,7 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
 | Name | Job or rank? | Expected works | Expected skills | Signs others notice |
 |---|---|---|---|---|
 | **Carpenter** | Job | Craft wood (level 20) | *Joinery* | He makes tables, doors, carts |
-| **Master carpenter** | Job (a name for a very good carpenter, proposal) | Craft wood (50) | *Joinery*, *Fine joinery* | Fine furniture; takes apprentices |
+| **Master carpenter** | Job: a name for a very good carpenter, in the **default job list** for recognition (owner, 2026-12-17). He can **say** he is a master carpenter; others **believe it or not** | Craft wood (50) | *Joinery*, *Fine joinery* | Fine furniture; takes apprentices |
 | **Master engineer** | Job (proposal) | Craft wood (60), **iron craft** (40) | *Building siege engines* (to build a **ballista**) | He builds ballistas and cranes |
 | **Farmer** | Job | Grow wheat (20), raise poultry (10) | — | He works fields, keeps chickens and ducks |
 | **Soldier** | Job | Patrol (10), stand guard (10), drill (10) | — | He wears the lord's colours, patrols |
@@ -368,8 +368,8 @@ A character **cannot do a work he does not know.** He knows a work by:
 5. ~~**Job ranks and posts** (§4.3)~~: **Decided 2026-12-16:** **every rank is a post** given by a superior
    (AI-played) or another authority (a guild master), who judges by what he **knows**, not hidden numbers; knowing
    **which posts he can give** is a skill (a **default skill** for the mayor at the start); **a job is only a name**
-   for recognition (farmer is a job, not a rank); both **can be faked** (owner). (Whether *master carpenter* is only
-   a job name is still a proposal.)
+   for recognition (farmer is a job, not a rank); both **can be faked** (owner). *Master carpenter* is **a job name**, in the **default job list** for recognition; a character can
+   tell others he is one, and they believe it or not (owner, 2026-12-17).
 6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
    can be wrong? **Partly decided 2026-12-16:** two ways to recognize a skilled worker: seeing what he made, or
    watching him work (only with high work experience); higher experience is easier to recognize; it stays a
@@ -461,6 +461,9 @@ A character **cannot do a work he does not know.** He knows a work by:
   level from **one curve** through the totals (level 20 = 36,000, 50 = 144,000, 80 = 360,000); points added at the
   **end of a stretch of work**; trait names **Quick Learner**, **Slow Learner** (and **Lazy**); the other situations
   that open a skill: a **story event**, a **teacher**, owning a certain **tool or place**.
+- **2026-12-17:** **master carpenter** (the last part of Q5): it is a **job name**, and it is in the **default job
+  list** for recognition. A character can **tell** others he is a master carpenter; they **believe it or not**
+  (owner). Written into §4.3.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

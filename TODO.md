@@ -380,7 +380,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     exact numbers only with **Chosen One** (owner, A20 §4.2)
   - [x] **Solved** (2026-12-16) Q5: **every rank is a post** given by a superior (AI-played) or another authority,
     who judges by what he knows; knowing which posts he can give is a skill (a default skill for the mayor);
-    **a job is only a name** for recognition; both **can be faked** (owner, A20 §4.3)
+    **a job is only a name** for recognition; both **can be faked**; *master carpenter* is a job name in the
+    default list: he can claim it, others believe it or not (owner, 2026-12-17, A20 §4.3)
   - [x] **Solved** (2026-12-16) part of Q6: two ways to recognize a skilled worker: **seeing what he made**, or
     **watching him work** (only with high work experience); a perception that can be wrong (owner, A20 §4.4)
   - [ ] Q6 the rest: common jobs known to all, special jobs by background?
