@@ -120,7 +120,8 @@ master steps at 20 / 50 / 80 for every work). Instead:
   opens** the **chance** to learn it (A19 §4.6). No shared 20 / 50 / 80 levels.
 - **Experience helps the work itself** (owner, 2026-12-16): a higher number gives a better chance of success and
   better quality.
-- **Fading (proposal):** work experience not used for a long time (a game year) slowly falls, never below half.
+- **Fading (owner, 2026-12-16):** work experience **not used slowly fades**; "it is natural" (owner). The details
+  are a **(proposal)**: it starts after about a game year unused, and never falls below half.
 - **Hard moments** (A09 §4.11.1, 3c): the old rule gave **field** experience for a hard moment (a farm boy who
   survives a battle). Now it gives experience of the **work he was doing** at that moment (fighting on the wall),
   question 8.
@@ -262,8 +263,8 @@ A character **cannot do a work he does not know.** He knows a work by:
    experience; exact numbers are hidden, seen only with the trait **Chosen One** (owner). **Also decided
    2026-12-16:** **no shared levels** (no apprentice / journeyman / master); each skill sets its own experience
    number to open, a few works open skills another way; the number gives success chance and quality, and helps
-   recognition (owner). Still open: the scale and pace (0–100; about 20 / 50 / 80 after 2 / 8 / 20 years) and
-   fading.
+   recognition (owner); an **unused work slowly fades** (owner). Still open: the scale and pace (0–100; about
+   20 / 50 / 80 after 2 / 8 / 20 years), and the fading details (after a year unused; never below half?).
 5. **Job ranks and posts** (§4.3): ranks defined by works and skills; some ranks are posts given by someone with
    power (captain, guild master)?
 6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
@@ -308,6 +309,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-16:** **recognition linked to work experience** (part of Q6): two ways to recognize a skilled worker:
   **seeing what he made** (a fine violin), or **watching him work**, which works only when his work experience is
   **high**. It stays a perception that can be wrong (owner). Written into §4.4.
+
+- **2026-12-16:** **fading** (part of Q4): an unused work **slowly fades**, because it is natural (owner). The
+  details (after about a year; never below half) are still a proposal. Written into §4.2.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
