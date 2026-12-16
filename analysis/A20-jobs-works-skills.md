@@ -13,7 +13,7 @@
 The owner re-designs how jobs work. A job no longer **limits** what a character does, and the A10 experience system
 (fields and numbered skills) is **removed**. In its place come three clear things: **jobs**, **works** and **skills**.
 
-## 2. The three words (owner, 2026-12-14)
+## 2. The three words (owner, 2026-12-14; decided 2026-12-16)
 These three words now have one meaning each, in every document:
 
 | Word | What it is | Example | Has a number? |
@@ -194,7 +194,7 @@ A character **cannot do a work he does not know.** He knows a work by:
 7. Remove A10's experience system; keep its job list (§4.7).
 
 ## 6. Questions for the owner
-1. **The three words** (§2): job, work, skill, each with one meaning: OK?
+1. **The three words** (§2): job, work, skill, each with one meaning: OK? **Decided 2026-12-16: yes** (owner).
 2. **Skill experience** (point 10): what does it do? (a) a skill has **levels** (novice, good, master) that make its
    effect stronger; (b) skill experience only opens **better skills** that need it; (c) both?
 3. **How big is a work** (§4.1): a few broad works per job (*Craft wood*, with many recipes inside), or many small
@@ -217,6 +217,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   experience**, and past a threshold a chance to learn **skills**; a job links several works; skills gain
   experience by use; characters can **create new jobs and works**, which are real only once others know them;
   **the A10 experience system is removed**, its job list is kept (owner).
+- **2026-12-16:** **the three words** (Q1): **job**, **work** and **skill** each have **one meaning** in every
+  document, as in §2 (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

@@ -1,6 +1,6 @@
 # To-do: questions not decided yet
 
-The owner's list of open questions from the analysis reports. Updated: **2026-12-14**.
+The owner's list of open questions from the analysis reports. Updated: **2026-12-16**.
 
 - `[ ]` = still open. `[x] **Solved**` = decided (with the date and the answer).
 - When a question is decided, it is marked here **and** recorded in its report.
@@ -361,7 +361,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   action) with **work experience**; past a threshold, a chance to learn **skills** (A19); characters can create new
   jobs and works, real once others know them; A10's experience system is removed, its job list kept
 - [ ] Answer A20's questions (§6):
-  - [ ] Q1 the three words: **job**, **work**, **skill**, one meaning each?
+  - [x] **Solved** (2026-12-16) Q1: yes, **job**, **work** and **skill** have one meaning each (A20 §2) (owner)
   - [ ] Q2 skill experience: skill levels, opening better skills, or both?
   - [ ] Q3 how big is a work: a few broad works (*Craft wood*) or many small ones (*make a table*)?
   - [ ] Q4 work experience 0–100, +1 per finished work, thresholds 20 / 50 / 80, fades slowly?
