@@ -170,11 +170,19 @@ owner will find them, and set each work's rate, **as the works are designed**.
   are partly decided: it drains only the points **inside the current level**, never a whole level (owner,
   2026-12-16, above); it starts after **one game year** unused and drains to the level's start in **half a year**
   (owner).
-- **Hard moments give a trait, not work experience** (owner, 2026-12-17, question 8). A hard moment is a related
+- **Hard moments give a trait, and work experience too** (owner, 2026-12-17, question 8). A hard moment is a related
   outcome he lives through or sees (A09 §4.11.1): a battle, a friend killed beside him. If he **survives it and is
   not broken** (his value and trait did not turn), he **gains a related trait**. That trait gives him a **high
   chance to pass through the next related hard moment** (the next battle). This replaces the old **field**
-  experience (A09 §4.11.1, 3c). Work experience stays only for how **good** he is at the work.
+  experience (A09 §4.11.1, 3c).
+  - **He also gains related work experience** (owner, 2026-12-17): *"if someone survives a battle, he must learn
+    something from it."* The experience goes to the **work he was doing** (the farm boy: *Defend the wall*).
+    So the **trait** makes him **steadier**, and the **work experience** makes him a little **better** at the work.
+  - **How much (proposal):** much more than the time alone gives (a few hours = about 100 points). A hard moment
+    gives a **jump**, like a story event, by its size (A09 §4.11.1): **small** about 1 week of steady work (about
+    350 points), **medium** about 1 month (about 1,500), **large** about 3 months (about 4,500). For a farm boy at
+    level 0, one large battle is a big step towards his first levels; for a veteran near level 60 it is small,
+    because each next level needs more points.
   - **The owner's example:** a farm boy is sent to defend the wall. He survives the battle and sees his friend
     killed, but does not break. He gains a trait that lets him hold more easily in the next battle.
   - **Details (proposal):**
@@ -351,7 +359,7 @@ A character **cannot do a work he does not know.** He knows a work by:
 |---|---|
 | ACTIONS.md | `patrol` (and maybe `guard`, `hunt`, `work`) stop being single actions and become **works**; `work` becomes *"do a work"* |
 | A08, A12, A17 | Work intents point to a **work** (*"patrol the walls"*, *"run my stall"*) |
-| A09 §4.11.1 3c, Q9 | Experience that hardens opinions: from **hard-moment traits** (Q8), not fields or work experience |
+| A09 §4.11.1 3c, Q9 | Experience that hardens opinions: from **hard-moment traits** (Q8), not fields; hard moments also give related work experience |
 | A13 | *"his lifestyle skill"* → a work he likes |
 | A18 | Bargaining and Appraising become works or skills (question 10); *related people* = those who know the item's works |
 | A19 | Skills open by **work experience thresholds** (done in A19 already) |
@@ -415,8 +423,10 @@ A character **cannot do a work he does not know.** He knows a work by:
    (option D) and never becomes "common" by a rule, not even at the next chapter: the people who know it carry it
    on (owner).
 8. **Hard moments** (§4.2): they give experience of the work he was doing at that moment?
-   **Partly decided 2026-12-17:** no: a hard moment he **survives without breaking** gives a **related trait**, which
-   gives a **high chance to pass the next related hard moment** (owner). Still open: one trait per kind, growing in
+   **Partly decided 2026-12-17:** a hard moment he **survives without breaking** gives a **related trait**, which
+   gives a **high chance to pass the next related hard moment**; it **also** gives **related work experience**: a
+   survivor must learn something from the battle (owner). Still open: how much (a jump: small 1 week, medium 1
+   month, large 3 months of steady work); one trait per kind, growing in
    steps (Blooded → Battle-hardened → Veteran); a bad trait (Battle-scarred) if he breaks; starting traits from
    background (proposal).
 9. **Lifestyle traits** (Blacksmith, Hunter…, TRAITS.md): replace them with perk skills, or keep them as traits?
@@ -525,6 +535,8 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-17:** **hard moments** (part of Q8): a hard moment does **not** give work experience. If he **survives it
   and is not broken**, he gains a **related trait**, which gives him a **high chance to pass the next related hard
   moment** (the farm boy who survives a battle and sees his friend killed) (owner). Written into §4.2.
+- **2026-12-17:** a hard moment **also gives related work experience**: *"if someone survives a battle, he must learn
+  something from it"* (owner). It goes to the work he was doing. The amount is a proposal. Written into §4.2.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

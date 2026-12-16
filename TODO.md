@@ -390,8 +390,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     when power accepts it; he must persuade people; a new **job name** spreads **person by person** only (option D),
     no switch to common knowledge, not even at the next chapter (owner, A20 §4.6)
   - [x] **Solved** (2026-12-17) part of Q8: a hard moment survived **without breaking** gives a **related trait**,
-    with a high chance to pass the next related hard moment; not work experience (owner, A20 §4.2)
-  - [ ] Q8 the rest: one trait per kind; steps (Blooded → Battle-hardened → Veteran); Battle-scarred if he breaks;
+    with a high chance to pass the next related hard moment; it **also gives related work experience** (a survivor
+    must learn something) (owner, A20 §4.2)
+  - [ ] Q8 the rest: how much work experience (small 1 week, medium 1 month, large 3 months of work); one trait per kind; steps (Blooded → Battle-hardened → Veteran); Battle-scarred if he breaks;
     starting traits from background?
   - [ ] Q9 lifestyle traits: replace with perk skills, or keep?
   - [ ] Q10 Bargaining and Appraising (A18): works or skills?
