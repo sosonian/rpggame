@@ -91,24 +91,35 @@ AI is needed.
   checked against this: A19 Q4.)
 - **Skill experience grows faster than work experience** (A19 §4.9). So the player sees short-term progress in his
   skills (a better lyre each week), while the work (*Craft wood*) grows slowly over years.
-- **Exact numbers are hidden.** The player sees only level names (novice, apprentice, journeyman, master) or a
+- **Exact numbers are hidden.** There are **no level names** (decided below); the player sees only a
   description. Only with the trait **Chosen One** can the player see the **exact number** of every value (work
   experience, skill experience, and others).
 
+**No fixed levels (owner, 2026-12-16):** work experience has **no shared levels** (no apprentice / journeyman /
+master steps at 20 / 50 / 80 for every work). Instead:
+- **Each skill sets its own work-experience number** to open its learning chance (for example 35 for one skill, 70
+  for another). This is how **most works** open their skills.
+- **A few works** (not often) open some skills by **another situation** instead. What situations is a
+  **(proposal)**: a story event, a teacher, owning a certain tool or place.
+- **The number itself is used for success chance and quality** of the work (owner). It works quietly in the
+  background.
+- **The number is linked to recognition** (§4.4): high experience shows in how he works (owner).
+
 **Numbers (proposal), set by game years:**
 - **0 to 100** per work. The gain per finished work is **small** and **shrinks near the top**. It is set so that
-  steady work (most days) gives about: **20 (apprentice) after 2 years**, **50 (journeyman) after 8 years**,
-  **80 (master) after 20 years**. Hard or important work gives more; story events give jumps.
-- So **one month of work adds only about +0.5–1**: in Chapter 1, rule-run people do **not** cross a new threshold by
-  work alone. The people who learn a skill in Chapter 1 are those whose **background** already put them past a
-  threshold (most adults). **Masters exist from the start**, set in their backgrounds (Tobin is already a master
+  steady work (most days) gives about: **20 after 2 years**, **50 after 8 years**,
+  **80 after 20 years** (no level names; "master" here means only "very high"). Hard or important work gives more; story events give jumps.
+- So **one month of work adds only about +0.5–1**: in Chapter 1, rule-run people do **not** reach a new skill's number by
+  work alone. The people who learn a skill in Chapter 1 are those whose **background** already put them past the
+  skill's number (most adults). **Masters exist from the start**, set in their backgrounds (Tobin is already a master
   smith).
 - **Between chapters** (the time jump): each character gets the experience of the years that passed **at once**,
   by the work he did in that time (one calculation, no day-by-day simulation), plus a few skill chances (question
   12).
-- **Thresholds** (owner's point 8): at **20, 50 and 80** the work opens the **chance** to learn its skills (A19 §4.6).
-  Each skill entry says at which threshold it opens.
-- **Experience helps the work itself:** a higher number gives a better chance of success and better quality.
+- **Thresholds** (owner's point 8, changed 2026-12-16): **each skill entry says at which work-experience number it
+  opens** the **chance** to learn it (A19 §4.6). No shared 20 / 50 / 80 levels.
+- **Experience helps the work itself** (owner, 2026-12-16): a higher number gives a better chance of success and
+  better quality.
 - **Fading (proposal):** work experience not used for a long time (a game year) slowly falls, never below half.
 - **Hard moments** (A09 §4.11.1, 3c): the old rule gave **field** experience for a hard moment (a farm boy who
   survives a battle). Now it gives experience of the **work he was doing** at that moment (fighting on the wall),
@@ -154,6 +165,15 @@ A job definition says **which works and skills** make a person that job, and at 
   - **prices:** the people who know an item's price are those who know its **works** (A18 §5.4: the tailor and the
     cotton grower know the cotton price);
   - **story:** a man hiding his past is recognized by his skills (a deserter who patrols like a soldier).
+
+**Two ways to recognize a skilled worker (owner, 2026-12-16):**
+1. **He sees what was made.** A very fine piece (an astonishing violin, a beautiful table) makes him think *"the
+   maker might be a carpenter, and a good one"*, even if he never saw the man work.
+2. **He watches him work.** Only when the worker has **high work experience**: his skill shows in how he works
+   (sure hands, fast and clean). So even without seeing the finished violin, the watcher thinks *"his handwork is so
+   skilful, he might be a carpenter"*. A beginner's work looks like ordinary work and tells nothing.
+- **Higher experience = easier to recognize**, and more likely to be judged "good". The result is still a
+  **perception** and can be wrong (owner). How high "high" is, and the exact chances, are a **(proposal)** for later.
 
 ### 4.5 Knowing a work (owner's point 6; how he learns it is a proposal)
 A character **cannot do a work he does not know.** He knows a work by:
@@ -219,7 +239,8 @@ A character **cannot do a work he does not know.** He knows a work by:
 1. Use the **three words** with one meaning each: **job** (a recognized name), **work** (a set of actions with
    experience), **skill** (learned, A19) (§2).
 2. **Works** are data entries with steps, needs, time, results and the skills they can teach (§4.1).
-3. **Work experience 0–100**, with thresholds 20 / 50 / 80 for skill chances (§4.2).
+3. **Work experience 0–100**, no shared levels: each skill sets its own number; the number gives success chance,
+   quality and recognition (§4.2, decided 2026-12-16).
 4. **Jobs** list the works and skills for each rank; posts are given by someone with power (§4.3).
 5. **Recognition** is knowledge in each character's memory, set by background, learned in the story (§4.4).
 6. **New works and jobs** are real for those who know them; a job is public when enough people know it (§4.6).
@@ -238,12 +259,17 @@ A character **cannot do a work he does not know.** He knows a work by:
    **the whole game** for a rule-run character, faster for the player and AI-played characters through **story
    events**; Chapter 1 (one month): most people learn **about 2 skills** (main work + side work or daily life), traits
    make it 3+ or 1–0 (changed 2026-12-16); **skill experience grows faster** than work
-   experience; exact numbers are hidden, seen only with the trait **Chosen One** (owner). Still open: the numbers
-   (0–100; 20 / 50 / 80 after about 2 / 8 / 20 years; fading).
+   experience; exact numbers are hidden, seen only with the trait **Chosen One** (owner). **Also decided
+   2026-12-16:** **no shared levels** (no apprentice / journeyman / master); each skill sets its own experience
+   number to open, a few works open skills another way; the number gives success chance and quality, and helps
+   recognition (owner). Still open: the scale and pace (0–100; about 20 / 50 / 80 after 2 / 8 / 20 years) and
+   fading.
 5. **Job ranks and posts** (§4.3): ranks defined by works and skills; some ranks are posts given by someone with
    power (captain, guild master)?
 6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
-   can be wrong?
+   can be wrong? **Partly decided 2026-12-16:** two ways to recognize a skilled worker: seeing what he made, or
+   watching him work (only with high work experience); higher experience is easier to recognize; it stays a
+   perception that can be wrong (owner). Still open: common vs special jobs.
 7. **A new job becomes public** (§4.6): when about 5 people know it, or when a person with power accepts it?
 8. **Hard moments** (§4.2): they give experience of the work he was doing at that moment?
 9. **Lifestyle traits** (Blacksmith, Hunter…, TRAITS.md): replace them with perk skills, or keep them as traits?
@@ -275,6 +301,13 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-16 (changed):** **skills learned in Chapter 1**: most people learn **about 2 skills**, one from their
   main work and one from side work or daily life. Some **traits** let a character learn 3 or more; other traits make
   him learn only 1 or none (owner). This replaces "most 1, a few 2". Written into §4.2.
+
+- **2026-12-16:** **no shared levels** (Q4): work experience has no apprentice / journeyman / master steps. **Each
+  skill sets its own work-experience number** to open; **a few works** open skills by another situation. The number
+  is used for **success chance and quality** (owner). Written into §4.2.
+- **2026-12-16:** **recognition linked to work experience** (part of Q6): two ways to recognize a skilled worker:
+  **seeing what he made** (a fine violin), or **watching him work**, which works only when his work experience is
+  **high**. It stays a perception that can be wrong (owner). Written into §4.4.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

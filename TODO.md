@@ -375,9 +375,14 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     **story events**; Chapter 1: most people learn **about 2 skills** (main work + side work or daily life), some
     traits give 3+, others 1 or none (changed 2026-12-16); **skill experience grows faster** than work
     experience; exact numbers hidden, seen only with the trait **Chosen One** (owner, A20 §4.2)
-  - [ ] Q4 the rest: 0–100; 20 / 50 / 80 after about 2 / 8 / 20 years of steady work; fades slowly if unused?
+  - [x] **Solved** (2026-12-16) part of Q4: **no shared levels** (no apprentice / journeyman / master); each skill
+    sets its own work-experience number to open; a few works open skills another way; the number gives success
+    chance and quality (owner, A20 §4.2)
+  - [ ] Q4 the rest: scale 0–100, about 20 / 50 / 80 after 2 / 8 / 20 years of steady work; fades slowly if unused?
   - [ ] Q5 job ranks by works and skills; some ranks are posts given by someone with power?
-  - [ ] Q6 recognition: common jobs known to all, special jobs by background; a perception that can be wrong?
+  - [x] **Solved** (2026-12-16) part of Q6: two ways to recognize a skilled worker: **seeing what he made**, or
+    **watching him work** (only with high work experience); a perception that can be wrong (owner, A20 §4.4)
+  - [ ] Q6 the rest: common jobs known to all, special jobs by background?
   - [ ] Q7 a new job becomes public when about 5 people know it, or a person with power accepts it?
   - [ ] Q8 hard moments give experience of the work he was doing?
   - [ ] Q9 lifestyle traits: replace with perk skills, or keep?

@@ -114,7 +114,7 @@ Forging tools ──> Forging a sword ──> Forging a crossbow
      └─> Horseshoes      └─> Making steel (rare) ──> Fine blades (rare)
 ```
 
-- A skill can need **other skills** and a **work experience** level (A20 §4.2: thresholds 20 / 50 / 80).
+- A skill can need **other skills** and a **work experience** level (A20 §4.2: each skill sets its own number; no shared levels, owner 2026-12-16).
 - Trees are **short** (2–4 steps) in Chapter 1, so they are easy to write and to see.
 
 ### 4.6 How a skill is learned (owner's rule; numbers are a proposal)
