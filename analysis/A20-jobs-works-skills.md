@@ -289,7 +289,8 @@ A character **cannot do a work he does not know.** He knows a work by:
     a guild) accepts it (question 7).
 - **New titles and posts (owner, 2026-12-16):** the player or an AI-played character can also make a **new
   title** or a **new post**, **even if he has no authority**.
-  - **How this fits "every rank is given from above" (proposal):** a post made by someone without authority is real
+  - **How this fits "every rank is given from above" (owner, 2026-12-16: "that's my whole idea"):** a post made by
+    someone without authority is real
     only for the people who **accept** it. Example: a man forms his own band and names one follower *"captain of the
     band"*: his followers obey, but the lord does not recognize it. If a person with power later **accepts** the
     post, it becomes official in his domain (the same idea as question 7). Claiming such a post outside the group
@@ -385,8 +386,9 @@ A character **cannot do a work he does not know.** He knows a work by:
    perception that can be wrong (owner). Still open: common vs special jobs.
 7. **A new job becomes public** (§4.6): when about 5 people know it, or when a person with power accepts it?
    **Decided 2026-12-16 (related):** the player or an AI-played character can also make a **new title or post**,
-   even **without authority** (owner). Still open: how a new job, title or post becomes real and official (the
-   proposal in §4.6: real for those who accept it; official when a person with power accepts it).
+   even **without authority** (owner). **Also decided 2026-12-16:** such a post is **real only for the people who
+   accept it** (his own band), and becomes **official** when a **person with power accepts it** (owner). Still a
+   proposal: a new **job** name becomes common knowledge when about 5 people know it.
 8. **Hard moments** (§4.2): they give experience of the work he was doing at that moment?
 9. **Lifestyle traits** (Blacksmith, Hunter…, TRAITS.md): replace them with perk skills, or keep them as traits?
 10. **Bargaining and Appraising** (used in A18): are they **works** (with experience) or **skills**?
@@ -459,6 +461,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-16:** **rule 11 checked**: it stays as written (the player **or** an AI-played character can name a new
   job or work). **Added:** they can also make a **new title or post, even without authority** (owner). Written into
   §4.6.
+- **2026-12-16:** **a self-made post** (part of Q7): it is **real only for those who accept it** (a man names a
+  follower "captain of the band"; the lord ignores it), and becomes **official** when a **person with power accepts
+  it** (owner: "that's my whole idea"). Written into §4.6.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

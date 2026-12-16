@@ -404,8 +404,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q6 the rest: common jobs known to all, special jobs by background?
   - [x] **Solved** (2026-12-16) part of Q7: the player or an AI-played character can also make a **new title or
     post, even without authority** (owner, A20 §4.6)
-  - [ ] Q7 the rest: how does a new job, title or post become real and official? (proposal: real for those who
-    accept it; official when a person with power accepts it; a new job public when about 5 people know it?)
+  - [x] **Solved** (2026-12-16) part of Q7: a self-made post is **real only for those who accept it**, and
+    **official** when a **person with power accepts it** (owner, A20 §4.6)
+  - [ ] Q7 the rest: a new **job** name becomes common knowledge when about 5 people know it?
   - [ ] Q8 hard moments give experience of the work he was doing?
   - [ ] Q9 lifestyle traits: replace with perk skills, or keep?
   - [ ] Q10 Bargaining and Appraising (A18): works or skills?
