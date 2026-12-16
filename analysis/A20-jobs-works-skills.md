@@ -74,9 +74,33 @@ AI is needed.
   know-how skills (A19). Work experience is for the whole work (*Craft wood* 60), not for each item.
 - **A work can be done for oneself, for a master, or for pay.** That is the job's business, not the work's.
 
-### 4.2 Work experience (proposal)
-- **0 to 100** per work. Each time he finishes the work: **+1** (harder or more important work more; a work he has
-  done a hundred times gives less, so the number grows slowly near the top).
+### 4.2 Work experience (proposal; the pace decided by the owner, 2026-12-16)
+**The owner's rules (2026-12-16):**
+- **The whole game covers about 20 game years.** Time **between chapters is not continuous**: the game jumps
+  forward from one chapter to the next.
+- **Becoming a master takes the whole game time** (about 20 years) for a **rule-run** character.
+- **AI-played characters and the player** go faster only through **story events** (a master takes him on, a
+  battle, a rare book). The rules stay the same for everyone; the owner will plan events that make the story
+  astonishing.
+- **Chapter 1 lasts about one game month.** In it, **most people learn 1 skill; a few learn 2.** (This matches the
+  learning chance in A19 §4.6: about 1 in 30 per working day for a common skill.)
+- **Skill experience grows faster than work experience** (A19 §4.9). So the player sees short-term progress in his
+  skills (a better lyre each week), while the work (*Craft wood*) grows slowly over years.
+- **Exact numbers are hidden.** The player sees only level names (novice, apprentice, journeyman, master) or a
+  description. Only with the trait **Chosen One** can the player see the **exact number** of every value (work
+  experience, skill experience, and others).
+
+**Numbers (proposal), set by game years:**
+- **0 to 100** per work. The gain per finished work is **small** and **shrinks near the top**. It is set so that
+  steady work (most days) gives about: **20 (apprentice) after 2 years**, **50 (journeyman) after 8 years**,
+  **80 (master) after 20 years**. Hard or important work gives more; story events give jumps.
+- So **one month of work adds only about +0.5–1**: in Chapter 1, rule-run people do **not** cross a new threshold by
+  work alone. The people who learn a skill in Chapter 1 are those whose **background** already put them past a
+  threshold (most adults). **Masters exist from the start**, set in their backgrounds (Tobin is already a master
+  smith).
+- **Between chapters** (the time jump): each character gets the experience of the years that passed **at once**,
+  by the work he did in that time (one calculation, no day-by-day simulation), plus a few skill chances (question
+  12).
 - **Thresholds** (owner's point 8): at **20, 50 and 80** the work opens the **chance** to learn its skills (A19 §4.6).
   Each skill entry says at which threshold it opens.
 - **Experience helps the work itself:** a higher number gives a better chance of success and better quality.
@@ -176,6 +200,8 @@ A character **cannot do a work he does not know.** He knows a work by:
 | A19 | Skills open by **work experience thresholds** (done in A19 already) |
 | PLAN.md §6.1 | The five **core skills** (Diplomacy, Martial, …): keep, replace or work out from work experience? (A10 Q10, still open) |
 | ITEMS.md §5 | Recipes are used inside works; know-how skills unlock them |
+| PLAN.md, STORY.md | The game covers **about 20 game years**; time jumps between chapters (PLAN.md open questions 1–2, STORY.md §2) |
+| TRAITS.md | The new trait **Chosen One** (the player can see exact numbers) |
 
 ### 4.9 Size and cost (proposal)
 - **Chapter 1:** about **30–50 jobs**, **60–100 works** (2–4 per job, many shared), **60–100 skills** (A19).
@@ -203,6 +229,11 @@ A character **cannot do a work he does not know.** He knows a work by:
 3. ~~**How big is a work** (§4.1)~~: **Decided 2026-12-16:** a few **broad works** per job (*Craft wood*, with
    many recipes inside), not many small works (owner).
 4. **Work experience** (§4.2): 0–100, +1 per finished work, thresholds 20 / 50 / 80; fades slowly if unused?
+   **Partly decided 2026-12-16:** the game covers about **20 years**, chapters are not continuous; a master takes
+   **the whole game** for a rule-run character, faster for the player and AI-played characters through **story
+   events**; Chapter 1 (one month): most people learn 1 skill, a few 2; **skill experience grows faster** than work
+   experience; exact numbers are hidden, seen only with the trait **Chosen One** (owner). Still open: the numbers
+   (0–100; 20 / 50 / 80 after about 2 / 8 / 20 years; fading).
 5. **Job ranks and posts** (§4.3): ranks defined by works and skills; some ranks are posts given by someone with
    power (captain, guild master)?
 6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
@@ -212,6 +243,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 9. **Lifestyle traits** (Blacksmith, Hunter…, TRAITS.md): replace them with perk skills, or keep them as traits?
 10. **Bargaining and Appraising** (used in A18): are they **works** (with experience) or **skills**?
 11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
+12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
+    did, plus a few skill chances?
+13. **The trait Chosen One** (§4.2): what else does it do, besides showing exact numbers? Can only the player have
+    it?
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**
@@ -226,6 +261,11 @@ A character **cannot do a work he does not know.** He knows a work by:
   kind, and enough of it may teach an **advanced skill** (owner; written into A19 §4.9).
 - **2026-12-16:** **how big is a work** (Q3): **broad works**, a few per job, each with many recipes inside (*Craft
   wood*: tables, doors, carts) (owner). Written into §4.1.
+- **2026-12-16:** **the pace of experience** (part of Q4): the game covers about **20 game years**, and time between
+  chapters is **not continuous**. Becoming a master takes **the whole game time** for a rule-run character; AI-played
+  characters and the player go faster through **story events**. In Chapter 1 (one game month) most people learn
+  **1 skill**, a few **2**. **Skill experience grows faster than work experience.** Exact numbers are hidden; the
+  trait **Chosen One** lets the player see them (owner). Written into §4.2.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

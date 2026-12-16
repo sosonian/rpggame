@@ -370,7 +370,11 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     lyre experience), perk (Hawk Eye: extra Tiredness at first, falling to nothing), strategy (doubted at first,
     chosen more often after successes); enough experience may teach an advanced skill (owner, A19 §4.9)
   - [x] **Solved** (2026-12-16) Q3: **broad works**, a few per job, many recipes inside (*Craft wood*) (owner)
-  - [ ] Q4 work experience 0–100, +1 per finished work, thresholds 20 / 50 / 80, fades slowly?
+  - [x] **Solved** (2026-12-16) part of Q4: the game covers about **20 years** (chapters not continuous); a master
+    takes **the whole game** for rule-run characters, faster for the player and AI-played characters through
+    **story events**; Chapter 1: most people learn 1 skill, a few 2; **skill experience grows faster** than work
+    experience; exact numbers hidden, seen only with the trait **Chosen One** (owner, A20 §4.2)
+  - [ ] Q4 the rest: 0–100; 20 / 50 / 80 after about 2 / 8 / 20 years of steady work; fades slowly if unused?
   - [ ] Q5 job ranks by works and skills; some ranks are posts given by someone with power?
   - [ ] Q6 recognition: common jobs known to all, special jobs by background; a perception that can be wrong?
   - [ ] Q7 a new job becomes public when about 5 people know it, or a person with power accepts it?
@@ -378,6 +382,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q9 lifestyle traits: replace with perk skills, or keep?
   - [ ] Q10 Bargaining and Appraising (A18): works or skills?
   - [ ] Q11 which actions become works: `patrol`, `guard`, `hunt`, `work`, …?
+  - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
+  - [ ] Q13 the trait **Chosen One**: what else does it do? Only the player?
 
 ---
 

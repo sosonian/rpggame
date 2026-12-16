@@ -158,6 +158,9 @@ skill**. How it works better depends on the kind:
 | **Perk** (bonus-like) | The bonus works, but **costs more Tiredness** at first. *He has just gained **Hawk Eye**: a patrol (which raises Tiredness by itself) now tires him **more** than before* | The extra cost falls, at best to **nothing extra**: only the patrol's own Tiredness | With more experience, he **might learn an advanced skill** |
 | **Strategy** (a new plan he can choose) | He **doubts** it: the rules give it only a **low chance of being chosen**, so he often keeps his plain habit (§4.4). *He has learned "stock until the next market day", but does not trust it yet* | Each time he uses it **and it succeeds**, the rules **raise the chance** that he chooses it | When the experience is enough, he **might learn an advanced strategy skill** |
 
+**Skill experience grows faster than work experience** (owner, 2026-12-16; A20 §4.2): a work takes years, a skill
+gets better in weeks. So the player sees short-term progress in his skills.
+
 **Numbers (proposal):**
 - **Skill experience 0–100.** Each use: **+1** (a hard use more; a use that **succeeds** more than one that fails).
 - **Know-how:** the chance of success and the quality grow with skill experience together with the **work
