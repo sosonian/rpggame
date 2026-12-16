@@ -20,7 +20,7 @@ These three words now have one meaning each, in every document:
 |---|---|---|---|
 | **Job** | A **name that people recognize**: *"he makes tables, so he might be a carpenter"*. A label, not a limit | Carpenter, soldier, scout, farmer | No |
 | **Work** | A **set of actions**, like a plan, that a character knows how to do | **Patrol**: walk from the town gate to the armoury, look around, walk from the armoury to the barracks door, look around | **Yes: work experience**, which grows each time he does it |
-| **Skill** | A **thing he has learned** (A19): know-how, a strategy or a perk | *How to organize a patrol team*; *Familiar with the area* | **Yes: skill experience**, which grows when he uses it (owner's point 10; see question 2) |
+| **Skill** | A **thing he has learned** (A19): know-how, a strategy or a perk | *How to organize a patrol team*; *Familiar with the area* | **Yes: skill experience**, which grows when he uses it (owner's point 10). It makes the skill work better and can open an **advanced skill** (decided 2026-12-16, A19 §4.9) |
 
 And two more words, already in use:
 - **Action:** one step a character does (`walk`, `observe`, `make`, `trade`), as in ACTIONS.md. A work is made of
@@ -197,6 +197,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 1. **The three words** (§2): job, work, skill, each with one meaning: OK? **Decided 2026-12-16: yes** (owner).
 2. **Skill experience** (point 10): what does it do? (a) a skill has **levels** (novice, good, master) that make its
    effect stronger; (b) skill experience only opens **better skills** that need it; (c) both?
+   **Decided 2026-12-16: both, by kind** (owner): it makes the skill work better (know-how: fewer failures, better
+   quality; perk: less extra Tiredness; strategy: chosen more often after successes), and enough of it may teach an
+   advanced skill. Details in [A19 §4.9](A19-skill-system.md).
 3. **How big is a work** (§4.1): a few broad works per job (*Craft wood*, with many recipes inside), or many small
    works (*make a table*, *make a door*)?
 4. **Work experience** (§4.2): 0–100, +1 per finished work, thresholds 20 / 50 / 80; fades slowly if unused?
@@ -219,6 +222,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   **the A10 experience system is removed**, its job list is kept (owner).
 - **2026-12-16:** **the three words** (Q1): **job**, **work** and **skill** each have **one meaning** in every
   document, as in §2 (owner).
+- **2026-12-16:** **skill experience** (Q2): **both**: it makes the skill work better, in a different way for each
+  kind, and enough of it may teach an **advanced skill** (owner; written into A19 §4.9).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

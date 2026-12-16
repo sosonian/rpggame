@@ -345,7 +345,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-14) Q1 names: A10's fields and numbered skills are **removed** (the job re-design,
     [A20](analysis/A20-jobs-works-skills.md)). **Skill** means only the learned thing in A19; how practised he is,
     is **work experience** (owner)
-  - [ ] Q2 the three kinds and their effects; without know-how, a rough copy or nothing?
+  - [x] **Solved** (2026-12-16) part of Q2: three kinds: **craft-like** (know-how), **bonus-like** (perk), **a new
+    strategy** (a new plan); skill experience works for each (owner, A19 §4.9)
+  - [ ] Q2 the rest: without know-how, a rough copy or nothing?
   - [ ] Q3 the plain habit without a strategy: buy all he can pay, or the same as last time?
   - [ ] Q4 learning chances: common 1/30 per working day, rare 1/300; teaching 1/3 and 1/10?
   - [ ] Q5 learning by seeing, for common skills only?
@@ -353,6 +355,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q7 skills never forgotten, proficiency numbers fade?
   - [ ] Q8 perks vs lifestyle traits (Blacksmith, Hunter)?
   - [ ] Q9 size for Chapter 1: about 60–100 skills?
+  - [ ] Q10 skill experience numbers (A19 §4.9): 0–100, +1 per use; know-how success 40% + exp × 0.5; perk extra
+    Tiredness +50% → 0 at 60; strategy chosen 20% → 90%, success +2, failure −1?
 
 
 ### 7. Jobs, works and skills: the job system re-designed (owner, 2026-12-14)
@@ -362,7 +366,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   jobs and works, real once others know them; A10's experience system is removed, its job list kept
 - [ ] Answer A20's questions (§6):
   - [x] **Solved** (2026-12-16) Q1: yes, **job**, **work** and **skill** have one meaning each (A20 §2) (owner)
-  - [ ] Q2 skill experience: skill levels, opening better skills, or both?
+  - [x] **Solved** (2026-12-16) Q2: **both, by kind**: know-how (lyre: fewer failures, better quality; a harp needs
+    lyre experience), perk (Hawk Eye: extra Tiredness at first, falling to nothing), strategy (doubted at first,
+    chosen more often after successes); enough experience may teach an advanced skill (owner, A19 §4.9)
   - [ ] Q3 how big is a work: a few broad works (*Craft wood*) or many small ones (*make a table*)?
   - [ ] Q4 work experience 0–100, +1 per finished work, thresholds 20 / 50 / 80, fades slowly?
   - [ ] Q5 job ranks by works and skills; some ranks are posts given by someone with power?

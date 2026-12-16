@@ -91,7 +91,7 @@ Each skill is a line in a data file, like a recipe (ITEMS.md §5). No AI is need
 |---|---|---|
 | **Know-how** (to create) | **Opens a recipe**: without it, he cannot `make` the item at all, or only a rough copy (chance and quality much lower) | From *Smithing*: *Forging a sword*, *Forging a crossbow* (needs *Forging a sword*), *Making steel*. From *Baking*: *Bread*, *Honey cakes*. From *Treating wounds*: *A salve for burns* |
 | **Strategy** (a better way to decide) | **Changes a rule-run choice** into a better one. Without it, he uses a plain habit that works worse (§4.4) | From *Run a market stall*: *Stock until the next market day*; *Buy cheap after the harvest*; *Read the buyer* (ask more from the rich). From *Drill*: *Hold the shield wall*. From *Patrol*: *Organize a patrol team* (needed to become a captain, A20) |
-| **Perk** (like a trait) | A **small, always-on bonus** | From *Smithing* or *Craft wood*: *Steady hand* (+5 quality). From *Run a market stall*: *Honest name* (+opinion from customers). From *Hunt*: *Light step* (harder to notice when hunting). From *Patrol*: *Familiar with the area* (like **Hawk Eye** in that area, A20) |
+| **Perk** (like a trait) | A **bonus**, always on. At **low skill experience** it can also **cost** something (more Tiredness); the cost falls as experience grows (§4.9) | From *Smithing* or *Craft wood*: *Steady hand* (+5 quality). From *Run a market stall*: *Honest name* (+opinion from customers). From *Hunt*: *Light step* (harder to notice when hunting). From *Patrol*: *Familiar with the area* (like **Hawk Eye** in that area, A20) |
 
 ### 4.4 Strategies: the plain habit and the better way (proposal)
 A strategy skill is how the owner's idea in A18 works: **how much to stock is a business choice**, and better
@@ -147,6 +147,29 @@ Forging tools ──> Forging a sword ──> Forging a crossbow
 - **No AI** for learning or using skills. AI-played characters use the same rules; their AI only decides unusual
   choices, as now (AI_CHARACTERS.md).
 
+### 4.9 Skill experience: how a skill gets better (the owner's rule, 2026-12-16)
+A skill gains **skill experience** when he **uses** it (A20 point 10). Skill experience does **two things** for
+every kind (owner): it makes the skill **work better**, and when it is high enough he **might learn an advanced
+skill**. How it works better depends on the kind:
+
+| Kind | Low skill experience | High skill experience | Advanced skill (owner's example) |
+|---|---|---|---|
+| **Know-how** (craft-like) | He **might fail**, or has a **low chance of good quality**. *He has just learned to craft a **lyre**: many lyres break or sound poor* | More success, better quality | To learn **crafting a harp**, he must have **enough experience in crafting a lyre** |
+| **Perk** (bonus-like) | The bonus works, but **costs more Tiredness** at first. *He has just gained **Hawk Eye**: a patrol (which raises Tiredness by itself) now tires him **more** than before* | The extra cost falls, at best to **nothing extra**: only the patrol's own Tiredness | With more experience, he **might learn an advanced skill** |
+| **Strategy** (a new plan he can choose) | He **doubts** it: the rules give it only a **low chance of being chosen**, so he often keeps his plain habit (§4.4). *He has learned "stock until the next market day", but does not trust it yet* | Each time he uses it **and it succeeds**, the rules **raise the chance** that he chooses it | When the experience is enough, he **might learn an advanced strategy skill** |
+
+**Numbers (proposal):**
+- **Skill experience 0–100.** Each use: **+1** (a hard use more; a use that **succeeds** more than one that fails).
+- **Know-how:** the chance of success and the quality grow with skill experience together with the **work
+  experience** of the work it belongs to (A20 §4.2). E.g. success chance = 40% + skill experience × 0.5 (at most 95%).
+- **Perk cost:** at skill experience 0, the work's Tiredness **+50%**; the extra falls in a straight line and is
+  **0 at skill experience 60**.
+- **Strategy choice:** at skill experience 0, chosen **20%** of the time (otherwise the plain habit); at 80 or more,
+  **90%**. **A success** (more money, no spoiling) gives +2; **a failure** (it went badly) gives **−1** and makes him
+  doubt it a little (question 10).
+- **Advanced skills:** each advanced skill says which skill it needs and **how much** skill experience (e.g. *Crafting
+  a harp* needs *Crafting a lyre* 50). Then the nightly chance of §4.6 applies.
+
 ## 5. Recommendation (proposal)
 1. Accept the owner's skill system, with **three kinds**: know-how, strategy, perk (§3, §4.3).
 2. ~~Two names~~: decided by A20: **skill** (this report) and **work experience** (A20) (§4.1).
@@ -163,6 +186,9 @@ Forging tools ──> Forging a sword ──> Forging a crossbow
    means only the thing in this report; how practised he is, is **work experience** (A20 §4.2) (owner).
 2. **The three kinds** (§4.3): know-how, strategy, perk: are these the right names and the right effects? Without
    the know-how, can he still make a **rough copy** of an item, or **nothing at all**?
+   **Partly decided 2026-12-16:** the three kinds are **craft-like** (know-how), **bonus-like** (perk) and **a new
+   strategy** (a new plan he can choose), and skill experience works for each as in §4.9 (owner). Still open: the
+   rough copy.
 3. **Plain habit vs strategy** (§4.4): without the strategy, a seller buys as much as he can pay, or the same as last
    time?
 4. **Learning chances** (§4.6): common about 1 in 30 per working day, rare 1 in 300; teaching common 1 in 3, rare
@@ -173,6 +199,8 @@ Forging tools ──> Forging a sword ──> Forging a crossbow
 8. **Perks and traits** (§4.3; also A20 question 9): how do perks differ from **lifestyle traits** (Blacksmith, Hunter)?
    Should lifestyle traits become **perks**, or stay traits?
 9. **Size for Chapter 1** (§4.8): about 60–100 skills in all?
+10. **Skill experience numbers** (§4.9): 0–100, +1 per use (more for success); know-how success 40% + experience ×
+    0.5; perk extra Tiredness +50% falling to 0 at 60; strategy chosen 20% → 90%, success +2, failure −1?
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**
@@ -183,6 +211,11 @@ Forging tools ──> Forging a sword ──> Forging a crossbow
 - **2026-12-14:** **Q1 names**: the owner re-designed the job system (A20). A10's fields and numbered skills are
   **removed**; **skill** means only the learned thing in this report; skills open when **work experience** passes a
   threshold; a skill also gains experience when used (owner).
+- **2026-12-16:** **skill experience** (A20 Q2: both levels and advanced skills, by kind). **Know-how:** low
+  experience, he may fail or make poor quality (a lyre); a **harp** needs enough lyre experience. **Perk:** at first
+  it costs **more Tiredness** (Hawk Eye on patrol); with experience the extra cost falls to nothing. **Strategy:** at
+  first he **doubts** it (a low chance to choose it); using it with success raises the chance. For all three, enough
+  experience may teach an **advanced skill** (owner). Written into §4.3 and §4.9.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
