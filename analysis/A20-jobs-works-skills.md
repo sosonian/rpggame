@@ -193,6 +193,20 @@ A job definition says **which works and skills** make a person that job, and at 
   makes a captain, the guild makes a master. The job definition says what is **needed** (the captain needs *Organize
   a patrol team*); the person with power still **chooses**. Other jobs need no one's approval: if you farm, you are
   a farmer.
+- **Posts are given by a superior (owner, 2026-12-16):** a rank such as captain is **given by a superior
+  character** (the lord, the mayor, the guild master). In Chapter 1 and in later chapters, these superiors are
+  **AI-played characters** (owner).
+  - **He judges by what he knows (owner agreed):** the superior does **not** see the hidden numbers. He chooses by
+    what he has **seen** the person do, what he has **heard** about him (his **perceptions**, §4.4), and how much he
+    **trusts** him. So he can **misjudge**: promote a favourite, or pass over a quiet talent.
+  - **Knowing which posts he can give is a skill (owner):** a superior knows which posts he has the power to fill
+    because he has a **skill** for it (A19).
+  - **Default skills at the start (owner):** at the start of the game, important characters get these skills
+    **written in**. Example: the **mayor's** skill says **which posts** he can fill (guard captain, tax collector, …)
+    and **how many** of each. So the AI cannot invent ranks he has no power to give.
+  - **Details (proposal):** the skill also sets the **limit**: a captain can name **sergeants**, but not other
+    captains. A poor judge of people chooses worse. Because it is a skill, a **new mayor** can also **learn** it in
+    the post (by doing the work of a mayor, or being taught).
 - **Being paid** for a work (the A10 job list's wages) comes from a post or from customers: details later.
 
 ### 4.4 Recognition: "he might be a carpenter" (owner's points 3–5; details are a proposal)
@@ -323,7 +337,11 @@ A character **cannot do a work he does not know.** He knows a work by:
    **one game year** unused (owner). **Also decided 2026-12-16:** fading drains the points inside the level **to
    zero in half a year** (owner).
 5. **Job ranks and posts** (§4.3): ranks defined by works and skills; some ranks are posts given by someone with
-   power (captain, guild master)?
+   power (captain, guild master)? **Partly decided 2026-12-16:** a post is **given by a superior character**, who
+   is AI-played; he judges by what he **knows** (seen, heard, trust), not hidden numbers; knowing **which posts he
+   can give** is a **skill**; at the start, characters like the mayor get it as a **default skill** that lists the
+   posts and how many (owner). Still open: which ranks are posts, and which come just from works and skills (a
+   farmer)?
 6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
    can be wrong? **Partly decided 2026-12-16:** two ways to recognize a skilled worker: seeing what he made, or
    watching him work (only with high work experience); higher experience is easier to recognize; it stays a
@@ -387,6 +405,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-16:** **fading speed** (the last part of Q4): after the first year unused, the points inside his level
   drain **to zero in half a year**; after 18 months he is at the start of his level, and keeps it (owner). **Q4 is
   now fully decided.** Written into §4.2.
+- **2026-12-16:** **posts** (part of Q5): a rank such as captain is **given by a superior character**; superiors are
+  **AI-played** in Chapter 1 and later. He chooses by what he knows (seen, heard, trust), not hidden numbers. Knowing
+  **which posts he can give** is a **skill**; at the start of the game, important characters (the mayor) get it as a
+  **default skill** listing the posts and how many (owner). Written into §4.3.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

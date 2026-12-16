@@ -393,7 +393,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     one game year** unused (owner, A20 §4.2)
   - [x] **Solved** (2026-12-16) the rest of Q4: fading drains the points inside the level **to zero in half a
     year** (after the first year unused). **Q4 is fully decided** (owner, A20 §4.2)
-  - [ ] Q5 job ranks by works and skills; some ranks are posts given by someone with power?
+  - [x] **Solved** (2026-12-16) part of Q5: a post is **given by a superior character** (AI-played); he judges by
+    what he knows, not hidden numbers; knowing **which posts he can give** is a **skill**, given as a **default
+    skill** at the start (the mayor: which posts, how many) (owner, A20 §4.3)
+  - [ ] Q5 the rest: which ranks are posts, and which come just from works and skills?
   - [x] **Solved** (2026-12-16) part of Q6: two ways to recognize a skilled worker: **seeing what he made**, or
     **watching him work** (only with high work experience); a perception that can be wrong (owner, A20 §4.4)
   - [ ] Q6 the rest: common jobs known to all, special jobs by background?

@@ -60,6 +60,8 @@ number for how practised he is belongs to the **work**: **work experience** (A20
     lists can share a skill.
   - **Using:** once he has a skill, it works in **any work where it fits** (*Steady hand* also helps when he mends
     armour, not only in *Craft wood*). Which works it fits is written in the skill entry (§4.2) (proposal).
+- **Giving posts is a skill (owner, 2026-12-16):** a superior knows **which posts he can give**, and how many, by a
+  skill. Important characters (the mayor) start with it as a **default skill** (A20 §4.3).
 
 ## 4. How it could work (proposal)
 ### 4.1 Skills and work experience (decided 2026-12-14, A20)
