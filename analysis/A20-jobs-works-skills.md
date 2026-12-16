@@ -195,6 +195,24 @@ owner will find them, and set each work's rate, **as the works are designed**.
     - **The other side:** if he **does** break, he may gain a **bad** trait instead (A09 already names
       **Battle-scarred**: nightmares, more Stress), which makes the next hard moment **worse**.
     - **Starting characters** get these traits from their **background** (Aldric and Old Wat start as Veterans).
+  - **How a hard moment is detected, by rules only (proposal, not decided yet; question 14):**
+    1. **The outcome is tagged in the data.** Every action result and event that can be a hard moment carries a
+       **kind** (battle and death, work accident, trade loss, a patient's death, sins and faith) and a **size**
+       (small, medium, large, turning point, as in A09 §4.11.1). Nothing is judged on the spot.
+    2. **The rules find who it touches**, as in A02 and EVENTS.md §1.6: the person it **happened to**; people who
+       **saw** it (sight and hearing range; Observant helps them notice); people who **heard of it** later (only
+       the small ×0.2 spill to others).
+    3. **The rules check whether he broke:** the existing **outcome spill roll** (A09 §4.11.1), with his resisting
+       traits, age and hard-moment traits. **"Not broken"** = his value and trait did not turn.
+    4. **The rules apply the result:** not broken → a chance to gain or raise the hard-moment trait, and the jump
+       in work experience; broken → the value turns, and maybe a bad trait (Battle-scarred).
+    - **AI is optional:** only for AI-played characters, in step 3, the AI may say **what he blames** (A09 already
+      allows it; the rules check it). Rule-run characters roll for blame.
+    - **One battle = one hard moment per person**, using the **worst** thing he lived or saw (his friend killed
+      beside him = large). The same for a siege day or a plague week. So a soldier rolls a few times per battle,
+      not once for every death.
+    - **Cost:** checks run only when a tagged outcome happens: rare on a normal day, a few rolls per person on a
+      battle day; small next to the nightly memory check.
 
 ### 4.3 Jobs and ranks
 **Jobs and ranks are two different things (owner, 2026-12-16):**
@@ -436,6 +454,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     did, plus a few skill chances?
 13. **The trait Chosen One** (§4.2): what else does it do, besides showing exact numbers? Can only the player have
     it?
+14. **Detecting a hard moment by rules** (§4.2, proposal): outcomes tagged with kind and size in the data; the
+    rules find who lived, saw or heard it; the A09 spill roll decides "broken"; **one hard moment per person per
+    battle** (the worst thing he saw); AI only for what an AI-played character blames?
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**
