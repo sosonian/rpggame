@@ -391,7 +391,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-16) part of Q4: **1 point per time unit** (10 game minutes) × the work's rate; model: a
     craftsman, 10 hours a day, reaches level 20 in 2 years; each next level needs more points; fading **starts after
     one game year** unused (owner, A20 §4.2)
-  - [ ] Q4 the rest: how fast fading drains (tune by testing in play)
+  - [x] **Solved** (2026-12-16) the rest of Q4: fading drains the points inside the level **to zero in half a
+    year** (after the first year unused). **Q4 is fully decided** (owner, A20 §4.2)
   - [ ] Q5 job ranks by works and skills; some ranks are posts given by someone with power?
   - [x] **Solved** (2026-12-16) part of Q6: two ways to recognize a skilled worker: **seeing what he made**, or
     **watching him work** (only with high work experience); a perception that can be wrong (owner, A20 §4.4)

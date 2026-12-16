@@ -138,8 +138,10 @@ master steps at 20 / 50 / 80 for every work). Instead:
     curve** through these totals, so they are not set one by one (proposal).
 - **When points are added (proposal):** not every 10 minutes. They are added **once, when he finishes a stretch of
   work** (the end of a shift, or of a finished piece). The total is the same, and the game does far fewer updates.
-- **Fading starts after one game year** without doing the work (owner, 2026-12-16: "a year is natural"). **How
-  fast** it drains is **not decided**: the owner will tune it by **testing in play** (owner).
+- **Fading starts after one game year** without doing the work (owner, 2026-12-16: "a year is natural"). Then it
+  drains the points inside his current level **to zero in half a year** (owner, 2026-12-16). So after **18 months**
+  without the work, he is back at the **start of his level**; he keeps the level. (The owner may still tune this by
+  testing in play.)
 - **Weak points (told to the owner):** many curves and rates to tune by testing; after many years, older people may
   all reach high levels and look alike. (A third one, "losing a level by fading feels harsh", is solved: levels are
   never lost.)
@@ -166,7 +168,8 @@ owner will find them, and set each work's rate, **as the works are designed**.
   better quality.
 - **Fading (owner, 2026-12-16):** work experience **not used slowly fades**; "it is natural" (owner). The details
   are partly decided: it drains only the points **inside the current level**, never a whole level (owner,
-  2026-12-16, above), and it starts after **one game year** unused (owner). **How fast** is tuned by testing.
+  2026-12-16, above); it starts after **one game year** unused and drains to the level's start in **half a year**
+  (owner).
 - **Hard moments** (A09 §4.11.1, 3c): the old rule gave **field** experience for a hard moment (a farm boy who
   survives a battle). Now it gives experience of the **work he was doing** at that moment (fighting on the wall),
   question 8.
@@ -300,7 +303,8 @@ A character **cannot do a work he does not know.** He knows a work by:
    successes), and enough of it may teach an advanced skill. Details in [A19 §4.9](A19-skill-system.md) (owner).
 3. ~~**How big is a work** (§4.1)~~: **Decided 2026-12-16:** a few **broad works** per job (*Craft wood*, with
    many recipes inside), not many small works (owner).
-4. **Work experience** (§4.2): 0–100, +1 per finished work, thresholds 20 / 50 / 80; fades slowly if unused?
+4. ~~**Work experience** (§4.2): 0–100, +1 per finished work, thresholds 20 / 50 / 80; fades slowly if unused?~~
+   **All decided 2026-12-16** (the steps below).
    **Partly decided 2026-12-16:** the game covers about **20 years**, chapters are not continuous; a master takes
    **the whole game** for a rule-run character, faster for the player and AI-played characters through **story
    events**; Chapter 1 (one month): most people learn **about 2 skills** (main work + side work or daily life), traits
@@ -316,7 +320,8 @@ A character **cannot do a work he does not know.** He knows a work by:
    **most** works; some works differ, and their rates are set as each work is designed (owner). **Also decided
    2026-12-16:** **1 point per time unit** (10 game minutes), times the work's rate; the model is a craftsman working
    10 hours a day who reaches level 20 in 2 years; each next level still needs more points; fading starts after
-   **one game year** unused (owner). Still open: **how fast** fading drains (to be tuned by testing in play).
+   **one game year** unused (owner). **Also decided 2026-12-16:** fading drains the points inside the level **to
+   zero in half a year** (owner).
 5. **Job ranks and posts** (§4.3): ranks defined by works and skills; some ranks are posts given by someone with
    power (captain, guild master)?
 6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
@@ -379,6 +384,9 @@ A character **cannot do a work he does not know.** He knows a work by:
   the work's rate. The model: a craftsman works **10 hours a day** and reaches **level 20 in 2 years**; each next
   level still needs more points (owner). Fading **starts after one game year** unused; its speed is tuned by testing
   (owner). Written into §4.2.
+- **2026-12-16:** **fading speed** (the last part of Q4): after the first year unused, the points inside his level
+  drain **to zero in half a year**; after 18 months he is at the start of his level, and keeps it (owner). **Q4 is
+  now fully decided.** Written into §4.2.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
