@@ -233,12 +233,13 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
     So a grudge is a **real obstacle** in the story, but not a wall: the character has to find another way.
 - **Being paid** for a work (the A10 job list's wages) comes from a post or from customers: details later.
 
-### 4.4 Recognition: "he might be a carpenter" (owner's points 3–5; details are a proposal)
+### 4.4 Recognition: "he might be a carpenter" (owner's points 3–5; decided 2026-12-16 and 2026-12-17)
 - **Each character knows some job definitions**, partly or fully. This is **knowledge in his memory**
   (MEMORIES.md decision 9), set by his **background** at the start:
-  - **common jobs** (carpenter, farmer, baker, soldier, priest, smith): known to **everyone**;
-  - **special jobs** (scout, engineer, fence, guild master): known only by people with a related background (a
-    soldier knows scouts; a merchant knows fences).
+  - **common jobs** (carpenter, farmer, baker, soldier, priest, smith): known to **everyone**; this is the
+    **default job list** (owner, 2026-12-17);
+  - **special jobs** (scout, engineer, fence, guild master): known only by people with a **related background** (a
+    soldier knows scouts; a merchant knows fences) (owner, 2026-12-17).
 - **Job knowledge never fades** (owner, 2026-12-17): the job definitions a character knows from the start, **and
   those he learns later** in the story, are a memory that **cannot fade**. The **guesses** made with them (*"Corin
   might be a scout"*) are ordinary memories and **fade as usual** (owner).
@@ -376,12 +377,10 @@ A character **cannot do a work he does not know.** He knows a work by:
    **which posts he can give** is a skill (a **default skill** for the mayor at the start); **a job is only a name**
    for recognition (farmer is a job, not a rank); both **can be faked** (owner). *Master carpenter* is **a job name**, in the **default job list** for recognition; a character can
    tell others he is one, and they believe it or not (owner, 2026-12-17).
-6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
-   can be wrong? **Partly decided 2026-12-16:** two ways to recognize a skilled worker: seeing what he made, or
-   watching him work (only with high work experience); higher experience is easier to recognize; it stays a
-   perception that can be wrong (owner). **Also decided 2026-12-17:** **job knowledge never fades**,
-   the default list and jobs learned later; guesses made with it fade as usual (owner). Still open: common vs
-   special jobs.
+6. ~~**Recognition** (§4.4)~~: **Decided 2026-12-16/17:** **common jobs** are known to everyone (the **default job
+   list**); **special jobs** only by people with a related background; a skilled worker is recognized by **seeing
+   what he made** or **watching him work** (only with high work experience); **job knowledge never fades**, but
+   the **guesses** made with it fade as usual and can be wrong (owner).
 7. **A new job becomes public** (§4.6): when about 5 people know it, or when a person with power accepts it?
    **Decided 2026-12-16 (related):** the player or an AI-played character can also make a **new title or post**,
    even **without authority** (owner). **Also decided 2026-12-16:** such a post is **real only for the people who
@@ -476,6 +475,9 @@ A character **cannot do a work he does not know.** He knows a work by:
   starts with is a memory that **cannot fade** (owner). Written into §4.4.
 - **2026-12-17:** **job definitions learned later never fade** either; **guesses** made with the job list (*"Corin
   might be a scout"*) **fade as usual** (owner). Written into §4.4.
+- **2026-12-17:** **common and special jobs** (the rest of Q6): everyone knows the **common jobs** (the default job
+  list); only people with a **related background** know **special jobs** (owner). **Q6 is now decided.** Written
+  into §4.4.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

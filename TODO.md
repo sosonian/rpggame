@@ -382,11 +382,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     who judges by what he knows; knowing which posts he can give is a skill (a default skill for the mayor);
     **a job is only a name** for recognition; both **can be faked**; *master carpenter* is a job name in the
     default list: he can claim it, others believe it or not (owner, 2026-12-17, A20 §4.3)
-  - [x] **Solved** (2026-12-16) part of Q6: two ways to recognize a skilled worker: **seeing what he made**, or
-    **watching him work** (only with high work experience); a perception that can be wrong (owner, A20 §4.4)
-  - [x] **Solved** (2026-12-17) part of Q6: **job knowledge never fades** (the default list and jobs learned
-    later); guesses made with it fade as usual (owner, A20 §4.4)
-  - [ ] Q6 the rest: common jobs known to all, special jobs by background?
+  - [x] **Solved** (2026-12-16/17) Q6: everyone knows **common jobs** (the default list), only a related background
+    knows **special jobs**; recognized by seeing what he made or watching him work; job knowledge never fades,
+    guesses fade as usual (owner, A20 §4.4)
   - [x] **Solved** (2026-12-16) part of Q7: the player or an AI-played character can also make a **new title or
     post, even without authority** (owner, A20 §4.6)
   - [x] **Solved** (2026-12-16) part of Q7: a self-made post is **real only for those who accept it**, and
