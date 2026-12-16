@@ -341,6 +341,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   every type of work has its own skills, learned by doing the work, from another character or from a book; some
   skills need another skill; three kinds: **know-how** (to create), **strategy** (a better way to decide), **perk**
   (like a trait). Example: *"stock until the next market day"* is a common Trade strategy
+- [x] **Solved** (2026-12-16): **a skill is not limited to one work**: it can be learned from several works and used
+  in any work where it fits (owner, A19 §3)
 - [ ] Answer A19's questions (§6):
   - [x] **Solved** (2026-12-14) Q1 names: A10's fields and numbered skills are **removed** (the job re-design,
     [A20](analysis/A20-jobs-works-skills.md)). **Skill** means only the learned thing in A19; how practised he is,

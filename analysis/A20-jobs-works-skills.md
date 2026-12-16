@@ -73,6 +73,9 @@ AI is needed.
   inside**. *Craft wood* is one work; making a table, a door or a cart are recipes in it (ITEMS.md §5), opened by
   know-how skills (A19). Work experience is for the whole work (*Craft wood* 60), not for each item.
 - **A work can be done for oneself, for a master, or for pay.** That is the job's business, not the work's.
+- **Nothing is locked to one place (owner):** a **work** is not limited to one job (point 3, 6), and a **skill** is
+  not limited to one work (2026-12-16): it can be learned from several works and used in any work where it fits
+  (A19 §3).
 
 ### 4.2 Work experience (proposal; the pace decided by the owner, 2026-12-16)
 **The owner's rules (2026-12-16):**
@@ -347,6 +350,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   years, so work experience is a **level** with **experience points** under it. To **level up**, a character must do
   enough work; each next level needs more points; the gain is **not the same for every work** (owner). The range,
   the curve and the rates are a proposal. Written into §4.2.
+- **2026-12-16:** **a skill is not limited to one work**: learned from several works, used in any work where it
+  fits (owner; written into A19 §3 and §4.1 here).
 - **2026-12-16:** **level range and fading** (part of Q4): levels go from **0 to 100**. Fading **only drains the
   points inside the current level**: a character never loses a level (owner). Written into §4.2.
 

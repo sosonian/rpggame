@@ -54,6 +54,12 @@ number for how practised he is belongs to the **work**: **work experience** (A20
   small, always-on benefit.)*
 - **Common and rare skills:** the market-day strategy is a **common** skill: most people who trade will learn it
   sooner or later.
+- **A skill is not limited to one work (owner, 2026-12-16):**
+  - **Learning:** the same skill can be learned from **several works** (*Steady hand* from *Smithing* or *Craft
+    wood*). So "each work has its own list of skills" means each work lists the skills it **can teach**, and two
+    lists can share a skill.
+  - **Using:** once he has a skill, it works in **any work where it fits** (*Steady hand* also helps when he mends
+    armour, not only in *Craft wood*). Which works it fits is written in the skill entry (§4.2) (proposal).
 
 ## 4. How it could work (proposal)
 ### 4.1 Skills and work experience (decided 2026-12-14, A20)
@@ -78,7 +84,8 @@ Each skill is a line in a data file, like a recipe (ITEMS.md §5). No AI is need
 | Part | Example: the market-day strategy |
 |---|---|
 | **Name** | *Stock until the next market day* |
-| **Work** (which teaches it) | Run a market stall (and other trading works) |
+| **Works that teach it** (one or more, owner 2026-12-16) | Run a market stall (and other trading works) |
+| **Works it helps** (any where it fits, owner 2026-12-16) | Every work where he buys stock to sell: a stall, a shop, a pedlar's round |
 | **Kind** | Strategy |
 | **Rarity** | **Common** (owner) |
 | **Needs** | Work experience 20 in a trading work (he has done some trading); no other skill |
@@ -219,6 +226,8 @@ gets better in weeks. So the player sees short-term progress in his skills.
   it costs **more Tiredness** (Hawk Eye on patrol); with experience the extra cost falls to nothing. **Strategy:** at
   first he **doubts** it (a low chance to choose it); using it with success raises the chance. For all three, enough
   experience may teach an **advanced skill** (owner). Written into §4.3 and §4.9.
+- **2026-12-16:** **a skill is not limited to one work**, in **both** ways: it can be **learned** from several works,
+  and once learned it can be **used** in any work where it fits (owner). Written into §3 and §4.2.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
