@@ -285,7 +285,7 @@ A character **cannot do a work he does not know.** He knows a work by:
 | **Being taught** (`ask_to_teach`, an apprentice, a sergeant drilling recruits) | The sergeant shows a recruit how to patrol |
 | **Watching** someone do it a few times | A farmhand who helps at the stall learns *Run a market stall* |
 | **A book or written orders** (needs Reading) | *The garrison's patrol orders* |
-| **Being told the steps** | *"Walk the walls, check the gate, report to me."* Simple works only |
+| **Being told the steps** (often an **order** from a superior) | *"Walk the walls, check the gate, report to me."* Simple works only. **The owner's example (2026-12-17):** the captain sends a farm boy to **defend the wall** and tells him where and how; now the farm boy **knows** the work *Defend the wall* |
 | **Making it up** (point 11) | The player designs a new work (§4.6) |
 
 - A newly learned work starts at **experience 0**; he can do it, but badly.
