@@ -77,7 +77,7 @@ AI is needed.
   not limited to one work (2026-12-16): it can be learned from several works and used in any work where it fits
   (A19 §3).
 
-### 4.2 Work experience (proposal; the pace decided by the owner, 2026-12-16)
+### 4.2 Work experience (decided by the owner, 2026-12-16 and 2026-12-17)
 **The owner's rules (2026-12-16):**
 - **The whole game covers about 20 game years.** Time **between chapters is not continuous**: the game jumps
   forward from one chapter to the next.
@@ -89,8 +89,8 @@ AI is needed.
   work**, and one from **side work or daily life** (cooking, mending, a second job) (owner, changed 2026-12-16;
   before: "most 1, a few 2", because in real life a person can learn more than one thing in a month).
   **Traits change it:** some traits let a character learn **3 or more** in the month; other traits make him learn
-  **only 1, or none** (owner). Trait names, for example **Quick Learner** and **Slow Learner** or **Lazy**, are a
-  **(proposal)**. (The learning chances in A19 §4.6, about 1 in 30 per working day for a common skill, must be
+  **only 1, or none** (owner). Trait names, for example **Quick Learner** and **Slow Learner** or **Lazy**, are
+  **approved** (owner, 2026-12-17). (The learning chances in A19 §4.6, about 1 in 30 per working day for a common skill, must be
   checked against this: A19 Q4.)
 - **Skill experience grows faster than work experience** (A19 §4.9). So the player sees short-term progress in his
   skills (a better lyre each week), while the work (*Craft wood*) grows slowly over years.
@@ -103,7 +103,7 @@ master steps at 20 / 50 / 80 for every work). Instead:
 - **Each skill sets its own work level** to open its learning chance (for example 35 for one skill, 70
   for another). This is how **most works** open their skills.
 - **A few works** (not often) open some skills by **another situation** instead. What situations is a
-  **(proposal)**: a story event, a teacher, owning a certain tool or place.
+  **approved 2026-12-17**: a story event, a teacher, owning a certain tool or place.
 - **The number itself is used for success chance and quality** of the work (owner). It works quietly in the
   background.
 - **The number is linked to recognition** (§4.4): high experience shows in how he works (owner).
@@ -129,14 +129,14 @@ master steps at 20 / 50 / 80 for every work). Instead:
   Experience points are a **whole number**, so nothing is lost to rounding.
 - **The model to set the numbers (owner, 2026-12-16):** a craftsman in the Middle Ages works about **10 hours a
   day**, and should reach **level 20 in 2 years**.
-  - 10 hours = **60 time units a day**. With about **300 working days a year** (proposal), that is **18,000 points a
+  - 10 hours = **60 time units a day**. With about **300 working days a year** (approved 2026-12-17), that is **18,000 points a
     year**.
-  - So the **total** points needed (proposal, from the model): level **20 = 36,000**, level **50 = 144,000**, level
+  - So the **total** points needed (approved 2026-12-17, from the model): level **20 = 36,000**, level **50 = 144,000**, level
     **80 = 360,000**.
   - These are **totals**, not points per level. **Each next level still needs more points than the last** (owner):
     early levels take a few hundred points each, later ones thousands. The points for each level come from **one
-    curve** through these totals, so they are not set one by one (proposal).
-- **When points are added (proposal):** not every 10 minutes. They are added **once, when he finishes a stretch of
+    curve** through these totals, so they are not set one by one (approved 2026-12-17).
+- **When points are added (approved 2026-12-17):** not every 10 minutes. They are added **once, when he finishes a stretch of
   work** (the end of a shift, or of a finished piece). The total is the same, and the game does far fewer updates.
 - **Fading starts after one game year** without doing the work (owner, 2026-12-16: "a year is natural"). Then it
   drains the points inside his current level **to zero in half a year** (owner, 2026-12-16). So after **18 months**
@@ -151,7 +151,7 @@ years** and **80 after 20 years** of steady work (why: about 2 years makes a dec
 journeyman, and 20 years is the whole game; 100 stays rare). **Some works are different** (faster or slower); the
 owner will find them, and set each work's rate, **as the works are designed**.
 
-**Numbers (proposal), set by game years:**
+**Numbers, set by game years (decided):**
 - **Levels 0 to 100** per work (above). The gain per finished work is **small** and **shrinks near the top**. It is set so that
   steady work (most days) gives about: **20 after 2 years**, **50 after 8 years**,
   **80 after 20 years** (no level names; "master" here means only "very high"). Hard or important work gives more; story events give jumps.
@@ -357,33 +357,19 @@ A character **cannot do a work he does not know.** He knows a work by:
    successes), and enough of it may teach an advanced skill. Details in [A19 §4.9](A19-skill-system.md) (owner).
 3. ~~**How big is a work** (§4.1)~~: **Decided 2026-12-16:** a few **broad works** per job (*Craft wood*, with
    many recipes inside), not many small works (owner).
-4. ~~**Work experience** (§4.2): 0–100, +1 per finished work, thresholds 20 / 50 / 80; fades slowly if unused?~~
-   **All decided 2026-12-16** (the steps below).
-   **Partly decided 2026-12-16:** the game covers about **20 years**, chapters are not continuous; a master takes
-   **the whole game** for a rule-run character, faster for the player and AI-played characters through **story
-   events**; Chapter 1 (one month): most people learn **about 2 skills** (main work + side work or daily life), traits
-   make it 3+ or 1–0 (changed 2026-12-16); **skill experience grows faster** than work
-   experience; exact numbers are hidden, seen only with the trait **Chosen One** (owner). **Also decided
-   2026-12-16:** **no shared levels** (no apprentice / journeyman / master); each skill sets its own experience
-   number to open, a few works open skills another way; the number gives success chance and quality, and helps
-   recognition (owner); an **unused work slowly fades** (owner). **Also decided 2026-12-16:** work experience is a
-   **work level** with **experience points** under it; to level up he must do enough work; each next level needs
-   more points; the gain is **different for each work** (owner). **Also decided 2026-12-16:** levels **0 to 100**;
-   fading drains only the points **inside the current level**, never a whole level (owner). **Also decided
-   2026-12-16:** the **default pace** is about level **20 / 50 / 80 after 2 / 8 / 20 years** of steady work, for
-   **most** works; some works differ, and their rates are set as each work is designed (owner). **Also decided
-   2026-12-16:** **1 point per time unit** (10 game minutes), times the work's rate; the model is a craftsman working
-   10 hours a day who reaches level 20 in 2 years; each next level still needs more points; fading starts after
-   **one game year** unused (owner). **Also decided 2026-12-16:** fading drains the points inside the level **to
-   zero in half a year** (owner).
-5. **Job ranks and posts** (§4.3): ranks defined by works and skills; some ranks are posts given by someone with
-   power (captain, guild master)? **Partly decided 2026-12-16:** a post is **given by a superior character**, who
-   is AI-played; he judges by what he **knows** (seen, heard, trust), not hidden numbers; knowing **which posts he
-   can give** is a **skill**; at the start, characters like the mayor get it as a **default skill** that lists the
-   posts and how many (owner). **Also decided 2026-12-16:** **every rank is a post** given from above or by another
-   authority (guild master too); **a job is only a name for recognition** (farmer is a job, not a rank); both a job
-   and a rank **can be faked** (owner). **Q5 is decided.** (Whether *master carpenter* is only a job name is a
-   proposal.)
+4. ~~**Work experience** (§4.2)~~: **Decided 2026-12-16/17:** work **levels 0–100** with experience points under
+   them; **1 point per 10 game minutes** × the work's rate, added at the end of a stretch of work; default pace level
+   20 / 50 / 80 after 2 / 8 / 20 years (a craftsman, 10 hours a day, about 300 working days a year), each next level
+   from **one curve**; **no shared levels**: each skill sets its own level to open (a few works open skills by a
+   story event, a teacher, or owning a tool or place); fading starts after **one unused year** and drains the
+   points inside the level to zero in half a year, never a whole level; the game covers about **20 years**; story
+   events speed up the player and AI-played characters; Chapter 1: **about 2 skills** per person (Quick Learner
+   more; Slow Learner, Lazy fewer); exact numbers seen only with **Chosen One** (owner). Details in §4.2.
+5. ~~**Job ranks and posts** (§4.3)~~: **Decided 2026-12-16:** **every rank is a post** given by a superior
+   (AI-played) or another authority (a guild master), who judges by what he **knows**, not hidden numbers; knowing
+   **which posts he can give** is a skill (a **default skill** for the mayor at the start); **a job is only a name**
+   for recognition (farmer is a job, not a rank); both **can be faked** (owner). (Whether *master carpenter* is only
+   a job name is still a proposal.)
 6. **Recognition** (§4.4): common jobs known to all, special jobs by background; the result is a perception that
    can be wrong? **Partly decided 2026-12-16:** two ways to recognize a skilled worker: seeing what he made, or
    watching him work (only with high work experience); higher experience is easier to recognize; it stays a
@@ -471,6 +457,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-16:** **he must persuade people**: a new job, title or post only matters if he **persuades** someone to
   accept it; a nobody persuades no one. People need **a reason** to follow him: trust, money, fear, or others (these
   are only examples) (owner). Written into §4.6.
+- **2026-12-17:** **the small details of §4.2 approved** (owner): about **300 working days a year**; the points per
+  level from **one curve** through the totals (level 20 = 36,000, 50 = 144,000, 80 = 360,000); points added at the
+  **end of a stretch of work**; trait names **Quick Learner**, **Slow Learner** (and **Lazy**); the other situations
+  that open a skill: a **story event**, a **teacher**, owning a certain **tool or place**.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

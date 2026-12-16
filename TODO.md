@@ -1,6 +1,6 @@
 # To-do: questions not decided yet
 
-The owner's list of open questions from the analysis reports. Updated: **2026-12-16**.
+The owner's list of open questions from the analysis reports. Updated: **2026-12-17**.
 
 - `[ ]` = still open. `[x] **Solved**` = decided (with the date and the answer).
 - When a question is decided, it is marked here **and** recorded in its report.
@@ -372,33 +372,15 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     lyre experience), perk (Hawk Eye: extra Tiredness at first, falling to nothing), strategy (doubted at first,
     chosen more often after successes); enough experience may teach an advanced skill (owner, A19 §4.9)
   - [x] **Solved** (2026-12-16) Q3: **broad works**, a few per job, many recipes inside (*Craft wood*) (owner)
-  - [x] **Solved** (2026-12-16) part of Q4: the game covers about **20 years** (chapters not continuous); a master
-    takes **the whole game** for rule-run characters, faster for the player and AI-played characters through
-    **story events**; Chapter 1: most people learn **about 2 skills** (main work + side work or daily life), some
-    traits give 3+, others 1 or none (changed 2026-12-16); **skill experience grows faster** than work
-    experience; exact numbers hidden, seen only with the trait **Chosen One** (owner, A20 §4.2)
-  - [x] **Solved** (2026-12-16) part of Q4: **no shared levels** (no apprentice / journeyman / master); each skill
-    sets its own work-experience number to open; a few works open skills another way; the number gives success
-    chance and quality (owner, A20 §4.2)
-  - [x] **Solved** (2026-12-16) part of Q4: an unused work **slowly fades** (owner, A20 §4.2)
-  - [x] **Solved** (2026-12-16) part of Q4: work experience is a **work level** with **experience points** under it;
-    to level up he must do enough work; each next level needs more points; the gain is **different for each work**
-    (owner, A20 §4.2)
-  - [x] **Solved** (2026-12-16) part of Q4: levels **0 to 100**; fading **only drains points inside the current
-    level**, never a whole level (owner, A20 §4.2)
-  - [x] **Solved** (2026-12-16) part of Q4: the **default pace** is about level 20 / 50 / 80 after 2 / 8 / 20 years
-    of steady work for most works; some works differ, their rates set as each work is designed (owner, A20 §4.2)
-  - [x] **Solved** (2026-12-16) part of Q4: **1 point per time unit** (10 game minutes) × the work's rate; model: a
-    craftsman, 10 hours a day, reaches level 20 in 2 years; each next level needs more points; fading **starts after
-    one game year** unused (owner, A20 §4.2)
-  - [x] **Solved** (2026-12-16) the rest of Q4: fading drains the points inside the level **to zero in half a
-    year** (after the first year unused). **Q4 is fully decided** (owner, A20 §4.2)
-  - [x] **Solved** (2026-12-16) part of Q5: a post is **given by a superior character** (AI-played); he judges by
-    what he knows, not hidden numbers; knowing **which posts he can give** is a **skill**, given as a **default
-    skill** at the start (the mayor: which posts, how many) (owner, A20 §4.3)
-  - [x] **Solved** (2026-12-16) the rest of Q5: **every rank is a post** given from above or by another authority
-    (guild master too); **a job is only a name** for recognition (farmer is a job); both **can be faked**. **Q5 is
-    decided** (owner, A20 §4.3)
+  - [x] **Solved** (2026-12-16/17) Q4: work **levels 0–100** with points under them; 1 point per 10 game minutes ×
+    the work's rate, added at the end of a stretch of work; default pace 20 / 50 / 80 after 2 / 8 / 20 years
+    (about 300 working days a year), each level from one curve; no shared levels, each skill sets its own level;
+    fading after one unused year, drains the level's points in half a year, never a whole level; about 20 game
+    years; story events speed up the player; Chapter 1: about 2 skills each (Quick Learner / Slow Learner, Lazy);
+    exact numbers only with **Chosen One** (owner, A20 §4.2)
+  - [x] **Solved** (2026-12-16) Q5: **every rank is a post** given by a superior (AI-played) or another authority,
+    who judges by what he knows; knowing which posts he can give is a skill (a default skill for the mayor);
+    **a job is only a name** for recognition; both **can be faked** (owner, A20 §4.3)
   - [x] **Solved** (2026-12-16) part of Q6: two ways to recognize a skilled worker: **seeing what he made**, or
     **watching him work** (only with high work experience); a perception that can be wrong (owner, A20 §4.4)
   - [ ] Q6 the rest: common jobs known to all, special jobs by background?
