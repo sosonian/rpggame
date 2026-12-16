@@ -290,17 +290,19 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - A newly learned work starts at **experience 0**; he can do it, but badly.
 
-### 4.6 New jobs and new works (owner's point 11; details are a proposal)
+### 4.6 New jobs and new works (owner's point 11; decided 2026-12-16 and 2026-12-17)
 - **The player** names a new work or job in a simple editor: its **steps** (existing actions), the **skills** it
   needs and teaches, and for a job the **works and skills** that make it.
 - **An AI-played character** can do the same: the AI writes it, and the **rules check it** (only existing actions,
   in a sensible order), as for ideas (IDEAS.md §3.2–3.3).
 - **It is not real until others know** (owner): at first it lives only in the creator's memory. It **spreads** like
   any knowledge: he tells people, teaches the work, or others see him do it.
-  - Proposal: a new **work** is real for each person who **knows** it (he can do it).
-  - Proposal: a new **job** is recognized by a person once he knows its definition; it becomes **a public thing**
-    (in everyone's common knowledge) when, for example, **5 people** know it, or a **person with power** (the mayor,
-    a guild) accepts it (question 7).
+  - A new **work** is real for each person who **knows** it (he can do it).
+  - **A new job name only spreads person by person** (owner, 2026-12-17; option D): each person who learns it (told,
+    taught the work, or sees it done) knows it **forever** (job knowledge never fades). There is **no switch** that
+    makes it common knowledge or adds it to the default job list, **not even at the time jump to the next chapter**:
+    it lives on in the memory of the people who know it, and they carry it into the next chapter. That is enough
+    (owner).
 - **New titles and posts (owner, 2026-12-16):** the player or an AI-played character can also make a **new
   title** or a **new post**, **even if he has no authority**.
   - **How this fits "every rank is given from above" (owner, 2026-12-16: "that's my whole idea"):** a post made by
@@ -389,11 +391,11 @@ A character **cannot do a work he does not know.** He knows a work by:
    what he made** or **watching him work** (only with high work experience, and it depends on the watcher's
    related traits and own experience in that work); **job knowledge never fades**, but
    the **guesses** made with it fade as usual and can be wrong (owner).
-7. **A new job becomes public** (§4.6): when about 5 people know it, or when a person with power accepts it?
-   **Decided 2026-12-16 (related):** the player or an AI-played character can also make a **new title or post**,
-   even **without authority** (owner). **Also decided 2026-12-16:** such a post is **real only for the people who
-   accept it** (his own band), and becomes **official** when a **person with power accepts it** (owner). Still a
-   proposal: a new **job** name becomes common knowledge when about 5 people know it.
+7. ~~**A new job becomes public** (§4.6)~~: **Decided 2026-12-16/17:** anyone, even **without authority**, can make a
+   **new title or post**; it is real **only for those who accept it** and becomes **official** when a **person
+   with power** accepts it; he must **persuade** people. A new **job name** only **spreads person by person**
+   (option D) and never becomes "common" by a rule, not even at the next chapter: the people who know it carry it
+   on (owner).
 8. **Hard moments** (§4.2): they give experience of the work he was doing at that moment?
 9. **Lifestyle traits** (Blacksmith, Hunter…, TRAITS.md): replace them with perk skills, or keep them as traits?
 10. **Bargaining and Appraising** (used in A18): are they **works** (with experience) or **skills**?
@@ -492,6 +494,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-17:** **how the watcher's judgement works** approved (owner): the chance rises with his level in that
   work (or a close one) and with **Observant** (Oblivious lowers it); with no experience he notices only a **very**
   high worker; an expert's judgement is surer ("sure" or "fairly sure"), a layman's "unsure". Written into §4.4.
+- **2026-12-17:** **a new job name** (the rest of Q7): option **D**: it spreads **person by person** only; no
+  switch makes it common knowledge, **even at the time jump to the next chapter**; it lasts in the memory of the
+  people who know it, and they bring it into the next chapter (owner). **Q7 is now decided.** Written into §4.6.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
