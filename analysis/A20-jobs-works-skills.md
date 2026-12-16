@@ -207,6 +207,13 @@ A job definition says **which works and skills** make a person that job, and at 
   - **Details (proposal):** the skill also sets the **limit**: a captain can name **sergeants**, but not other
     captains. A poor judge of people chooses worse. Because it is a skill, a **new mayor** can also **learn** it in
     the post (by doing the work of a mayor, or being taught).
+  - **Example: the new captain (owner, 2026-12-16).** A character is **promoted to captain**. The **previous
+    captain does not like him**, so he will not talk to him or teach him how to be a captain. The new captain can
+    still learn the captain's skills in other ways (A19 §4.6):
+    1. **From a book:** he finds a book in the **library**, something like *"How to be a good captain"*;
+    2. **From other people** who know how;
+    3. **By watching** how the previous captain does his job.
+    So a grudge is a **real obstacle** in the story, but not a wall: the character has to find another way.
 - **Being paid** for a work (the A10 job list's wages) comes from a post or from customers: details later.
 
 ### 4.4 Recognition: "he might be a carpenter" (owner's points 3–5; details are a proposal)
@@ -409,6 +416,9 @@ A character **cannot do a work he does not know.** He knows a work by:
   **AI-played** in Chapter 1 and later. He chooses by what he knows (seen, heard, trust), not hidden numbers. Knowing
   **which posts he can give** is a **skill**; at the start of the game, important characters (the mayor) get it as a
   **default skill** listing the posts and how many (owner). Written into §4.3.
+- **2026-12-16:** **example, the new captain** (owner): the previous captain dislikes him and will not teach him, so
+  he learns from a **book in the library**, from **other people**, or by **watching** the previous captain work.
+  Written into §4.3.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
