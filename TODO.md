@@ -405,7 +405,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-16) part of Q7: the player or an AI-played character can also make a **new title or
     post, even without authority** (owner, A20 §4.6)
   - [x] **Solved** (2026-12-16) part of Q7: a self-made post is **real only for those who accept it**, and
-    **official** when a **person with power accepts it** (owner, A20 §4.6)
+    **official** when a **person with power accepts it**; he must **persuade** people, who need a reason to follow
+    him (trust, money, fear, or others) (owner, A20 §4.6)
   - [ ] Q7 the rest: a new **job** name becomes common knowledge when about 5 people know it?
   - [ ] Q8 hard moments give experience of the work he was doing?
   - [ ] Q9 lifestyle traits: replace with perk skills, or keep?

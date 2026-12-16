@@ -295,6 +295,10 @@ A character **cannot do a work he does not know.** He knows a work by:
     band"*: his followers obey, but the lord does not recognize it. If a person with power later **accepts** the
     post, it becomes official in his domain (the same idea as question 7). Claiming such a post outside the group
     is close to **faking** a rank (§4.3).
+  - **He must persuade people (owner, 2026-12-16):** making up a new job, title or post is free, but it only matters
+    if he **persuades** someone to take it on or follow it. **If he is nobody, no one will be persuaded.** People
+    follow him only if they have **a reason**: for example **trust** in him, **money** (he pays them, like hiring
+    mercenaries) or **fear**. These are **only examples**: there can be other reasons too (owner).
 - **Example:** the player invents *"Night watch on the river ford"* (a work: walk the bank, observe, light the signal
   fire). He teaches it to three militia men. Now they can do it, and it can open a skill, *Reading the river at
   night*.
@@ -464,6 +468,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-16:** **a self-made post** (part of Q7): it is **real only for those who accept it** (a man names a
   follower "captain of the band"; the lord ignores it), and becomes **official** when a **person with power accepts
   it** (owner: "that's my whole idea"). Written into §4.6.
+- **2026-12-16:** **he must persuade people**: a new job, title or post only matters if he **persuades** someone to
+  accept it; a nobody persuades no one. People need **a reason** to follow him: trust, money, fear, or others (these
+  are only examples) (owner). Written into §4.6.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
