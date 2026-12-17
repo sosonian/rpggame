@@ -187,10 +187,15 @@ A character **believes** an event is real when he learns of it, as for any major
     event lasts;
   - when he **learns the event is over**, the floor goes away and his Stress fades normally. A man who has not heard
     that it ended **keeps** the floor.
-- **Example (proposal):** floor **30** (Stress is 0–100). A man at 10 jumps to 30; a man at 50 stays at 50; sleep and
-  prayer cannot bring him under 30 until he learns the battle ended.
-- **Still open (Q8):** the floor's size; which traits move it (Craven higher, Brave or a veteran lower?); which other
-  event types have
+- **Plus a daily rise and a ceiling (owner, 2026-12-17, Q8):** the floor alone was not enough. While the event lasts,
+  the event **also adds a little Stress each day**, so a long siege weighs more than a short one. This daily rise
+  **stops at a ceiling**. The ceiling limits only what the event itself adds: other causes (hunger, a wound, seeing a
+  friend die) can still push Stress above it. (Stress is 0 = no stress, 100 = the worst; Breaking from 80, A13.)
+- **Example (proposal):** floor **30**, **+1 a day**, ceiling **60** (below Breaking at 80). A man at 0 learns of the
+  battle: he jumps to 30, then 31, 32… and stops rising from the battle at 60, about a month later. Sleep and prayer
+  still lower him, but never under 30 until he learns the battle ended.
+- **Still open (Q8):** the sizes of the floor, the daily rise and the ceiling; which traits move them (Craven higher,
+  Brave or a veteran lower?); which other event types have
   (Brave less, Craven more?); which other event types have it (siege, plague?).
 
 - **Effects:** like Emotions: they change dialogue chances, plans, Stress (A13), work. They also change how the
@@ -241,7 +246,8 @@ A character **believes** an event is real when he learns of it, as for any major
 7. **Music** (§4.7): it follows the player's knowledge, not the truth; 3–4 levels per event type; rises with time
    and the share of the town that knows?
 8. **Base Stress** (§4.6.1, the owner's rule 2026-12-17; **everyone who knows of the event** gets it; it works as
-   a **floor**, owner 2026-12-17): the floor's size (30?); which traits move it; which event types have it?
+   a **floor**, plus a **daily rise** up to a **ceiling**, owner 2026-12-17): the sizes (floor 30, +1 a day, ceiling
+   60?); which traits move them; which event types have it?
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**
@@ -264,6 +270,8 @@ A character **believes** an event is real when he learns of it, as for any major
 - **2026-12-17:** part of Q8: base Stress works as a **floor**: Stress rises up to it when he learns of the event,
   still falls each day as usual but never below it, and the floor goes away when he learns the event is over
   (owner). Written into §4.6.1.
+- **2026-12-17:** more of Q8: the event **also adds Stress each day** while it lasts, up to a **ceiling**; so base
+  Stress has a **floor and a ceiling** (owner). The ceiling limits only what the event adds. Written into §4.6.1.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
