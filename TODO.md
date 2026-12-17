@@ -415,11 +415,14 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     never fades, current state fades (owner)
   - [x] **Solved** (2026-12-17) Q2: the **14 event types** accepted (more later, owner); rare ones: everyone knows
     they exist, only a related background knows how they work (owner)
-  - [ ] Q3 the parts of an event type entry?
+  - [x] **Solved** (2026-12-17) Q3: the **seven parts** accepted, plus an eighth, **base Stress** during events like
+    battles (owner)
   - [x] **Solved** (2026-12-17) Q4: rule-run characters **can guess from strong signs** (owner, A21 §4.4)
   - [ ] Q5 plans: templates per event type, chosen by traits, job and family?
   - [ ] Q6 temporary traits: Emotion group or a new **Event state** group? The examples?
   - [ ] Q7 music: follows the player's knowledge, not the truth; 3–4 levels; rises with time and who knows?
+  - [ ] Q8 base Stress during a battle event (the owner's rule, 2026-12-17): how much; once, each day, or a floor;
+    who gets it; traits; which event types?
 
 ---
 

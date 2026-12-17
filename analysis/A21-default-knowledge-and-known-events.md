@@ -91,6 +91,11 @@ Each known event type is **one entry in a data file**, like a work or a recipe. 
 | **How it ends** | Declared over (victory, defeat, the enemy leaves); seen (the enemy is gone) |
 | **Hard moments** (A20 Q14) | Its outcomes are tagged *battle and death* |
 | **Music** (§4.7) | Tense at first; more tense and grand as it goes on and spreads |
+| **Base Stress** (§4.6.1, owner 2026-12-17) | While the battle lasts, people who believe it gain a basic Stress degree (A13). Amount: open (Q8) |
+
+**The parts of an entry (decided by the owner, 2026-12-17, Q3):** the seven parts above (who declares, the
+declaration, signs, plans, temporary traits, how it ends, music and the hard-moment tag), **plus an eighth part
+added by the owner: base Stress** for events like battles.
 
 **The Chapter 1 list (accepted by the owner, 2026-12-17, Q2; the owner will add more later):** invasion battle,
 defence battle, siege, plague, crop failure, fire, flood, a trial of heresy, a public execution, a jousting
@@ -167,6 +172,13 @@ A character **believes** an event is real when he learns of it, as for any major
 | Tournament, festival | Gregarious, Lustful | **Festive** (Fun need filled faster, A12) |
 | Coronation | Ambitious | **Hopeful** (seeks favour) |
 
+#### 4.6.1 Base Stress during an event (the owner's rule, 2026-12-17; details are open)
+- **The owner's rule:** during events such as an **invasion battle** or a **defence battle**, the people involved
+  gain a **basic Stress degree** (A13) for as long as the event lasts.
+- **Open (Q8):** how much; whether it is added **once**, added **each day**, or a **floor** Stress cannot fall below
+  while the event lasts; who gets it (everyone who believes it, or only those in danger); which traits change it
+  (Brave less, Craven more?); which other event types have it (siege, plague?).
+
 - **Effects:** like Emotions: they change dialogue chances, plans, Stress (A13), work. They also change how the
   **hard moments** of the event hit him (Afraid → more likely to break; Battle-eager → less).
 
@@ -206,13 +218,16 @@ A character **believes** an event is real when he learns of it, as for any major
    never fades, current state fades (owner).
 2. ~~**Event types** (§4.2)~~: **Decided 2026-12-17:** the 14-type list is accepted; the owner will add more later.
    Rare ones: everyone knows they exist, only a related background knows how they work (owner).
-3. **Event type entry** (§4.2): the parts (declaration, signs, plans, temporary traits, ending, hard moments, music)?
+3. ~~**Event type entry** (§4.2)~~: **Decided 2026-12-17:** the seven parts accepted, plus an eighth, **base
+   Stress** for events like battles (owner).
 4. ~~**Rule-run characters and signs** (§4.4)~~: **Decided 2026-12-17:** rule-run characters **can guess from strong
    signs** (owner). (How: sign strength, background or work, Observant, several signs add up: proposal.)
 5. **Plans** (§4.5): plan templates per event type, chosen by traits, job and family?
 6. **Temporary traits** (§4.6): the Emotion group, or a new group **Event state**? The examples?
 7. **Music** (§4.7): it follows the player's knowledge, not the truth; 3–4 levels per event type; rises with time
    and the share of the town that knows?
+8. **Base Stress** (§4.6.1, the owner's rule 2026-12-17): how much; added once, each day, or a floor while the
+   event lasts; who gets it; which traits change it; which event types have it?
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**
@@ -228,6 +243,9 @@ A character **believes** an event is real when he learns of it, as for any major
 - **2026-12-17:** the Chapter 1 list of **14 event types** is accepted, more to be added later by the owner; for
   **rare** event types, everyone knows they **exist**, only a **related background** knows **how they work** (Q2)
   (owner). Written into §4.1 and §4.2.
+- **2026-12-17:** the **seven parts** of an event type entry are accepted, and the owner **adds an eighth: base
+  Stress**: during events like an invasion or defence battle, people gain a basic Stress degree (Q3) (owner).
+  Written into §4.2 and §4.6.1; the details are the new Q8.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
