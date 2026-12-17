@@ -423,8 +423,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q7 music: follows the player's knowledge, not the truth; 3–4 levels; rises with time and who knows?
   - [ ] Q8 base Stress during a battle event (the owner's rule, 2026-12-17): **everyone who knows of it** gets it (owner);
     it works as a **floor** (owner, 2026-12-17): Stress rises up to it, falls as usual but never below it, gone when
-    he learns the event ended; **plus a daily rise up to a ceiling** (owner, 2026-12-17). Still open: the sizes
-    (floor **15**, decided by the owner; +1 a day, ceiling 60?), traits, which event types?
+    he learns the event ended; **plus a daily rise up to a ceiling** (owner, 2026-12-17);
+    floor **15**, **+1 a day**, ceiling **60** for most people (owner); some people have a **high chance
+    to skip** the daily rise (owner). Still open: who skips and what chance; which event types?
 
 ---
 

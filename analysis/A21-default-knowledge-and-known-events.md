@@ -91,7 +91,7 @@ Each known event type is **one entry in a data file**, like a work or a recipe. 
 | **How it ends** | Declared over (victory, defeat, the enemy leaves); seen (the enemy is gone) |
 | **Hard moments** (A20 Q14) | Its outcomes are tagged *battle and death* |
 | **Music** (§4.7) | Tense at first; more tense and grand as it goes on and spreads |
-| **Base Stress** (§4.6.1, owner 2026-12-17) | While the battle lasts, everyone who knows of it gains a basic Stress degree (A13). Amount: open (Q8) |
+| **Base Stress** (§4.6.1, owner 2026-12-17) | While the battle lasts, everyone who knows of it gains a basic Stress degree (A13). Floor 15, +1 a day, ceiling 60; some people often skip the daily rise (Q8) |
 
 **The parts of an entry (decided by the owner, 2026-12-17, Q3):** the seven parts above (who declares, the
 declaration, signs, plans, temporary traits, how it ends, music and the hard-moment tag), **plus an eighth part
@@ -192,12 +192,14 @@ A character **believes** an event is real when he learns of it, as for any major
   **stops at a ceiling**. The ceiling limits only what the event itself adds: other causes (hunger, a wound, seeing a
   friend die) can still push Stress above it. (Stress is 0 = no stress, 100 = the worst; Breaking from 80, A13.)
 - **The floor is 15** (owner, 2026-12-17; 30 was too high for news alone).
-- **Example (daily rise and ceiling: proposal):** floor **15**, **+1 a day**, ceiling **60** (below Breaking at 80).
-  A man at 0 learns of the battle: he jumps to 15, then 16, 17… and stops rising from the battle at 60, about 45 days
+- **The formula for most people (owner, 2026-12-17):** floor **15**, **+1 a day**, ceiling **60** (below Breaking
+  at 80).
+- **Some people often skip the daily rise (owner, 2026-12-17):** they are **not immune**, but each day they have a
+  **high chance** that the battle adds **no** Stress that day. Who they are and how high the chance is: open (Q8).
+- **Example:** a man at 0 learns of the battle: he jumps to 15, then 16, 17… and stops rising from the battle at 60, about 45 days
   later. Sleep and prayer still lower him, but never under 15 until he learns the battle ended.
-- **Still open (Q8):** the sizes of the daily rise and the ceiling; which traits move them (Craven higher,
-  Brave or a veteran lower?); which other event types have
-  (Brave less, Craven more?); which other event types have it (siege, plague?).
+- **Still open (Q8):** who often skips the daily rise (Brave, a veteran?), and how high the chance; does anyone
+  (Craven?) get more; which other event types have base Stress (siege, plague?).
 
 - **Effects:** like Emotions: they change dialogue chances, plans, Stress (A13), work. They also change how the
   **hard moments** of the event hit him (Afraid → more likely to break; Battle-eager → less).
@@ -247,8 +249,8 @@ A character **believes** an event is real when he learns of it, as for any major
 7. **Music** (§4.7): it follows the player's knowledge, not the truth; 3–4 levels per event type; rises with time
    and the share of the town that knows?
 8. **Base Stress** (§4.6.1, the owner's rule 2026-12-17; **everyone who knows of the event** gets it; it works as
-   a **floor**, plus a **daily rise** up to a **ceiling**, owner 2026-12-17): the sizes (floor **15**, decided; +1 a day,
-   ceiling 60?); which traits move them; which event types have it?
+   a **floor**, plus a **daily rise** up to a **ceiling**, owner 2026-12-17): floor **15**, **+1 a day**, ceiling **60** for most
+   people (decided); some people have a **high chance to skip** the daily rise (decided): who, and what chance?; which traits move them; which event types have it?
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**
@@ -274,6 +276,8 @@ A character **believes** an event is real when he learns of it, as for any major
 - **2026-12-17:** more of Q8: the event **also adds Stress each day** while it lasts, up to a **ceiling**; so base
   Stress has a **floor and a ceiling** (owner). The ceiling limits only what the event adds. Written into §4.6.1.
 - **2026-12-17:** the **floor is 15** (owner). Written into §4.6.1.
+- **2026-12-17:** **+1 a day** up to a ceiling of **60** for most people; **some people** have a **high chance each
+  day** that the battle adds nothing (not immune) (owner). Written into §4.6.1.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
