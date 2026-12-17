@@ -376,8 +376,9 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
     characters of the invading empire live the same war as a **Campaign** (with battles and a siege), while the town
     lives it as an **Enemy invasion** (with defences and a siege). One war, two event types, by side.
   - **Stress for the attacking side is half of the defending side** (owner, 2026-12-18). Floors: **Campaign 5**
-    (invasion 10), **battle 10** (defence 20), **siege as attacker 7.5** (siege as defender 15). Whether the **daily
-    rise** is also halved (+1 every two days), and how 7.5 is rounded, is a proposal (question 14).
+    (invasion 10), **battle 10** (defence 20). The **daily rise is halved** too: **+1 every two days** (owner,
+    2026-12-18, Q14).
+  - **A siege adds no Stress to the attacking side** (owner, 2026-12-18, Q14): only the besieged feel it (floor 15).
 - **Several events at once** (owner, 2026-12-18): during an enemy invasion, people can be inside **three tense
   events at the same time**: the **enemy invasion**, a **siege**, and a **defence** (fight). **Each one adds
   tension** (base Stress, §4.6.1) to the related people, **until that event ends**. The defence ends when the fight
@@ -426,8 +427,8 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 13. ~~**Several tense events at once** (§9.4)~~: **Decided 2026-12-18:** base Stress **adds up**; floors **enemy
     invasion 10, siege 15, defence 20** (up to 45 together); each event's daily rise stops at its own ceiling (60);
     the **total** is limited only by **100**, so breaking is possible and normal in such times (owner).
-14. **Halved Stress details** (§9.4): is the attacking side's **daily rise** halved too (+1 every two days)? And the
-    siege floor 7.5: keep half points, or round to **8**? (Proposal: halve the rise; round up to 8.)
+14. ~~**Halved Stress details** (§9.4)~~: **Decided 2026-12-18:** the attacking side's daily rise is halved too
+    (**+1 every two days**); a **siege adds no Stress** to the attacking side (owner).
 
 ### 9.6 The owner's decisions (§9)
 - **2026-12-17:** **Enemy invasion** replaces **defence battle** (owner corrected: it is the defending side, not invasion battle): a bigger event lasting a long period, made of **sub-events** such as **defence battle** and **siege** (Q9) (owner). Written into §9.4.
@@ -449,3 +450,5 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 - **2026-12-18:** **Campaign** (Q12): used **in Chapter 1, on the empire's side**; the declared names by aim are
   accepted; its events are **battle** and **siege**; **Stress for the attacking side is half** of the defending
   side (owner). Written into §9.4.
+- **2026-12-18:** **halved Stress details** (Q14): the attacking side's daily rise is **+1 every two days**; a
+  **siege adds no Stress** to the attacking side (owner). Written into §9.4. **All §9 questions are now decided.**

@@ -443,7 +443,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     siege, **each week** in a plague; lasting traits gained at night (owner)
   - [x] **Solved** (2026-12-18) Q12: Campaign is used **in Chapter 1, on the empire's side**; names by aim accepted;
     its events are battle and siege; Stress for the attacking side is **half** of the defending side (owner)
-  - [ ] Q14 halved Stress details: the daily rise halved too (+1 every two days)? Siege floor 7.5 → round to 8?
+  - [x] **Solved** (2026-12-18) Q14: the attacking side's daily rise is halved (+1 every two days); a **siege adds
+    no Stress** to the attacking side (owner)
+  - [ ] Mark A21 §9 **Final** and update the plan documents (event names, Stress floors), when the owner confirms
   - [x] **Solved** (2026-12-18) Q13: base Stress **adds up**; floors **enemy invasion 10, siege 15, defence 20**;
     each event's rise stops at its own ceiling (60); the total is limited only by 100 (owner)
 
