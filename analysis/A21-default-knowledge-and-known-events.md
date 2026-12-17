@@ -196,6 +196,8 @@ A character **believes** an event is real when he learns of it, as for any major
   at 80).
 - **Some people often skip the daily rise (owner, 2026-12-17):** they are **not immune**, but each day they have a
   **high chance** that the battle adds **no** Stress that day. Who they are and how high the chance is: open (Q8).
+- **A roll each day (owner, 2026-12-17):** the chance to gain the daily +1 is **rolled once a day** for each person
+  who knows of the event, not decided once at the start. So the same man may gain Stress one day and not the next.
 - **Example:** a man at 0 learns of the battle: he jumps to 15, then 16, 17… and stops rising from the battle at 60, about 45 days
   later. Sleep and prayer still lower him, but never under 15 until he learns the battle ended.
 - **Still open (Q8):** who often skips the daily rise (Brave, a veteran?), and how high the chance; does anyone
@@ -276,6 +278,7 @@ A character **believes** an event is real when he learns of it, as for any major
 - **2026-12-17:** more of Q8: the event **also adds Stress each day** while it lasts, up to a **ceiling**; so base
   Stress has a **floor and a ceiling** (owner). The ceiling limits only what the event adds. Written into §4.6.1.
 - **2026-12-17:** the **floor is 15** (owner). Written into §4.6.1.
+- **2026-12-17:** the chance to gain the daily +1 is **rolled each day** (owner). Written into §4.6.1.
 - **2026-12-17:** **+1 a day** up to a ceiling of **60** for most people; **some people** have a **high chance each
   day** that the battle adds nothing (not immune) (owner). Written into §4.6.1.
 

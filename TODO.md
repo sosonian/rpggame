@@ -425,7 +425,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     it works as a **floor** (owner, 2026-12-17): Stress rises up to it, falls as usual but never below it, gone when
     he learns the event ended; **plus a daily rise up to a ceiling** (owner, 2026-12-17);
     floor **15**, **+1 a day**, ceiling **60** for most people (owner); some people have a **high chance
-    to skip** the daily rise (owner). Still open: who skips and what chance; which event types?
+    to skip** the daily rise, **rolled each day** (owner). Still open: who skips and what chance; which event types?
 
 ---
 
