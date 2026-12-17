@@ -1,0 +1,221 @@
+# A21 — Default knowledge and known events
+
+> **Status:** Draft
+> **Date:** 2026-12-17
+> **Asked by the owner** (while discussing A20 Q14, how a hard moment is detected): "Some events are default
+> knowledge for all people, like 'defend battle', 'invasion battle', 'trial of heresy', 'plague', 'crop failure',
+> 'jousting tournament', 'coronation ceremony', so when the authority has declared, and people have heard, read,
+> told the declaration, he would know this thing would happen (or happening). […] We have discussed the default
+> knowledge system from many aspects, like job name, so we need a separate analysis for the default knowledge
+> system." The owner's full rules are in §3.
+> **Related:** [A20](A20-jobs-works-skills.md) (the default job list §4.4; hard moments §4.2, Q14),
+> [A18](A18-trade-and-prices.md) §5.4 (who knows a price), [MEMORIES.md](../MEMORIES.md) (decision 9: knowledge in
+> memory), [EVENTS.md](../EVENTS.md) §1.5 (awareness), [TRAITS.md](../TRAITS.md) §2.2 (temporary traits),
+> [IDEAS.md](../IDEAS.md) (plans), [A12](A12-desire-and-daily-needs.md) (intents)
+
+## 1. The question
+1. **What is default knowledge?** Things a character knows from the start, without learning them in play. We have
+   already decided some pieces (job names, prices, posts); they need **one system**.
+2. **Known events:** some kinds of event (a battle, a plague, a coronation) are default knowledge. When an
+   authority **declares** one, people who learn of the declaration know it **will happen, or is happening**.
+3. What happens when a character **believes** such an event is true: **plans**, **temporary traits**, and for the
+   player, **music**.
+4. How a character can know **before** the declaration, from **signs**.
+
+## 2. What we already have
+
+| Where | What it says |
+|---|---|
+| MEMORIES.md decision 9 | One memory storage holds **everything** a character knows, including knowledge |
+| A20 §4.4 (owner, 2026-12-16/17) | The **default job list**: common jobs known to everyone; special jobs only by related background. **Job knowledge never fades**, learned later or not; guesses made with it fade as usual |
+| A20 §4.3 (owner) | A **default skill** lists the posts a character (the mayor) can give, and how many |
+| A20 point 5 (owner) | **Each character's background** is designed at the start, and decides what he recognizes |
+| A18 §5.4 (owner, 2026-12-13) | Not everyone knows the initial price of everything; only **related people** do |
+| EVENTS.md §1.5, decisions 12 and 14 | A major event starts for a character **only when he is aware of it**: he sees it, does it, or learns of it; a **false rumour** can start it too |
+| TRAITS.md decisions 6 and 7 | **Temporary traits**: Emotion (Angry, Afraid…) and Body status (Hungry, Cold…) |
+| IDEAS.md, A12 | Plans (ideas) and intents: rule-run characters by rules, AI-played characters by AI, checked by rules |
+| A20 Q14 (proposal) | Outcomes are **tagged** with a kind and size, so the rules can detect hard moments |
+
+## 3. The owner's rules (2026-12-17)
+1. **Some events are default knowledge for all people.** Examples: **defence battle**, **invasion battle**,
+   **trial of heresy**, **plague**, **crop failure**, **jousting tournament**, **coronation ceremony**. When the
+   **authority declares** one, and people **hear, read or are told** the declaration, they **know it will happen,
+   or is happening**.
+2. **Music (the player):** when the player knows of such an event, the **background music changes**. For a battle:
+   more **tense** at the beginning; as time goes on, and as **more and more people know it**, the music becomes
+   **more tense and grand**.
+3. **When a character believes the event is true:**
+   - **A. He makes a plan to deal with it.** What plan depends on his **traits and personality**. A rule-run
+     (non-AI) character gets it by rules; an **AI-played** character creates it **by AI**, based on his traits and
+     personality.
+   - **B. Temporary traits:** during the event, some people **gain temporary traits**, which are **removed when they
+     learn that the event is finished**. Which temporary traits he gets **depends on the traits he already has**.
+4. **Knowing before the declaration:** an **AI-played character or the player** can know before the authority
+   declares it, from what he sees and hears: he **sees a foreign army marching** towards the town; he **hears many
+   farmers say the wheat is dying**.
+5. **Default knowledge needs its own analysis** (this report), because it has come up in many places (job names,
+   prices, posts, events).
+
+## 4. How it could work (proposal)
+### 4.1 Default knowledge: one system (proposal)
+**Default knowledge** = what a character knows **from the start**, set by the game's data and his **background**,
+not learned in play. It lives in his memory storage (MEMORIES.md decision 9), like all knowledge.
+
+| Kind | Known by | Fades? | Where decided |
+|---|---|---|---|
+| **Common jobs** (carpenter, farmer, soldier…) | Everyone | **Never** | A20 §4.4 (owner) |
+| **Special jobs** (scout, fence, engineer…) | Related background | **Never** | A20 §4.4 (owner) |
+| **Event types** (battle, plague, coronation…) | Everyone (owner, rule 1); rare ones by background (proposal) | **Never** (proposal, like jobs) | This report |
+| **Initial prices** | Related people only | Price notes fade (A18 §5.2) | A18 §5.4 (owner) |
+| **Posts he can give** | The holder of an office (the mayor) | **Never** while he holds the office (proposal) | A20 §4.3 (owner) |
+| **Works he knows at the start** | His background (a farmer's son knows *Grow wheat*) | Work experience fades only inside a level | A20 §4.5 |
+| **The town and people around him** | His background (his family, neighbours, the main places) | Ordinary memories | MEMORIES.md (later) |
+
+**The pattern (proposal):** default knowledge has **two layers**: **everyone** knows the common layer; a
+**background** adds a special layer. Knowledge **about how the world works** (what a job is, what a plague is)
+**never fades**; knowledge **about the current state** of things (today's price, who is where) fades as usual.
+
+### 4.2 An event type (proposal)
+Each known event type is **one entry in a data file**, like a work or a recipe. Example:
+
+| Part | Example: **Invasion battle** |
+|---|---|
+| **Name** | Invasion battle (an enemy army attacks the town) |
+| **Known by** | Everyone (default knowledge) |
+| **Who can declare it** | The lord, the captain, the mayor (Chapter 1) |
+| **The declaration** | *"The enemy marches on us. Every able man to the walls."* Spread by the crier, the bell, posted at the market |
+| **Signs before it** (§4.4) | A foreign army seen on the road; refugees arriving; scouts not coming back; smoke from the villages |
+| **Plans** (§4.5) | Defend, flee, hide valuables, hoard food, pray, profit, betray |
+| **Temporary traits** (§4.6) | Afraid, Battle-eager, Defiant, Despairing… by his traits |
+| **How it ends** | Declared over (victory, defeat, the enemy leaves); seen (the enemy is gone) |
+| **Hard moments** (A20 Q14) | Its outcomes are tagged *battle and death* |
+| **Music** (§4.7) | Tense at first; more tense and grand as it goes on and spreads |
+
+**The Chapter 1 list (proposal):** invasion battle, defence battle, siege, plague, crop failure, fire, flood, a
+trial of heresy, a public execution, a jousting tournament, a fair or festival, a wedding of the lord's family, a
+coronation, the death of the lord. About **10–15 types**.
+
+### 4.3 Knowing that an event is happening (proposal)
+A character **believes** an event is real when he learns of it, as for any major event (EVENTS.md §1.5):
+
+| How he learns | How sure | Example |
+|---|---|---|
+| **He hears or reads the declaration** | **Sure** (an authority said it) | The crier at the market |
+| **He is told** by someone who heard it | Fairly sure | His wife: *"The bell means the enemy is coming."* |
+| **A rumour** | Unsure; he may doubt it | *"They say the plague is in the next village."* It may be **false** |
+| **He sees it himself** | Sure | The enemy at the gate |
+| **He reads the signs** (before any declaration, §4.4) | A **guess**, unsure | Smoke rising from the villages |
+
+- **Believing** = his memory holds the event as "sure" or "fairly sure" (a doubter with only a rumour may wait).
+- The event itself is **real** or **not**: a false rumour of plague can make people believe in a plague that does
+  not exist, and they still make plans and gain temporary traits (EVENTS.md decision 14).
+
+### 4.4 Knowing before the declaration: signs (the owner's rule 4; details are a proposal)
+- Each event type lists its **signs** (§4.2). A sign is an ordinary thing he can see or hear: an army on the road,
+  farmers talking about dead wheat, rats dying in the street.
+- **The owner's rule:** the **player** and **AI-played characters** can know before the declaration from signs.
+  - **The player** sees the signs himself and decides what they mean; the game does **not** tell him (perhaps a
+    hint, with **Observant**).
+  - **An AI-played character** notices the sign by rules (A02 who notices), and **the AI decides** whether it means
+    an invasion.
+  - **Rule-run characters (question 4):** do they wait for the declaration (the owner's wording names only the
+    player and AI-played characters)? Or can they guess from strong signs by rules: a related background (a soldier
+    reads banners, a farmer reads blight) and Observant raise the chance?
+- **A guess is a perception, "unsure"**, and can be wrong: the "army" may be a merchant caravan.
+- **Story value:** the player who reads the signs early can act first: warn the captain, hide his savings, buy grain
+  before prices rise (A18), or leave town.
+
+### 4.5 Plans for an event (the owner's rule 3A; details are a proposal)
+- **Rule-run characters:** each event type lists **plan templates** (A12 intents, IDEAS.md). The rules choose one by
+  his **traits and personality**, his **job** and his **family**:
+
+| His traits (examples) | Plan for an invasion |
+|---|---|
+| Brave, loyal to the lord | Go to the walls; join the defence |
+| Craven, has a family | Flee with the family; or hide in the cellar |
+| Greedy | Hoard food to sell dear; buy weapons cheap from those who flee |
+| Zealous | Pray at the church; preach courage |
+| Ambitious | Volunteer to lead; seek the captain's notice |
+| Deceitful, disloyal | Offer to open the gate to the enemy (rare) |
+
+- **AI-played characters:** the AI writes the plan from his traits, personality and situation, as for ideas
+  (IDEAS.md §3.2); the **rules check** it.
+- **The player** makes his own plan.
+
+### 4.6 Temporary traits during an event (the owner's rule 3B; details are a proposal)
+- When he **believes** the event is real, the rules give him **temporary traits**, chosen by the **traits he
+  already has**. They are **removed when he learns the event is finished** (declared, seen, or told). A man who has
+  not heard that the siege ended **keeps** them.
+- **Which group (question 6):** use the existing **Emotion** group (TRAITS.md §2.2), or a new group **Event state**,
+  so the player can see why he feels this way?
+- **Examples:**
+
+| Event | Has these traits | May gain (temporary) |
+|---|---|---|
+| Invasion, siege | Craven, Paranoid | **Afraid**, **Panicked** |
+| Invasion, siege | Brave, Wrathful | **Battle-eager** |
+| Invasion, siege | Stubborn, loyal | **Defiant** |
+| Plague | Paranoid, Craven | **Fear of sickness** (avoids people) |
+| Plague | Zealous | **Penitent** (prays, fasts) |
+| Crop failure | Thrifty, has a family | **Worried** (hoards, works more) |
+| Tournament, festival | Gregarious, Lustful | **Festive** (Fun need filled faster, A12) |
+| Coronation | Ambitious | **Hopeful** (seeks favour) |
+
+- **Effects:** like Emotions: they change dialogue chances, plans, Stress (A13), work. They also change how the
+  **hard moments** of the event hit him (Afraid → more likely to break; Battle-eager → less).
+
+### 4.7 Music for the player (the owner's rule 2; details are a proposal)
+- **The music follows the player's knowledge, not the truth.** It changes only when **the player** knows of the
+  event (declared, told, or he believes the signs). This way the music never **gives away** a secret he has not
+  learned (an invasion he has not noticed stays silent in the music).
+- **Intensity** goes up with two things (owner): **time** since the event began, and **how many people know it**
+  (the share of the town that believes it). Proposal: 3–4 levels per event type, for example for an invasion:
+  *uneasy* (rumours) → *tense* (declared) → *grand and tense* (most of the town knows; the enemy is near) →
+  *battle* (the fight starts).
+- **Counting who knows:** the rules keep one **counter** per event: how many characters believe it. It changes
+  only when someone learns of it, so it costs almost nothing.
+- **Each event type** has its own music set: a tournament grows **festive**, a plague **sad and heavy**, a
+  coronation **solemn and grand**.
+
+### 4.8 Size and cost (proposal)
+- **Default knowledge** is small and fixed: about 30–50 job types and 10–15 event types, as lists of ids (a few
+  bytes per character). It never fades, so it needs **no nightly check**.
+- **An active event:** one counter of believers; temporary traits given **once** when he learns it and removed
+  **once** when he learns it ended; plans chosen once. No AI except for AI-played characters' plans and readings of
+  signs.
+
+## 5. Recommendation (proposal)
+1. One **default knowledge** system with two layers (everyone / background); world knowledge never fades, current
+   state fades (§4.1).
+2. **Event types** as data entries with declaration, signs, plans, temporary traits, ending and music (§4.2).
+3. Believing by declaration, telling, rumour, seeing, or signs (§4.3–4.4).
+4. Plans by traits (rule-run) or AI (AI-played) (§4.5); temporary traits by traits, removed when he learns it ended
+   (§4.6).
+5. Music follows **the player's knowledge**, rising with time and the number who know (§4.7).
+6. When Final: EVENTS.md (known event types, declaration), MEMORIES.md (default knowledge), TRAITS.md (event
+   temporary traits), IDEAS.md (event plans), PLAN.md (music), A20 (job list as part of default knowledge).
+
+## 6. Questions for the owner
+1. **Default knowledge** (§4.1): two layers (everyone / background); world knowledge never fades, current state
+   fades?
+2. **Event types** (§4.2): the Chapter 1 list of about 10–15? Are rare ones (a trial of heresy) known only by
+   background, or by everyone?
+3. **Event type entry** (§4.2): the parts (declaration, signs, plans, temporary traits, ending, hard moments, music)?
+4. **Rule-run characters and signs** (§4.4): do they wait for the declaration, or can they guess from strong signs
+   by background and Observant?
+5. **Plans** (§4.5): plan templates per event type, chosen by traits, job and family?
+6. **Temporary traits** (§4.6): the Emotion group, or a new group **Event state**? The examples?
+7. **Music** (§4.7): it follows the player's knowledge, not the truth; 3–4 levels per event type; rises with time
+   and the share of the town that knows?
+
+## 7. The owner's decision
+**Decided so far (the report stays a Draft until the rest is decided):**
+- **2026-12-17:** the owner's rules in §3: **known event types** are default knowledge for all; a **declaration**
+  by an authority, heard, read or told, makes people know the event will happen or is happening; the player's
+  **music** changes, more tense and grand with time and as more people know; a character who **believes** it makes
+  a **plan** by his traits (rule-run by rules, AI-played by AI) and may gain **temporary traits** by his traits,
+  removed when he learns it is over; the **player and AI-played characters** can know **before** the declaration
+  from signs; **default knowledge** gets its own analysis (owner).
+
+## 8. Changes made to the plan documents
+*(None yet: this report is a Draft.)*

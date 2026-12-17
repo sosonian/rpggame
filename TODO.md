@@ -400,7 +400,24 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
   - [ ] Q13 the trait **Chosen One**: what else does it do? Only the player?
   - [ ] Q14 detecting a hard moment by rules: tagged outcomes (kind, size); who lived, saw, heard it; the A09 spill
-    roll decides "broken"; one hard moment per person per battle? (proposal, A20 §4.2)
+    roll decides "broken"; one hard moment per person per battle? (proposal, A20 §4.2). The tagging base is
+    accepted; known event types moved to [A21](analysis/A21-default-knowledge-and-known-events.md) (owner, 2026-12-17)
+
+
+### 8. Default knowledge and known events (owner, 2026-12-17)
+- [x] **Solved** (2026-12-17): report opened: [A21](analysis/A21-default-knowledge-and-known-events.md) (Draft).
+  **The owner's rules:** known event types (battle, plague, crop failure, tournament, coronation…) are default
+  knowledge; a **declaration** makes people know them; the player's **music** grows more tense and grand with time
+  and as more people know; believers make **plans** by traits (AI for AI-played) and gain **temporary traits** until
+  they learn it ended; the player and AI-played characters can read **signs** before the declaration
+- [ ] Answer A21's questions (§6):
+  - [ ] Q1 default knowledge: two layers (everyone / background); world knowledge never fades, current state fades?
+  - [ ] Q2 the Chapter 1 event types (about 10–15); rare ones by background or by everyone?
+  - [ ] Q3 the parts of an event type entry?
+  - [ ] Q4 rule-run characters and signs: wait for the declaration, or guess by background and Observant?
+  - [ ] Q5 plans: templates per event type, chosen by traits, job and family?
+  - [ ] Q6 temporary traits: Emotion group or a new **Event state** group? The examples?
+  - [ ] Q7 music: follows the player's knowledge, not the truth; 3–4 levels; rises with time and who knows?
 
 ---
 

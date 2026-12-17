@@ -196,7 +196,8 @@ owner will find them, and set each work's rate, **as the works are designed**.
       **Battle-scarred**: nightmares, more Stress), which makes the next hard moment **worse**.
     - **Starting characters** get these traits from their **background** (Aldric and Old Wat start as Veterans).
   - **How a hard moment is detected, by rules only (proposal, not decided yet; question 14):**
-    1. **The outcome is tagged in the data.** Every action result and event that can be a hard moment carries a
+    1. **The outcome is tagged in the data.** (More detail, and the **known event types** that carry these tags,
+       are in [A21](A21-default-knowledge-and-known-events.md), owner 2026-12-17.) Every action result and event that can be a hard moment carries a
        **kind** (battle and death, work accident, trade loss, a patient's death, sins and faith) and a **size**
        (small, medium, large, turning point, as in A09 §4.11.1). Nothing is judged on the spot.
     2. **The rules find who it touches**, as in A02 and EVENTS.md §1.6: the person it **happened to**; people who
@@ -457,6 +458,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 14. **Detecting a hard moment by rules** (§4.2, proposal): outcomes tagged with kind and size in the data; the
     rules find who lived, saw or heard it; the A09 spill roll decides "broken"; **one hard moment per person per
     battle** (the worst thing he saw); AI only for what an AI-played character blames?
+    **2026-12-17:** the owner accepted the base of the tagging idea and added **known event types** (default
+    knowledge, declarations, plans, temporary traits, music); that part moved to its own report,
+    [A21](A21-default-knowledge-and-known-events.md). Still open here: the four steps and one hard moment per battle.
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**
