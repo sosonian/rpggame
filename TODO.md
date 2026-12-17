@@ -447,8 +447,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     no Stress** to the attacking side (owner)
   - [x] **Solved** (2026-12-18) Q15 part: a won defence or battle **lowers** Stress by the result (huge victory,
     victory, successful defence); a **Pyrrhic victory** still **adds** Stress (owner, A21 §9.4a)
-  - [ ] Q15 the rest: amounts (−20, −10, −5, Pyrrhic +10); who feels it; floors; how the result is decided;
-    defeats (retreat +10, defeat +20, rout or walls fall +30)?
+  - [x] **Solved** (2026-12-18) Q15 the rest: all §9.4a proposals accepted (−20, −10, −5, Pyrrhic +10; retreat
+    +10, defeat +20, rout or walls fall +30; who feels it; floors; how the result is decided) (owner)
   - [ ] Mark A21 §9 **Final** and update the plan documents (event names, Stress floors), when the owner confirms
   - [x] **Solved** (2026-12-18) Q13: base Stress **adds up**; floors **enemy invasion 10, siege 15, defence 20**;
     each event's rise stops at its own ceiling (60); the total is limited only by 100 (owner)
