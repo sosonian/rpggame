@@ -210,7 +210,7 @@ The full table of traits is in [TRAITS.md](TRAITS.md); the names below are examp
 
 ### 6.5 Band & followers
 - A personal group of named companions plus nameless fighters.
-- Upkeep: gold, food, and their Stress and satisfaction (no separate morale). Followers leave if unpaid or unhappy.
+- Upkeep: gold, food, and their Stress and satisfaction (a band is small, so no separate morale). Followers leave if unpaid or unhappy.
 - Activities: mercenary contracts, raiding, protection, seizing a keep or village.
 
 ### 6.6 Land & realm
@@ -231,7 +231,7 @@ In short:
 - **Real-time battles on the same map** the player walks around on. The prototype is pure 2D; the final game is 2.5D.
 - **The player is always one person:** a team leader, warrior, civilian staff or civilian, and later a lord
   with staff and guards. Death in battle means game over.
-- **Every soldier is simulated**, with melee and ranged combat, wounds, **Stress (which is his morale**, [WARFARE.md](WARFARE.md) decision 11), and equipment
+- **Every soldier is simulated** in Chapter 1, with melee and ranged combat, wounds, **Stress (which is his morale**, [WARFARE.md](WARFARE.md) decision 11), and equipment; in later chapters **an army is one character with a morale degree** (decision 12)
   (weapons, armour, machines, items).
 - **Command needs communication:** voice, flags and horns, messengers, plans prepared before the battle,
   and later the lord's **sand table**.

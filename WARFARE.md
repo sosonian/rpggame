@@ -19,7 +19,8 @@
 | 8 | **Chapter 1 only** for now | 2026-11-22 |
 | 9 | **War as events** ([A21 §9](analysis/A21-default-knowledge-and-known-events.md), [EVENTS.md §1.8](EVENTS.md)): the town lives the war as an **enemy invasion**, the invading empire as a **Campaign**. Each fight is a **defence** (defenders) or a **battle** (attackers); a **siege** can happen too. Each fight is one real-time fight with this battle system. The **result** of a fight (huge victory … rout) changes the Stress of everyone who believes it | 2026-12-18 |
 | 10 | **A siege can happen in Chapter 1.** A siege means **surrounding the town** and **blocking everything going in and out**, so **food, water and other resources run short**. It is one of the **plans the enemy general can choose** in Chapter 1 (§4.8) | 2026-12-18 |
-| 11 | **No separate morale: Stress replaces morale** ([A13](analysis/A13-stress-system.md)). A soldier's Stress is his morale. A **leader** judges his army's morale by **observing** his soldiers' Stress (an approximate perception, not exact numbers) (§4.4) | 2026-12-18 |
+| 11 | **Chapter 1: no morale degree; Stress replaces morale** ([A13](analysis/A13-stress-system.md)), because the world is tiny and every soldier is a character. A soldier's Stress is his morale. A **leader** judges his men's morale by **observing** their Stress (an approximate perception, not exact numbers) (§4.4) | 2026-12-18 |
+| 12 | **Later chapters: an army is one character, with a morale degree.** When the player or an AI-played character is a lord, king or general who controls **several armies**, not every soldier can be a character. At that scale **one army is a character**, and it has a **morale degree** (§7.4) | 2026-12-18 |
 
 ## 2. Core principles
 
@@ -28,8 +29,9 @@
    individual, even as a lord. Death in battle means game over.
 3. **Command needs communication.** Nobody controls troops directly. Orders spread by voice, flags, horns,
    messengers, or a plan agreed beforehand. Distance, delay and confusion are part of the game.
-4. **Every soldier is simulated.** Each person on the field is an individual with their own skills, traits,
-   equipment, health and **Stress** (which is his morale, decision 11), grouped into squads and units.
+4. **Every soldier is simulated (Chapter 1).** Each person on the field is an individual with their own skills, traits,
+   equipment, health and **Stress** (which is his morale, decision 11), grouped into squads and units. In later
+   chapters, with several armies, **an army is one character** with a morale degree (decision 12, §7.4).
 5. **Stress (morale) wins battles.** Most battles end when one side breaks and runs, not when everyone is dead.
 6. **Your role decides your battle.** The same battle feels different for a warrior in the line, a squad
    leader, a camp clerk or a villager caught in the middle.
@@ -90,7 +92,7 @@ The role is set by the player's story and choices earlier in the chapter.
   - Wounds slow you down and lower your skill.
   - After the battle they can become lasting health traits (Wounded, Maimed, Scarred).
   - Downed soldiers may survive, be captured, or be finished off.
-- **Stress is morale** (decision 11, owner 2026-12-18): there is **no separate morale number**. Each soldier's
+- **Stress is morale** (decision 11, owner 2026-12-18): in **Chapter 1** there is **no separate morale number**. Each soldier's
   **Stress** ([A13](analysis/A13-stress-system.md)) works as his morale. He comes to the fight with the Stress he
   already has (the war events' base Stress, [EVENTS.md §1.8](EVENTS.md); hunger in a siege; his own life).
   - Things that **raise** Stress in a fight: fear, losses, a leader falling, being flanked, arrows from an enemy
@@ -220,6 +222,14 @@ a gate, talks).
 ### 7.4 Realm-scale war
 - Armies move across the world map, with sieges (the Chapter 1 siege is in §4.8), occupation, war score, peace and truces.
 - When armies meet, the battle is fought on the local map with the battle system above.
+- **An army is one character, with a morale degree** (decision 12, owner 2026-12-18). A lord, king or general (the
+  player or an AI-played character) may control **several armies**, so not every soldier can be a character. At
+  this scale **one army is a character**: it has a **morale degree** (instead of each soldier's Stress), and
+  probably its size, its condition and its commander (proposal).
+  - **Still open (proposal):** how an army-character fights when armies meet (the bullet above assumes the local
+    battle map with individual soldiers, which would need soldiers again); how its morale rises and falls (pay,
+    food, victories, the commander's traits); whether named characters (the player, captains) stay individuals
+    inside it.
 - **Reasons for war (TBD):** claims, de jure titles (lands a title rightfully includes), independence,
   and outlaw land grabs.
 
