@@ -265,7 +265,7 @@ A character **believes** an event is real when he learns of it, as for any major
 6. ~~**Temporary traits** (§4.6)~~: **Decided 2026-12-17:** split: everyday feelings like **Afraid** stay in
    **Emotion**; event-only traits like **Battle-eager** go into a new **Event state** group (owner).
 7. ~~**Music** (§4.7)~~: **Decided 2026-12-17:** a mix: **4 levels** for big, long events (battles, siege,
-   plague), **3** for small ones (owner). Was:: it follows the player's knowledge, not the truth; 3–4 levels per event type; rises with time
+   plague), **3** for small ones (owner). It follows the player's knowledge, not the truth; 3–4 levels per event type; rises with time
    and the share of the town that knows?
 8. **Base Stress** (§4.6.1, the owner's rule 2026-12-17; **everyone who knows of the event** gets it; it works as
    a **floor**, plus a **daily rise** up to a **ceiling**, owner 2026-12-17): floor **15**, **+1 a day**, ceiling **60** for most
