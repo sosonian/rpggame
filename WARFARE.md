@@ -132,9 +132,9 @@ The role is set by the player's story and choices earlier in the chapter.
 general may choose** ([EVENTS.md §7.1](EVENTS.md): the general is an AI-played character who plans how to take the
 town).
 
-**How it works (proposal):**
+**How it works (accepted by the owner, 2026-12-18):**
 
-| Part | Rule (proposal) |
+| Part | Rule |
 |---|---|
 | **When it starts** | The general's army **closes the roads and the gates' approaches**; the town is declared under siege (a known event, [EVENTS.md §1.8](EVENTS.md): base Stress floor 15 for the besieged, none for the besiegers) |
 | **What is blocked** | People, carts, merchants and messengers can no longer come or go freely. **Market day** brings no outside goods or news ([A18 §4.3](analysis/A18-trade-and-prices.md)). Getting through needs a plan: sneak out at night, bribe a guard, a secret path |
@@ -145,9 +145,18 @@ town).
 | **How it ends** | The town **surrenders**, the walls are **taken** by assault, the enemy **gives up** (losses, sickness in camp, the general's deadline), or **help arrives** |
 | **The general's choice** | A siege is slower than an assault but costs fewer men. The general weighs it against his **deadline** (EVENTS.md §7.1, within 1 month): a long siege may not fit, so he may starve the town **and** assault it when it is weak |
 
-**Open (proposal):** how much food the town holds at the start (days of supply), whether the wells are inside the
-walls, and the general's choice between siege and assault (by his traits: Patient and Cautious prefer a siege;
-Impulsive and Ambitious an assault).
+**The town's supply (owner, 2026-12-18):** at the start of Chapter 1, the **whole town's supply lasts about 1 month**.
+It **depends on what people do**: a player who learns of the invasion early and plays a **grain merchant** may **buy
+as much as he can** to help the whole town through the siege (or to sell it dear: his choice). Hoarding, theft and
+waste make it shorter.
+
+**Getting through the lines (owner's example, 2026-12-18):** during a siege, a player can **sneak** past the enemy,
+or **bribe a guard**, to reach **the general's tent**. For example a player who is a beautiful woman may do this to
+meet the general (see [A15](analysis/A15-intimacy.md), *the general's bargain*: she may bargain for mercy to the
+citizens).
+
+**Still open:** whether the wells are inside the walls (MAP.md), and how the general chooses between siege and
+assault (proposal: by his traits: Patient and Cautious prefer a siege; Impulsive and Ambitious an assault).
 
 ## 5. Battle time
 
