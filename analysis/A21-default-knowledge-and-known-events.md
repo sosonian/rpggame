@@ -405,6 +405,31 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
     When §9 is Final, these are updated to the new floors.
   - The stages in §9.2 stay: signs → declared → the enemy is near → fights (defences) and maybe a siege → the end.
 
+### 9.4a The result of a fight changes Stress (owner, 2026-12-18)
+**The owner's rule:** when our side **wins** a defence (or a battle, in a Campaign), the **Stress of the related
+people goes down**; how much depends on the **result**. A **Pyrrhic victory** (won, but at a terrible cost) still
+**adds** Stress.
+
+| Result (owner) | What happened | Stress (proposal) |
+|---|---|---|
+| 1. **Huge victory** | No casualties on our side, huge casualties on theirs, the enemy retreats from the field | **−20** |
+| 2. **Victory** | Some casualties on our side, huge casualties on theirs, the enemy retreats | **−10** |
+| 3. **Successful defence** | Casualties about equal, the enemy retreats | **−5** |
+| 4. **Pyrrhic victory** | Huge casualties on our side, the enemy retreats | **+10** (still adds Stress) |
+
+**Details (proposal):**
+- **Who:** everyone who **believes** the result, as for any event (§4.3): the fighters at once; the town when the
+  news reaches them (a "told" result counts the same; a rumour of victory counts half).
+- **The floors:** the fight's own floor (defence 20, battle 10) goes away when the fight ends (§9.4). The drop
+  then lowers his Stress, but **never below the floors still running** (the invasion, the siege).
+- **The rule decides the result** from the numbers of the fight (WARFARE.md): our losses and theirs as a share of
+  each army, and whether the enemy left the field. E.g. huge = more than 40% of an army; none = under 5%.
+- **Both sides:** the same table works for the empire's soldiers in a Campaign; their losses are our gains.
+- **Defeats (question 15):** the owner's list covers victories. Proposal for the other results: **we retreat** (lost,
+  but most men escaped) **+10**; **defeat** (heavy losses, we flee) **+20**; **rout or the walls fall** **+30**.
+- **Hard moments are separate:** this Stress change is for everyone who believes the result; a man who saw his
+  friend die still has his own hard-moment roll (§9.3).
+
 ### 9.5 Questions for the owner (§9)
 9. ~~**Invasion battle and defence battle: what is the difference?**~~ **Decided 2026-12-17:** "defence battle"
    is replaced by **Enemy invasion** (the defending side), a bigger, long event made of **sub-events**: **battle**
@@ -429,6 +454,9 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
     the **total** is limited only by **100**, so breaking is possible and normal in such times (owner).
 14. ~~**Halved Stress details** (§9.4)~~: **Decided 2026-12-18:** the attacking side's daily rise is halved too
     (**+1 every two days**); a **siege adds no Stress** to the attacking side (owner).
+15. **The result of a fight** (§9.4a): the amounts (huge victory −20, victory −10, successful defence −5, Pyrrhic
+    +10)? Who feels it, the floors, how the rules decide the result? Defeats: retreat +10, defeat +20, rout or the
+    walls fall +30?
 
 ### 9.6 The owner's decisions (§9)
 - **2026-12-17:** **Enemy invasion** replaces **defence battle** (owner corrected: it is the defending side, not invasion battle): a bigger event lasting a long period, made of **sub-events** such as **defence battle** and **siege** (Q9) (owner). Written into §9.4.
@@ -451,4 +479,7 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
   accepted; its events are **battle** and **siege**; **Stress for the attacking side is half** of the defending
   side (owner). Written into §9.4.
 - **2026-12-18:** **halved Stress details** (Q14): the attacking side's daily rise is **+1 every two days**; a
-  **siege adds no Stress** to the attacking side (owner). Written into §9.4. **All §9 questions are now decided.**
+  **siege adds no Stress** to the attacking side (owner). Written into §9.4.
+- **2026-12-18:** **the result of a fight changes Stress** (new rule): a won defence or battle **lowers** the
+  Stress of related people, by the result: **huge victory**, **victory**, **successful defence**; a **Pyrrhic
+  victory** still **adds** Stress (owner). The amounts are a proposal (Q15). Written into §9.4a.
