@@ -411,7 +411,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   and as more people know; believers make **plans** by traits (AI for AI-played) and gain **temporary traits** until
   they learn it ended; the player and AI-played characters can read **signs** before the declaration
 - [ ] Answer A21's questions (§6):
-  - [ ] Q1 default knowledge: two layers (everyone / background); world knowledge never fades, current state fades?
+  - [x] **Solved** (2026-12-17) Q1 default knowledge: **two layers** (everyone / background); world knowledge
+    never fades, current state fades (owner)
   - [ ] Q2 the Chapter 1 event types (about 10–15); rare ones by background or by everyone?
   - [ ] Q3 the parts of an event type entry?
   - [x] **Solved** (2026-12-17) Q4: rule-run characters **can guess from strong signs** (owner, A21 §4.4)

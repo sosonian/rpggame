@@ -71,9 +71,10 @@ not learned in play. It lives in his memory storage (MEMORIES.md decision 9), li
 | **Works he knows at the start** | His background (a farmer's son knows *Grow wheat*) | Work experience fades only inside a level | A20 §4.5 |
 | **The town and people around him** | His background (his family, neighbours, the main places) | Ordinary memories | MEMORIES.md (later) |
 
-**The pattern (proposal):** default knowledge has **two layers**: **everyone** knows the common layer; a
-**background** adds a special layer. Knowledge **about how the world works** (what a job is, what a plague is)
-**never fades**; knowledge **about the current state** of things (today's price, who is where) fades as usual.
+**The pattern (decided by the owner, 2026-12-17, question 1):** default knowledge has **two layers**: **everyone**
+knows the common layer; a **background** adds a special layer. Knowledge **about how the world works** (what a job
+is, what a plague is) **never fades**; knowledge **about the current state** of things (today's price, who is where)
+fades as usual.
 
 ### 4.2 An event type (proposal)
 Each known event type is **one entry in a data file**, like a work or a recipe. Example:
@@ -198,8 +199,8 @@ A character **believes** an event is real when he learns of it, as for any major
    temporary traits), IDEAS.md (event plans), PLAN.md (music), A20 (job list as part of default knowledge).
 
 ## 6. Questions for the owner
-1. **Default knowledge** (§4.1): two layers (everyone / background); world knowledge never fades, current state
-   fades?
+1. ~~**Default knowledge** (§4.1)~~: **Decided 2026-12-17:** two layers (everyone / background); world knowledge
+   never fades, current state fades (owner).
 2. **Event types** (§4.2): the Chapter 1 list of about 10–15? Are rare ones (a trial of heresy) known only by
    background, or by everyone?
 3. **Event type entry** (§4.2): the parts (declaration, signs, plans, temporary traits, ending, hard moments, music)?
@@ -219,6 +220,8 @@ A character **believes** an event is real when he learns of it, as for any major
   removed when he learns it is over; the **player and AI-played characters** can know **before** the declaration
   from signs; **default knowledge** gets its own analysis (owner).
 - **2026-12-17:** **rule-run characters can guess from strong signs** too (Q4) (owner). Written into §4.4.
+- **2026-12-17:** default knowledge has **two layers**, everyone and background; **world knowledge never fades**,
+  **current state fades** as usual (Q1) (owner). Written into §4.1.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
