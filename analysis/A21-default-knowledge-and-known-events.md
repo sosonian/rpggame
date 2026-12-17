@@ -65,7 +65,7 @@ not learned in play. It lives in his memory storage (MEMORIES.md decision 9), li
 |---|---|---|---|
 | **Common jobs** (carpenter, farmer, soldier…) | Everyone | **Never** | A20 §4.4 (owner) |
 | **Special jobs** (scout, fence, engineer…) | Related background | **Never** | A20 §4.4 (owner) |
-| **Event types** (battle, plague, coronation…) | Everyone (owner, rule 1); rare ones by background (proposal) | **Never** (proposal, like jobs) | This report |
+| **Event types** (battle, plague, coronation…) | Everyone (owner, rule 1); for **rare** ones, everyone knows they **exist**, but only a **related background** knows **how they work** (owner, 2026-12-17, Q2) | **Never** (world knowledge, Q1) | This report |
 | **Initial prices** | Related people only | Price notes fade (A18 §5.2) | A18 §5.4 (owner) |
 | **Posts he can give** | The holder of an office (the mayor) | **Never** while he holds the office (proposal) | A20 §4.3 (owner) |
 | **Works he knows at the start** | His background (a farmer's son knows *Grow wheat*) | Work experience fades only inside a level | A20 §4.5 |
@@ -92,9 +92,12 @@ Each known event type is **one entry in a data file**, like a work or a recipe. 
 | **Hard moments** (A20 Q14) | Its outcomes are tagged *battle and death* |
 | **Music** (§4.7) | Tense at first; more tense and grand as it goes on and spreads |
 
-**The Chapter 1 list (proposal):** invasion battle, defence battle, siege, plague, crop failure, fire, flood, a
-trial of heresy, a public execution, a jousting tournament, a fair or festival, a wedding of the lord's family, a
-coronation, the death of the lord. About **10–15 types**.
+**The Chapter 1 list (accepted by the owner, 2026-12-17, Q2; the owner will add more later):** invasion battle,
+defence battle, siege, plague, crop failure, fire, flood, a trial of heresy, a public execution, a jousting
+tournament, a fair or festival, a wedding of the lord's family, a coronation, the death of the lord (14 types).
+
+**Rare event types (owner, 2026-12-17, Q2):** everyone knows that a rare event (a trial of heresy) **exists**; only
+a **related background** knows **how it works** (a priest knows its steps and its dangers).
 
 ### 4.3 Knowing that an event is happening (proposal)
 A character **believes** an event is real when he learns of it, as for any major event (EVENTS.md §1.5):
@@ -201,8 +204,8 @@ A character **believes** an event is real when he learns of it, as for any major
 ## 6. Questions for the owner
 1. ~~**Default knowledge** (§4.1)~~: **Decided 2026-12-17:** two layers (everyone / background); world knowledge
    never fades, current state fades (owner).
-2. **Event types** (§4.2): the Chapter 1 list of about 10–15? Are rare ones (a trial of heresy) known only by
-   background, or by everyone?
+2. ~~**Event types** (§4.2)~~: **Decided 2026-12-17:** the 14-type list is accepted; the owner will add more later.
+   Rare ones: everyone knows they exist, only a related background knows how they work (owner).
 3. **Event type entry** (§4.2): the parts (declaration, signs, plans, temporary traits, ending, hard moments, music)?
 4. ~~**Rule-run characters and signs** (§4.4)~~: **Decided 2026-12-17:** rule-run characters **can guess from strong
    signs** (owner). (How: sign strength, background or work, Observant, several signs add up: proposal.)
@@ -222,6 +225,9 @@ A character **believes** an event is real when he learns of it, as for any major
 - **2026-12-17:** **rule-run characters can guess from strong signs** too (Q4) (owner). Written into §4.4.
 - **2026-12-17:** default knowledge has **two layers**, everyone and background; **world knowledge never fades**,
   **current state fades** as usual (Q1) (owner). Written into §4.1.
+- **2026-12-17:** the Chapter 1 list of **14 event types** is accepted, more to be added later by the owner; for
+  **rare** event types, everyone knows they **exist**, only a **related background** knows **how they work** (Q2)
+  (owner). Written into §4.1 and §4.2.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
