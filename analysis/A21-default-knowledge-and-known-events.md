@@ -355,13 +355,32 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 - **During a plague:** one roll **each week**.
 - **Lasting traits** from it (Blooded, Battle-scarred) are gained **at night**, like other trait changes (A09 §4.12).
 
-### 9.4 Questions for the owner (§9)
-9. **Invasion battle and defence battle: what is the difference?** Options:
+### 9.4 The owner's design: Enemy invasion with sub-events (owner, 2026-12-17, Q9)
+- **"Invasion battle" is replaced by "Enemy invasion".** It is a **bigger event** that **lasts a long period**.
+- **It is made of several sub-events**, for example a **defence battle** and a **siege**. A defence battle is no
+  longer an event type of its own at the top level: it happens **inside** an enemy invasion.
+- **Proposal (to check):**
+  - **Sub-events** of an enemy invasion: **defence battle** (one real-time fight, WARFARE.md), **siege** (the enemy
+    surrounds the walls), and perhaps **raid** (the enemy burns the outlying villages), **sortie** (the defenders
+    attack out of the walls) and **relief** (a friendly army arrives).
+  - A sub-event is an event type of its own (with its own declaration, plans, temporary traits, music level and
+    base Stress), but it can start only **while its parent event is running**.
+  - **Base Stress:** the enemy invasion keeps the battle numbers (floor 15, +1 a day, ceiling 60); a siege inside
+    it uses the **higher** of the two floors and rises at its own pace.
+  - The stages in §9.2 become: signs → declared → the enemy is near → **sub-events** (fights, siege, raids) → the end.
+
+### 9.5 Questions for the owner (§9)
+9. ~~**Invasion battle and defence battle: what is the difference?**~~ **Decided 2026-12-17:** "invasion battle"
+   is replaced by **Enemy invasion**, a bigger, long event made of **sub-events** such as **defence battle** and
+   **siege** (owner, §9.4). Earlier options:
    - **A.** *Invasion* is the **war event** (an enemy invades our land); *defence battle* is **one fight** inside it
      (defending the walls, the ford).
    - **B.** *Invasion* = **our side attacks** another land; *defence battle* = **the enemy attacks us**. Two war
      events, seen from two sides.
    - **C.** Merge them into one event, **War**, with the side (attacker / defender) as a part of the entry.
-10. **A war event contains fights, in stages** (§9.2): accept the six stages?
+10. **Sub-events** (§9.4): which ones (defence battle, siege; raid, sortie, relief?); each is its own event type
+    that starts only inside its parent; and the stages in §9.2?
 11. **When hard moments are rolled** (§9.3): after each fight; each night in a siege; each week in a plague?
 
+### 9.6 The owner's decisions (§9)
+- **2026-12-17:** **Enemy invasion** replaces **invasion battle**: a bigger event lasting a long period, made of **sub-events** such as **defence battle** and **siege** (Q9) (owner). Written into §9.4.
