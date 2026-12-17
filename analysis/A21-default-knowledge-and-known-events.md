@@ -392,7 +392,7 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
     So a man who knows of the invasion has at least 10; during a siege at least 25; on the wall in a defence at
     least **45**. With the daily rises and other causes (hunger, a friend killed), he can reach **Breaking (80,
     A13)**: that is intended.
-  - **The ceiling (proposal, still open in Q13):** each event's own daily rise stops at its own ceiling (60), but the
+  - **The ceiling (owner accepted, 2026-12-18, Q13):** each event's own daily rise stops at its own ceiling (60), but the
     **total** is **not** held below Breaking: only the Stress scale's top (100) limits it. Each event's floor goes
     away when he learns that event ended (the defence first, the siege next, the invasion last).
   - **Changes a Final decision:** §4.6.1 (and EVENTS.md decision 44) say a battle has floor 15 and a siege floor 10.
@@ -415,9 +415,9 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 11. **When hard moments are rolled** (§9.3): after each fight; each night in a siege; each week in a plague?
 12. **Campaign** (§9.4): in Chapter 1, or a later chapter? The declared name by aim (*Conquest of*, *Campaign
     against*, *Relief of*), and the same sub-events (battle, siege)?
-13. **Several tense events at once** (§9.4): **Partly decided 2026-12-18:** base Stress **adds up**; floors:
-    **enemy invasion 10, siege 15, defence 20** (up to 45 together); breaking is normal in such times (owner). Still
-    open: each event's rise stops at its own ceiling (60), and the total is limited only by 100?
+13. ~~**Several tense events at once** (§9.4)~~: **Decided 2026-12-18:** base Stress **adds up**; floors **enemy
+    invasion 10, siege 15, defence 20** (up to 45 together); each event's daily rise stops at its own ceiling (60);
+    the **total** is limited only by **100**, so breaking is possible and normal in such times (owner).
 
 ### 9.6 The owner's decisions (§9)
 - **2026-12-17:** **Enemy invasion** replaces **defence battle** (owner corrected: it is the defending side, not invasion battle): a bigger event lasting a long period, made of **sub-events** such as **defence battle** and **siege** (Q9) (owner). Written into §9.4.
@@ -431,3 +431,5 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 - **2026-12-18:** **several tense events at once** (part of Q13): their base Stress **adds up**; new floors:
   **enemy invasion 10**, **siege 15**, **defence 20**; under invasion, siege and a fight on the wall, huge Stress
   and breaking are normal (owner). Written into §9.4.
+- **2026-12-18:** **the ceiling** (the rest of Q13): each event's daily rise stops at its own ceiling (60); the
+  **total** is limited only by **100** (owner accepted the proposal). **Q13 is now decided.** Written into §9.4.

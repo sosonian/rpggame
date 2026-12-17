@@ -441,9 +441,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q11 when hard moments are rolled: after each fight; each night in a siege; each week in a plague?
   - [ ] Q12 Campaign: in Chapter 1 or later? Declared names by aim (*Conquest of*, *Campaign against*, *Relief
     of*); the same sub-events?
-  - [x] **Solved** (2026-12-18) part of Q13: base Stress **adds up**; floors **enemy invasion 10, siege 15, defence
-    20**; breaking is normal in such times (owner)
-  - [ ] Q13 the rest: each event's rise stops at its own ceiling (60); the total limited only by 100?
+  - [x] **Solved** (2026-12-18) Q13: base Stress **adds up**; floors **enemy invasion 10, siege 15, defence 20**;
+    each event's rise stops at its own ceiling (60); the total is limited only by 100 (owner)
 
 ---
 
