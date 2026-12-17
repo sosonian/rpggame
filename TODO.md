@@ -1,6 +1,6 @@
 # To-do: questions not decided yet
 
-The owner's list of open questions from the analysis reports. Updated: **2026-12-17**.
+The owner's list of open questions from the analysis reports. Updated: **2026-12-18**.
 
 - `[ ]` = still open. `[x] **Solved**` = decided (with the date and the answer).
 - When a question is decided, it is marked here **and** recorded in its report.
@@ -429,6 +429,16 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     floor **15**, **+1 a day**, ceiling **60** for most people (owner); some people have a **high chance
     to skip** the daily rise, **rolled each day** (owner); **veteran 50%, Brave 30%, add up, cap 70%; Craven +2 a
     day; siege** (floor 10, +1 every two days) and **plague** (floor 15 in town, lower far away) too (owner)
+- [ ] Answer A21 §9's questions (battle events in more detail, reopened as a Draft):
+  - [x] **Solved** (2026-12-17) Q9: **Enemy invasion** (the defending side) replaces defence battle: a long event
+    made of sub-events (owner)
+  - [x] **Solved** (2026-12-18) Q9: the attacking side is named **Campaign** (owner)
+  - [x] **Solved** (2026-12-17) Q10 part: only two sub-events, **battle** and **siege**; a raid is a kind of battle
+    (owner)
+  - [ ] Q10 the rest: each sub-event is its own event type, started only inside its parent; the stages in §9.2?
+  - [ ] Q11 when hard moments are rolled: after each fight; each night in a siege; each week in a plague?
+  - [ ] Q12 Campaign: in Chapter 1 or later? Declared names by aim (*Conquest of*, *Campaign against*, *Relief
+    of*); the same sub-events?
 
 ---
 
