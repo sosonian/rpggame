@@ -1,7 +1,7 @@
 # A21 — Default knowledge and known events
 
-> **Status:** Final for §1–§8 (decided by the owner, 2026-12-17). **§9 reopened as a Draft** (2026-12-17): battle
-> events in more detail. The plan documents change again only when §9 is decided.
+> **Status:** **Final** (decided by the owner: §1–§8 on 2026-12-17, §9 on 2026-12-18). Where §9 changed an earlier
+> decision (event names, base Stress floors), §9 wins and the text below is marked.
 > **Date:** 2026-12-17
 > **Asked by the owner** (while discussing A20 Q14, how a hard moment is detected): "Some events are default
 > knowledge for all people, like 'defend battle', 'invasion battle', 'trial of heresy', 'plague', 'crop failure',
@@ -92,14 +92,15 @@ Each known event type is **one entry in a data file**, like a work or a recipe. 
 | **How it ends** | Declared over (victory, defeat, the enemy leaves); seen (the enemy is gone) |
 | **Hard moments** (A20 Q14) | Its outcomes are tagged *battle and death* |
 | **Music** (§4.7) | Tense at first; more tense and grand as it goes on and spreads |
-| **Base Stress** (§4.6.1, owner 2026-12-17) | While the battle lasts, everyone who knows of it gains a basic Stress degree (A13). Floor 15, +1 a day, ceiling 60; veterans and Brave people often skip the daily rise, Craven people gain +2 a day (Q8) |
+| **Base Stress** (§4.6.1, owner 2026-12-17) | While the battle lasts, everyone who knows of it gains a basic Stress degree (A13). Floor 15, +1 a day, ceiling 60 (**changed by §9.4, 2026-12-18:** enemy invasion 10, siege 15, defence 20; attackers half); veterans and Brave people often skip the daily rise, Craven people gain +2 a day (Q8) |
 
 **The parts of an entry (decided by the owner, 2026-12-17, Q3):** the seven parts above (who declares, the
 declaration, signs, plans, temporary traits, how it ends, music and the hard-moment tag), **plus an eighth part
 added by the owner: base Stress** for events like battles.
 
-**The Chapter 1 list (accepted by the owner, 2026-12-17, Q2; the owner will add more later):** invasion battle,
-defence battle, siege, plague, crop failure, fire, flood, a trial of heresy, a public execution, a jousting
+**The Chapter 1 list (accepted by the owner, 2026-12-17, Q2; the owner will add more later; names changed by §9,
+2026-12-18):** **enemy invasion** and **defence** (the town's side), **Campaign** and **battle** (the empire's
+side), siege, plague, crop failure, fire, flood, a trial of heresy, a public execution, a jousting
 tournament, a fair or festival, a wedding of the lord's family, a coronation, the death of the lord (14 types).
 
 **Rare event types (owner, 2026-12-17, Q2):** everyone knows that a rare event (a trial of heresy) **exists**; only
@@ -176,7 +177,8 @@ A character **believes** an event is real when he learns of it, as for any major
 | Coronation | Ambitious | **Hopeful** (seeks favour) |
 
 #### 4.6.1 Base Stress during an event (the owner's rule, 2026-12-17)
-- **The owner's rule:** during events such as an **invasion battle** or a **defence battle**, **everyone who knows
+- **The owner's rule:** during events such as an **invasion battle** or a **defence battle** (now **enemy invasion** and
+  **defence**, §9.4; the floors there replace the numbers below), **everyone who knows
   of the event** (believes it, §4.3) gains a **basic Stress degree** (A13) for as long as the event lasts.
 - **How it works: a floor (owner, 2026-12-17, Q8).** Three options were compared: **once** (one jump), **each day**
   (a little more every day), and a **floor** (a lowest level). On cost, *once* is cheapest, the *floor* nearly as
@@ -225,7 +227,7 @@ A character **believes** an event is real when he learns of it, as for any major
   learned (an invasion he has not noticed stays silent in the music).
 - **Intensity** goes up with two things (owner): **time** since the event began, and **how many people know it**
   (the share of the town that believes it). **Number of levels (owner, 2026-12-17, Q7): a mix.** Big, long events
-  with a large impact (invasion and defence battles, siege, plague) get **4 levels**; smaller events (festival,
+  with a large impact (enemy invasion, defence, Campaign, battle, siege, plague) get **4 levels**; smaller events (festival,
   tournament, coronation…) get **3**. This saves music where a fourth level adds little. For example, an invasion:
   *uneasy* (rumours) → *tense* (declared) → *grand and tense* (most of the town knows; the enemy is near) →
   *battle* (the fight starts).
@@ -318,8 +320,12 @@ A character **believes** an event is real when he learns of it, as for any major
 - [IDEAS.md](../IDEAS.md): decision 4; new §3.6 (plans for known events)
 - [PLAN.md](../PLAN.md): new §6.11 (music for events)
 - Not changed: [A20](A20-jobs-works-skills.md) (still a Draft; its job list is shown as default knowledge in MEMORIES.md §1.1)
+- **§9 (2026-12-18):** [EVENTS.md](../EVENTS.md): decision 44 changed, new decisions 45–48, §1.8 (event names,
+  base Stress table, several events at once, fight results, when hard moments are rolled); [PLAN.md](../PLAN.md)
+  §6.11 (event names in the music levels); [WARFARE.md](../WARFARE.md) §4.1, §4.7 (links to the war events and the
+  fight results)
 
-## 9. Battle events in more detail (reopened 2026-12-17, Draft)
+## 9. Battle events in more detail (reopened 2026-12-17; Final 2026-12-18)
 > **Asked by the owner** (while discussing A20 Q14, when a hard moment is rolled): *"We should decide the event
 > system in more detail, for example the types of battle like invasion battle and defence battle."* The owner chose
 > to do this here in A21, not in a new report.

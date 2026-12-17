@@ -430,7 +430,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     floor **15**, **+1 a day**, ceiling **60** for most people (owner); some people have a **high chance
     to skip** the daily rise, **rolled each day** (owner); **veteran 50%, Brave 30%, add up, cap 70%; Craven +2 a
     day; siege** (floor 10, +1 every two days) and **plague** (floor 15 in town, lower far away) too (owner)
-- [ ] Answer A21 §9's questions (battle events in more detail, reopened as a Draft):
+- [x] Answer A21 §9's questions (battle events in more detail, reopened as a Draft):
   - [x] **Solved** (2026-12-17) Q9: **Enemy invasion** (the defending side) replaces defence battle: a long event
     made of sub-events (owner)
   - [x] **Solved** (2026-12-18) Q9: the attacking side is named **Campaign** (owner)
@@ -449,7 +449,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     victory, successful defence); a **Pyrrhic victory** still **adds** Stress (owner, A21 §9.4a)
   - [x] **Solved** (2026-12-18) Q15 the rest: all §9.4a proposals accepted (−20, −10, −5, Pyrrhic +10; retreat
     +10, defeat +20, rout or walls fall +30; who feels it; floors; how the result is decided) (owner)
-  - [ ] Mark A21 §9 **Final** and update the plan documents (event names, Stress floors), when the owner confirms
+  - [x] **Solved** (2026-12-18): A21 §9 marked **Final**; EVENTS.md (decisions 44–48, §1.8), PLAN.md §6.11 and
+    WARFARE.md (decision 9, §4.1, §4.7) updated (owner)
   - [x] **Solved** (2026-12-18) Q13: base Stress **adds up**; floors **enemy invasion 10, siege 15, defence 20**;
     each event's rise stops at its own ceiling (60); the total is limited only by 100 (owner)
 

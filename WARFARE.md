@@ -17,6 +17,7 @@
 | 6 | Later, as a lord, the player is still **an individual on the same map**, with staff and guards around them, and commands other units **through messengers** | 2026-11-22 |
 | 7 | Later, a lord has a **sand table** for command, but orders still need **messengers, flags or a plan prepared before the battle** | 2026-11-22 |
 | 8 | **Chapter 1 only** for now | 2026-11-22 |
+| 9 | **War as events** ([A21 §9](analysis/A21-default-knowledge-and-known-events.md), [EVENTS.md §1.8](EVENTS.md)): the town lives the war as an **enemy invasion**, the invading empire as a **Campaign**. Each fight is a **defence** (defenders) or a **battle** (attackers); a **siege** can happen too. Each fight is one real-time fight with this battle system. The **result** of a fight (huge victory … rout) changes the Stress of everyone who believes it | 2026-12-18 |
 
 ## 2. Core principles
 
@@ -46,7 +47,9 @@
 - **The final battle of Chapter 1:** about **300–400 men in total**: about **100 town soldiers** against about
   **200–300 enemies**, more if townsfolk join as militia ([MAP.md §1.1](MAP.md)).
 - **Location TBD:** e.g. a ford, a village, a bridge, or the walls of the keep.
-- **Smaller fights before it** use the same system: skirmishes, raids, ambushes, bandit fights.
+- **Smaller fights before it** use the same system: skirmishes, raids, ambushes, bandit fights. During the enemy
+  invasion a **defence** (one fight) can happen **many times**, and a **siege** may come; a raid is a kind of fight
+  (decision 9, [EVENTS.md §1.8](EVENTS.md)).
 - **Forces TBD:** who is on each side (lord's men, militia, mercenaries, the invaders) and what kinds of troops.
 
 ### 4.2 The player's role
@@ -111,7 +114,12 @@ The role is set by the player's story and choices earlier in the chapter.
 - Their traits still matter through the rules, e.g. a Brave captain charges, an Ambitious one seeks glory.
 
 ### 4.7 After the battle
-- Result: victory, defeat, or a draw. The story continues differently for each.
+- **Result** (decision 9, [EVENTS.md §1.8](EVENTS.md) decision 47): **huge victory**, **victory**, **successful
+  defence**, **Pyrrhic victory** (won at a terrible cost: it still adds Stress), **retreat**, **defeat**, **rout or
+  the walls fall**. The rules decide it from each side's losses and who left the field. The story continues
+  differently for each.
+- **Hard moments:** one roll per person after the fight, for the worst thing he lived or saw
+  ([EVENTS.md §1.8](EVENTS.md) decision 48); lasting traits come at night.
 - The dead and wounded, including named and story characters.
 - Who saw what the player did, with fame and opinion changes and new traits.
 - Loot, prisoners and ransom.

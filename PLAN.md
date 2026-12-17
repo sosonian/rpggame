@@ -263,7 +263,7 @@ Items have their own design document: [ITEMS.md](ITEMS.md) (**design in progress
 - The music follows **the player's knowledge**, not the truth: it changes only when the player knows of an event,
   so it never gives away a secret.
 - It grows more intense with **time** and with **how many people in town know** (one counter per event).
-- **Big, long events** (battles, siege, plague) have **4 levels**, e.g. uneasy → tense → grand and tense → battle;
+- **Big, long events** (enemy invasion, defence, Campaign, battle, siege, plague) have **4 levels**, e.g. uneasy → tense → grand and tense → battle;
   **small events** (festival, tournament, coronation) have **3**. Each event type has its own music set.
 
 ## 7. Technical direction
