@@ -118,9 +118,11 @@ A character **believes** an event is real when he learns of it, as for any major
     hint, with **Observant**).
   - **An AI-played character** notices the sign by rules (A02 who notices), and **the AI decides** whether it means
     an invasion.
-  - **Rule-run characters (question 4):** do they wait for the declaration (the owner's wording names only the
-    player and AI-played characters)? Or can they guess from strong signs by rules: a related background (a soldier
-    reads banners, a farmer reads blight) and Observant raise the chance?
+  - **Rule-run characters can guess from strong signs** (owner, 2026-12-17, question 4), by rules. How (proposal):
+    each sign has a **strength** in the event type's data (smoke far away: weak; the enemy army on the road: strong);
+    the chance to guess rises with the sign's strength, a **related background** or work (a soldier reads banners, a
+    farmer reads blight) and **Observant** (Oblivious lowers it); **several signs** add up. Only **strong** signs, or
+    several weaker ones together, can make a rule-run character guess.
 - **A guess is a perception, "unsure"**, and can be wrong: the "army" may be a merchant caravan.
 - **Story value:** the player who reads the signs early can act first: warn the captain, hide his savings, buy grain
   before prices rise (A18), or leave town.
@@ -201,8 +203,8 @@ A character **believes** an event is real when he learns of it, as for any major
 2. **Event types** (§4.2): the Chapter 1 list of about 10–15? Are rare ones (a trial of heresy) known only by
    background, or by everyone?
 3. **Event type entry** (§4.2): the parts (declaration, signs, plans, temporary traits, ending, hard moments, music)?
-4. **Rule-run characters and signs** (§4.4): do they wait for the declaration, or can they guess from strong signs
-   by background and Observant?
+4. ~~**Rule-run characters and signs** (§4.4)~~: **Decided 2026-12-17:** rule-run characters **can guess from strong
+   signs** (owner). (How: sign strength, background or work, Observant, several signs add up: proposal.)
 5. **Plans** (§4.5): plan templates per event type, chosen by traits, job and family?
 6. **Temporary traits** (§4.6): the Emotion group, or a new group **Event state**? The examples?
 7. **Music** (§4.7): it follows the player's knowledge, not the truth; 3–4 levels per event type; rises with time
@@ -216,6 +218,7 @@ A character **believes** an event is real when he learns of it, as for any major
   a **plan** by his traits (rule-run by rules, AI-played by AI) and may gain **temporary traits** by his traits,
   removed when he learns it is over; the **player and AI-played characters** can know **before** the declaration
   from signs; **default knowledge** gets its own analysis (owner).
+- **2026-12-17:** **rule-run characters can guess from strong signs** too (Q4) (owner). Written into §4.4.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

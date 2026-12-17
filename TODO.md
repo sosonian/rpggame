@@ -414,7 +414,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q1 default knowledge: two layers (everyone / background); world knowledge never fades, current state fades?
   - [ ] Q2 the Chapter 1 event types (about 10–15); rare ones by background or by everyone?
   - [ ] Q3 the parts of an event type entry?
-  - [ ] Q4 rule-run characters and signs: wait for the declaration, or guess by background and Observant?
+  - [x] **Solved** (2026-12-17) Q4: rule-run characters **can guess from strong signs** (owner, A21 §4.4)
   - [ ] Q5 plans: templates per event type, chosen by traits, job and family?
   - [ ] Q6 temporary traits: Emotion group or a new **Event state** group? The examples?
   - [ ] Q7 music: follows the player's knowledge, not the truth; 3–4 levels; rises with time and who knows?
