@@ -433,9 +433,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 ---
 
 - [ ] A21 §9 reopened (2026-12-17): battle events in more detail (owner: in A21, not a new report):
-  - [x] **Solved** (2026-12-17) Q9: **Enemy invasion** replaces invasion battle: a big, long event made of
-    **sub-events** such as defence battle and siege (owner)
-  - [ ] Q10 sub-events: **only defence battle and siege** (owner, 2026-12-17); still open: each its own event type,
+  - [x] **Solved** (2026-12-17) Q9: **Enemy invasion** replaces **defence battle** (the defending side): a big,
+    long event made of **sub-events**, battle and siege (owner). Open: keep invasion battle (attacking side)?
+  - [ ] Q10 sub-events: **only battle and siege** (owner, 2026-12-17); still open: each its own event type,
     only inside the parent; stages?
   - [ ] Q11 hard moments rolled after each fight; each night in a siege; each week in a plague?
 

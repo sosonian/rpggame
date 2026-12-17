@@ -356,13 +356,15 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 - **Lasting traits** from it (Blooded, Battle-scarred) are gained **at night**, like other trait changes (A09 §4.12).
 
 ### 9.4 The owner's design: Enemy invasion with sub-events (owner, 2026-12-17, Q9)
-- **"Invasion battle" is replaced by "Enemy invasion".** It is a **bigger event** that **lasts a long period**.
-- **It is made of several sub-events**, for example a **defence battle** and a **siege**. A defence battle is no
-  longer an event type of its own at the top level: it happens **inside** an enemy invasion.
+- **"Defence battle" is replaced by "Enemy invasion"** (owner, corrected 2026-12-17). It is the **defending
+  side**: an enemy invades our land. It is a **bigger event** that **lasts a long period**.
+- **It is made of sub-events**: a **battle** (one fight) and a **siege**.
+- **"Invasion battle"** (the attacking side, our army invades another land): **open** (keep it as its own event
+  type, or remove it from Chapter 1?).
 - **Proposal (to check):**
-  - **Sub-events of an enemy invasion: only two (owner, 2026-12-17, Q10):** **defence battle** (one real-time
+  - **Sub-events of an enemy invasion: only two (owner, 2026-12-17, Q10):** **battle** (one real-time
     fight, WARFARE.md) and **siege** (the enemy surrounds the walls). Raid, sortie and relief were offered and
-    **not** taken: **a raid is a kind of battle** (owner), so it is covered by the defence battle sub-event.
+    **not** taken: **a raid is a kind of battle** (owner), so it is covered by the battle sub-event.
   - A sub-event is an event type of its own (with its own declaration, plans, temporary traits, music level and
     base Stress), but it can start only **while its parent event is running**.
   - **Base Stress:** the enemy invasion keeps the battle numbers (floor 15, +1 a day, ceiling 60); a siege inside
@@ -370,9 +372,9 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
   - The stages in §9.2 become: signs → declared → the enemy is near → **sub-events** (fights, siege, raids) → the end.
 
 ### 9.5 Questions for the owner (§9)
-9. ~~**Invasion battle and defence battle: what is the difference?**~~ **Decided 2026-12-17:** "invasion battle"
-   is replaced by **Enemy invasion**, a bigger, long event made of **sub-events** such as **defence battle** and
-   **siege** (owner, §9.4). Earlier options:
+9. ~~**Invasion battle and defence battle: what is the difference?**~~ **Decided 2026-12-17:** "defence battle"
+   is replaced by **Enemy invasion** (the defending side), a bigger, long event made of **sub-events**: **battle**
+   and **siege** (owner, §9.4). "Invasion battle" (the attacking side): open. Earlier options:
    - **A.** *Invasion* is the **war event** (an enemy invades our land); *defence battle* is **one fight** inside it
      (defending the walls, the ford).
    - **B.** *Invasion* = **our side attacks** another land; *defence battle* = **the enemy attacks us**. Two war
@@ -383,5 +385,5 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 11. **When hard moments are rolled** (§9.3): after each fight; each night in a siege; each week in a plague?
 
 ### 9.6 The owner's decisions (§9)
-- **2026-12-17:** **Enemy invasion** replaces **invasion battle**: a bigger event lasting a long period, made of **sub-events** such as **defence battle** and **siege** (Q9) (owner). Written into §9.4.
-- **2026-12-17:** the sub-events of an enemy invasion are **only defence battle and siege**; raid, sortie and relief are not added (Q10) (owner). Written into §9.4.
+- **2026-12-17:** **Enemy invasion** replaces **defence battle** (owner corrected: it is the defending side, not invasion battle): a bigger event lasting a long period, made of **sub-events** such as **defence battle** and **siege** (Q9) (owner). Written into §9.4.
+- **2026-12-17:** the sub-events of an enemy invasion are **only battle and siege**; raid, sortie and relief are not added (Q10) (owner). Written into §9.4.
