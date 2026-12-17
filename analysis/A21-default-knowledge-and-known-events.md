@@ -91,7 +91,7 @@ Each known event type is **one entry in a data file**, like a work or a recipe. 
 | **How it ends** | Declared over (victory, defeat, the enemy leaves); seen (the enemy is gone) |
 | **Hard moments** (A20 Q14) | Its outcomes are tagged *battle and death* |
 | **Music** (§4.7) | Tense at first; more tense and grand as it goes on and spreads |
-| **Base Stress** (§4.6.1, owner 2026-12-17) | While the battle lasts, everyone who knows of it gains a basic Stress degree (A13). Floor 15, +1 a day, ceiling 60; some people often skip the daily rise (Q8) |
+| **Base Stress** (§4.6.1, owner 2026-12-17) | While the battle lasts, everyone who knows of it gains a basic Stress degree (A13). Floor 15, +1 a day, ceiling 60; veterans and Brave people often skip the daily rise, Craven people gain +2 a day (Q8) |
 
 **The parts of an entry (decided by the owner, 2026-12-17, Q3):** the seven parts above (who declares, the
 declaration, signs, plans, temporary traits, how it ends, music and the hard-moment tag), **plus an eighth part
@@ -172,7 +172,7 @@ A character **believes** an event is real when he learns of it, as for any major
 | Tournament, festival | Gregarious, Lustful | **Festive** (Fun need filled faster, A12) |
 | Coronation | Ambitious | **Hopeful** (seeks favour) |
 
-#### 4.6.1 Base Stress during an event (the owner's rule, 2026-12-17; details are open)
+#### 4.6.1 Base Stress during an event (the owner's rule, 2026-12-17)
 - **The owner's rule:** during events such as an **invasion battle** or a **defence battle**, **everyone who knows
   of the event** (believes it, §4.3) gains a **basic Stress degree** (A13) for as long as the event lasts.
 - **How it works: a floor (owner, 2026-12-17, Q8).** Three options were compared: **once** (one jump), **each day**
@@ -195,13 +195,23 @@ A character **believes** an event is real when he learns of it, as for any major
 - **The formula for most people (owner, 2026-12-17):** floor **15**, **+1 a day**, ceiling **60** (below Breaking
   at 80).
 - **Some people often skip the daily rise (owner, 2026-12-17):** they are **not immune**, but each day they have a
-  **high chance** that the battle adds **no** Stress that day. Who they are and how high the chance is: open (Q8).
+  **high chance** that the battle adds **no** Stress that day.
+- **Who skips, and the chance (owner, 2026-12-17, Q8):**
+  - a **veteran** (he has fought in a battle before): **50%** chance each day to skip the +1;
+  - a **Brave** character: **30%**;
+  - both **add up**, but the chance is **capped at 70%**, so even a brave veteran feels the strain in time.
+- **Craven characters gain more (owner, 2026-12-17, Q8):** **+2 a day** instead of +1 (same floor and ceiling).
 - **A roll each day (owner, 2026-12-17):** the chance to gain the daily +1 is **rolled once a day** for each person
   who knows of the event, not decided once at the start. So the same man may gain Stress one day and not the next.
 - **Example:** a man at 0 learns of the battle: he jumps to 15, then 16, 17… and stops rising from the battle at 60, about 45 days
   later. Sleep and prayer still lower him, but never under 15 until he learns the battle ended.
-- **Still open (Q8):** who often skips the daily rise (Brave, a veteran?), and how high the chance; does anyone
-  (Craven?) get more; which other event types have base Stress (siege, plague?).
+- **Other event types with base Stress (owner, 2026-12-17, Q8):** besides the battles, a **siege** and a
+  **plague** carry base Stress:
+  - **siege:** floor **10**, **+1 every two days** (it drags on longer, so it rises more slowly);
+  - **plague:** floor **15** for people **in the town** where it spreads; **lower** for people who only hear of it
+    from far away.
+- **Small details not yet set:** the ceilings for siege and plague, and the exact floor for a far-away plague.
+  Until the owner sets them (proposal): use the battle ceiling 60, and a far-away plague floor of 5.
 
 - **Effects:** like Emotions: they change dialogue chances, plans, Stress (A13), work. They also change how the
   **hard moments** of the event hit him (Afraid → more likely to break; Battle-eager → less).
@@ -252,7 +262,9 @@ A character **believes** an event is real when he learns of it, as for any major
    and the share of the town that knows?
 8. **Base Stress** (§4.6.1, the owner's rule 2026-12-17; **everyone who knows of the event** gets it; it works as
    a **floor**, plus a **daily rise** up to a **ceiling**, owner 2026-12-17): floor **15**, **+1 a day**, ceiling **60** for most
-   people (decided); some people have a **high chance to skip** the daily rise (decided): who, and what chance?; which traits move them; which event types have it?
+   people (decided); some people have a **high chance to skip** the daily rise (decided). ~~Who, what chance,
+   which traits, which event types~~: **Decided 2026-12-17:** veteran 50%, Brave 30%, they add up, cap 70%; Craven
+   +2 a day; siege (floor 10, +1 every two days) and plague (floor 15 in town, lower far away) also carry it (owner).
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**
@@ -281,6 +293,9 @@ A character **believes** an event is real when he learns of it, as for any major
 - **2026-12-17:** the chance to gain the daily +1 is **rolled each day** (owner). Written into §4.6.1.
 - **2026-12-17:** **+1 a day** up to a ceiling of **60** for most people; **some people** have a **high chance each
   day** that the battle adds nothing (not immune) (owner). Written into §4.6.1.
+- **2026-12-17:** the rest of Q8: skip chance **veteran 50%**, **Brave 30%**, they add up, **capped at 70%**;
+  **Craven +2 a day**; **siege** (floor 10, +1 every two days) and **plague** (floor 15 in town, lower far away)
+  also carry base Stress (owner). Written into §4.2 and §4.6.1.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
