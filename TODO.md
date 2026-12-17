@@ -435,10 +435,14 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-18) Q9: the attacking side is named **Campaign** (owner)
   - [x] **Solved** (2026-12-17) Q10 part: only two sub-events, the fight and **siege**; a raid is a kind of fight
     (owner). The fight is called **defence** in an Enemy invasion, **battle** in a Campaign (owner, 2026-12-18)
-  - [ ] Q10 the rest: each sub-event is its own event type, started only inside its parent; the stages in §9.2?
+  - [x] **Solved** (2026-12-18) Q10: **no sub-events**: defence and siege are event types of their own, can happen
+    alone; a defence can happen many times in an invasion; the stages in §9.2 accepted; three tense events at once
+    (invasion, siege, defence), each adds tension until it ends (owner)
   - [ ] Q11 when hard moments are rolled: after each fight; each night in a siege; each week in a plague?
   - [ ] Q12 Campaign: in Chapter 1 or later? Declared names by aim (*Conquest of*, *Campaign against*, *Relief
     of*); the same sub-events?
+  - [ ] Q13 several tense events at once: base Stress adds up (15 + 10, +10 during a fight) under one ceiling (60,
+    or 70 in a siege), or only the highest counts?
 
 ---
 

@@ -332,7 +332,7 @@ A character **believes** an event is real when he learns of it, as for any major
 
 A20 Q14 needs to know **when** a hard moment is rolled, so the two must fit together.
 
-### 9.2 Proposal: a war event contains fights, in stages
+### 9.2 A war event moves in stages (accepted by the owner, 2026-12-18)
 A **war event** (e.g. an invasion) is the long event. It moves through **stages**; each stage is set by the rules
 or declared by an authority:
 
@@ -358,7 +358,9 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 ### 9.4 The owner's design: Enemy invasion with sub-events (owner, 2026-12-17, Q9)
 - **"Defence battle" is replaced by "Enemy invasion"** (owner, corrected 2026-12-17). It is the **defending
   side**: an enemy invades our land. It is a **bigger event** that **lasts a long period**.
-- **It is made of sub-events**: a **defence** (one fight, when the enemy attacks us) and a **siege**.
+- **No "sub-events"** (owner, 2026-12-18): a **defence** (one fight) and a **siege** are **event types of their
+  own**. They can happen **on their own**, without an enemy invasion; during a long enemy invasion, a defence can
+  happen **many times**.
 - **The fight sub-event has a different name on each side** (owner, 2026-12-18): **defence** in an **Enemy
   invasion** (we defend), **battle** in a **Campaign** (our side attacks). It is the same real-time fight
   (WARFARE.md); only the name, the plans and the temporary traits differ.
@@ -371,16 +373,16 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
   - **Sub-events:** **battle** (owner, 2026-12-18: our side's fight is called *battle*) and **siege** (we surround
     their walls; proposal).
   - **In Chapter 1, or later?** Open (question 12): Chapter 1 is about the town defending itself.
-- **Proposal (to check):**
-  - **Sub-events of an enemy invasion: only two (owner, 2026-12-17, Q10):** **defence** (one real-time
-    fight, WARFARE.md) and **siege** (the enemy surrounds the walls). Raid, sortie and relief were offered and
-    **not** taken: **a raid is a kind of fight** (owner), so it is covered by the defence (or, in a Campaign, the
-    battle) sub-event.
-  - A sub-event is an event type of its own (with its own declaration, plans, temporary traits, music level and
-    base Stress), but it can start only **while its parent event is running**.
-  - **Base Stress:** the enemy invasion keeps the battle numbers (floor 15, +1 a day, ceiling 60); a siege inside
-    it uses the **higher** of the two floors and rises at its own pace.
-  - The stages in §9.2 become: signs → declared → the enemy is near → **sub-events** (defences or battles, a siege) → the end.
+- **Several events at once** (owner, 2026-12-18): during an enemy invasion, people can be inside **three tense
+  events at the same time**: the **enemy invasion**, a **siege**, and a **defence** (fight). **Each one adds
+  tension** (base Stress, §4.6.1) to the related people, **until that event ends**. The defence ends when the fight
+  ends; the siege when it is lifted; the invasion last.
+  - Raid, sortie and relief were offered as separate kinds of fight and **not** taken: **a raid is a kind of fight**
+    (owner, 2026-12-17), covered by defence (or battle, in a Campaign).
+  - **How the three combine (proposal, question 13):** each event's base Stress **adds up**: invasion floor 15 +
+    siege floor 10 = **25** during a siege; a defence adds a short **+10** while the fight lasts. Each keeps its own
+    daily rise. **One ceiling** for the total (60, or a bit higher during a siege, e.g. 70), so it cannot run away.
+  - The stages in §9.2 stay: signs → declared → the enemy is near → fights (defences) and maybe a siege → the end.
 
 ### 9.5 Questions for the owner (§9)
 9. ~~**Invasion battle and defence battle: what is the difference?**~~ **Decided 2026-12-17:** "defence battle"
@@ -392,14 +394,22 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
    - **B.** *Invasion* = **our side attacks** another land; *defence battle* = **the enemy attacks us**. Two war
      events, seen from two sides.
    - **C.** Merge them into one event, **War**, with the side (attacker / defender) as a part of the entry.
-10. **Sub-events** (§9.4): ~~which ones~~ **Decided 2026-12-17: only defence battle and siege** (owner). Still
-    open: each is its own event type that starts only inside its parent; and the stages in §9.2?
+10. ~~**Sub-events** (§9.4)~~: **Decided 2026-12-17/18:** there are **no sub-events**: **defence** (or **battle**
+    in a Campaign) and **siege** are event types of their own; they can happen alone, and a defence can happen many
+    times during an enemy invasion; a raid is a kind of fight; the stages in §9.2 are accepted (owner).
 11. **When hard moments are rolled** (§9.3): after each fight; each night in a siege; each week in a plague?
 12. **Campaign** (§9.4): in Chapter 1, or a later chapter? The declared name by aim (*Conquest of*, *Campaign
     against*, *Relief of*), and the same sub-events (battle, siege)?
+13. **Several tense events at once** (§9.4): base Stress from the invasion, the siege and a defence **adds up**
+    (15 + 10, plus +10 during a fight), each with its own daily rise, under **one ceiling** (60, or 70 during a
+    siege)? Or only the **highest** counts?
 
 ### 9.6 The owner's decisions (§9)
 - **2026-12-17:** **Enemy invasion** replaces **defence battle** (owner corrected: it is the defending side, not invasion battle): a bigger event lasting a long period, made of **sub-events** such as **defence battle** and **siege** (Q9) (owner). Written into §9.4.
 - **2026-12-17:** the sub-events of an enemy invasion are **only battle and siege**; raid, sortie and relief are not added (Q10) (owner). Written into §9.4.
 - **2026-12-18:** the attacking side ("invasion battle") is named **Campaign**, the mirror of Enemy invasion (owner). Written into §9.4.
 - **2026-12-18:** the fight sub-event is named **defence** in an Enemy invasion and **battle** in a Campaign (owner). Written into §9.4.
+- **2026-12-18:** **no sub-events**: defence and siege are **event types of their own** and can happen alone; a
+  defence can happen **many times** in one enemy invasion; the **stages in §9.2** are accepted; during an invasion
+  people can be in **three tense events at once** (enemy invasion, siege, defence), and **each adds tension** to the
+  related people until it ends (Q10) (owner). Written into §9.2 and §9.4.
