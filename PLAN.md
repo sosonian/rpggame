@@ -231,7 +231,7 @@ In short:
 - **Real-time battles on the same map** the player walks around on. The prototype is pure 2D; the final game is 2.5D.
 - **The player is always one person:** a team leader, warrior, civilian staff or civilian, and later a lord
   with staff and guards. Death in battle means game over.
-- **Every soldier is simulated** in Chapter 1, with melee and ranged combat, wounds, **Stress (which is his morale**, [WARFARE.md](WARFARE.md) decision 11), and equipment; in later chapters **an army is one character with a morale degree** (decision 12)
+- **Every soldier is simulated** in Chapter 1, with melee and ranged combat, wounds, **Stress (which is his morale**, [WARFARE.md](WARFARE.md) decision 11), and equipment; in later chapters **an army without the player is one character with a morale degree**; the army the player is in still fights soldier by soldier (decision 12)
   (weapons, armour, machines, items).
 - **Command needs communication:** voice, flags and horns, messengers, plans prepared before the battle,
   and later the lord's **sand table**.

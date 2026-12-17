@@ -20,7 +20,7 @@
 | 9 | **War as events** ([A21 §9](analysis/A21-default-knowledge-and-known-events.md), [EVENTS.md §1.8](EVENTS.md)): the town lives the war as an **enemy invasion**, the invading empire as a **Campaign**. Each fight is a **defence** (defenders) or a **battle** (attackers); a **siege** can happen too. Each fight is one real-time fight with this battle system. The **result** of a fight (huge victory … rout) changes the Stress of everyone who believes it | 2026-12-18 |
 | 10 | **A siege can happen in Chapter 1.** A siege means **surrounding the town** and **blocking everything going in and out**, so **food, water and other resources run short**. It is one of the **plans the enemy general can choose** in Chapter 1 (§4.8) | 2026-12-18 |
 | 11 | **Chapter 1: no morale degree; Stress replaces morale** ([A13](analysis/A13-stress-system.md)), because the world is tiny and every soldier is a character. A soldier's Stress is his morale. A **leader** judges his men's morale by **observing** their Stress (an approximate perception, not exact numbers) (§4.4) | 2026-12-18 |
-| 12 | **Later chapters: an army is one character, with a morale degree.** When the player or an AI-played character is a lord, king or general who controls **several armies**, not every soldier can be a character. At that scale **one army is a character**, and it has a **morale degree** (§7.4) | 2026-12-18 |
+| 12 | **Later chapters: an army is one character, with a morale degree, unless the player is in it.** When a lord, king or general controls **several armies**, not every soldier can be a character. An army **the player is in** (even as king or lord) fights on the local map with the battle system, every soldier a character. An army **without the player** (he is on another field, or stays in the capital) is treated as **one character** with a **morale degree** (§7.4) | 2026-12-18 |
 
 ## 2. Core principles
 
@@ -221,15 +221,17 @@ a gate, talks).
 
 ### 7.4 Realm-scale war
 - Armies move across the world map, with sieges (the Chapter 1 siege is in §4.8), occupation, war score, peace and truces.
-- When armies meet, the battle is fought on the local map with the battle system above.
-- **An army is one character, with a morale degree** (decision 12, owner 2026-12-18). A lord, king or general (the
-  player or an AI-played character) may control **several armies**, so not every soldier can be a character. At
-  this scale **one army is a character**: it has a **morale degree** (instead of each soldier's Stress), and
-  probably its size, its condition and its commander (proposal).
-  - **Still open (proposal):** how an army-character fights when armies meet (the bullet above assumes the local
-    battle map with individual soldiers, which would need soldiers again); how its morale rises and falls (pay,
-    food, victories, the commander's traits); whether named characters (the player, captains) stay individuals
-    inside it.
+- **Two ways an army exists** (decision 12, owner 2026-12-18):
+  - **The army the player is in** (even when he is a king or lord): when it meets an enemy, the battle is fought on
+    the **local map** with the battle system above, and **every soldier is a character** (with Stress as morale, as
+    in Chapter 1).
+  - **An army without the player** (he is on another field, or stays in the capital): it is treated as **one
+    character** with a **morale degree** (instead of each soldier's Stress), and probably its size, its condition
+    and its commander (proposal).
+  - **Still open (proposal):** how two army-characters fight each other when the player is not there (a quick
+    result by numbers, morale and the commanders' traits); how an army's morale rises and falls (pay, food,
+    victories, the commander's traits); what happens when the player **joins** an army-character (it turns into
+    individual soldiers, with their Stress set from its morale) or **leaves** it (back to one character).
 - **Reasons for war (TBD):** claims, de jure titles (lands a title rightfully includes), independence,
   and outlaw land grabs.
 
