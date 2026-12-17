@@ -460,7 +460,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     battle** (the worst thing he saw); AI only for what an AI-played character blames?
     **2026-12-17:** the owner accepted the base of the tagging idea and added **known event types** (default
     knowledge, declarations, plans, temporary traits, music); that part moved to its own report,
-    [A21](A21-default-knowledge-and-known-events.md). Still open here: the four steps and one hard moment per battle.
+    [A21](A21-default-knowledge-and-known-events.md). **2026-12-18:** **when** a hard moment is rolled is decided in
+    [A21 §9.3](A21-default-knowledge-and-known-events.md): one roll per person **after each fight** (the worst thing
+    he lived or saw), each night in a siege, each week in a plague (owner). Still open here: the four steps.
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**

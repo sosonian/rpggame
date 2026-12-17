@@ -402,6 +402,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q14 detecting a hard moment by rules: tagged outcomes (kind, size); who lived, saw, heard it; the A09 spill
     roll decides "broken"; one hard moment per person per battle? (proposal, A20 §4.2). The tagging base is
     accepted; known event types moved to [A21](analysis/A21-default-knowledge-and-known-events.md) (owner, 2026-12-17)
+    **When** it is rolled is decided in A21 Q11 (one roll per person after each fight) (owner, 2026-12-18)
 
 
 ### 8. Default knowledge and known events (owner, 2026-12-17)
@@ -438,7 +439,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-18) Q10: **no sub-events**: defence and siege are event types of their own, can happen
     alone; a defence can happen many times in an invasion; the stages in §9.2 accepted; three tense events at once
     (invasion, siege, defence), each adds tension until it ends (owner)
-  - [ ] Q11 when hard moments are rolled: after each fight; each night in a siege; each week in a plague?
+  - [x] **Solved** (2026-12-18) Q11: hard moments rolled once per person **after each fight**, **each night** in a
+    siege, **each week** in a plague; lasting traits gained at night (owner)
   - [ ] Q12 Campaign: in Chapter 1 or later? Declared names by aim (*Conquest of*, *Campaign against*, *Relief
     of*); the same sub-events?
   - [x] **Solved** (2026-12-18) Q13: base Stress **adds up**; floors **enemy invasion 10, siege 15, defence 20**;

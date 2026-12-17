@@ -347,7 +347,7 @@ or declared by an authority:
 
 Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoard, pray, flee.
 
-### 9.3 Proposal: when a hard moment is rolled (for A20 Q14)
+### 9.3 When a hard moment is rolled (for A20 Q14; accepted by the owner, 2026-12-18)
 - **After each fight:** **one roll per person**, for the worst thing he lived or saw in that fight (A20 Q14; how
   extra deaths count is A20's choice A, B or C). It is rolled **when the fight ends for him** (the fight is over, or
   he leaves it).
@@ -412,7 +412,9 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 10. ~~**Sub-events** (§9.4)~~: **Decided 2026-12-17/18:** there are **no sub-events**: **defence** (or **battle**
     in a Campaign) and **siege** are event types of their own; they can happen alone, and a defence can happen many
     times during an enemy invasion; a raid is a kind of fight; the stages in §9.2 are accepted (owner).
-11. **When hard moments are rolled** (§9.3): after each fight; each night in a siege; each week in a plague?
+11. ~~**When hard moments are rolled** (§9.3)~~: **Decided 2026-12-18:** one roll per person **after each fight**
+    (the worst thing he lived or saw), when the fight ends for him; **each night** during a siege; **each week**
+    during a plague; lasting traits from it are gained **at night** (owner).
 12. **Campaign** (§9.4): in Chapter 1, or a later chapter? The declared name by aim (*Conquest of*, *Campaign
     against*, *Relief of*), and the same sub-events (battle, siege)?
 13. ~~**Several tense events at once** (§9.4)~~: **Decided 2026-12-18:** base Stress **adds up**; floors **enemy
@@ -433,3 +435,6 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
   and breaking are normal (owner). Written into §9.4.
 - **2026-12-18:** **the ceiling** (the rest of Q13): each event's daily rise stops at its own ceiling (60); the
   **total** is limited only by **100** (owner accepted the proposal). **Q13 is now decided.** Written into §9.4.
+- **2026-12-18:** **when hard moments are rolled** (Q11): one roll per person after each fight, when it ends for
+  him; each night in a siege; each week in a plague; lasting traits gained at night (owner accepted the proposal).
+  Written into §9.3.
