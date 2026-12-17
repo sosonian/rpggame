@@ -358,25 +358,29 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 ### 9.4 The owner's design: Enemy invasion with sub-events (owner, 2026-12-17, Q9)
 - **"Defence battle" is replaced by "Enemy invasion"** (owner, corrected 2026-12-17). It is the **defending
   side**: an enemy invades our land. It is a **bigger event** that **lasts a long period**.
-- **It is made of sub-events**: a **battle** (one fight) and a **siege**.
+- **It is made of sub-events**: a **defence** (one fight, when the enemy attacks us) and a **siege**.
+- **The fight sub-event has a different name on each side** (owner, 2026-12-18): **defence** in an **Enemy
+  invasion** (we defend), **battle** in a **Campaign** (our side attacks). It is the same real-time fight
+  (WARFARE.md); only the name, the plans and the temporary traits differ.
 - **"Invasion battle" is renamed "Campaign"** (owner, 2026-12-18): the **attacking side**, our army goes out to
   fight another land. It is the mirror of **Enemy invasion**.
   - **The name people hear (proposal):** the declaration names the target and the aim: *"**Conquest of**
     Harrowford"* (to take and keep it), *"**Campaign against** the Baron of Ostmark"* (to punish him or force a
     treaty), *"**Relief of** Greywall"* (to save an allied town under siege). The aim can be a **lie**: people
     believe the declaration (§4.3), so a lord may declare a relief while he plans a conquest.
-  - **Sub-events (proposal):** the same two, seen from the other side: **battle** and **siege** (we surround their
-    walls).
+  - **Sub-events:** **battle** (owner, 2026-12-18: our side's fight is called *battle*) and **siege** (we surround
+    their walls; proposal).
   - **In Chapter 1, or later?** Open (question 12): Chapter 1 is about the town defending itself.
 - **Proposal (to check):**
-  - **Sub-events of an enemy invasion: only two (owner, 2026-12-17, Q10):** **battle** (one real-time
+  - **Sub-events of an enemy invasion: only two (owner, 2026-12-17, Q10):** **defence** (one real-time
     fight, WARFARE.md) and **siege** (the enemy surrounds the walls). Raid, sortie and relief were offered and
-    **not** taken: **a raid is a kind of battle** (owner), so it is covered by the battle sub-event.
+    **not** taken: **a raid is a kind of fight** (owner), so it is covered by the defence (or, in a Campaign, the
+    battle) sub-event.
   - A sub-event is an event type of its own (with its own declaration, plans, temporary traits, music level and
     base Stress), but it can start only **while its parent event is running**.
   - **Base Stress:** the enemy invasion keeps the battle numbers (floor 15, +1 a day, ceiling 60); a siege inside
     it uses the **higher** of the two floors and rises at its own pace.
-  - The stages in §9.2 become: signs → declared → the enemy is near → **sub-events** (battles, a siege) → the end.
+  - The stages in §9.2 become: signs → declared → the enemy is near → **sub-events** (defences or battles, a siege) → the end.
 
 ### 9.5 Questions for the owner (§9)
 9. ~~**Invasion battle and defence battle: what is the difference?**~~ **Decided 2026-12-17:** "defence battle"
@@ -398,3 +402,4 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 - **2026-12-17:** **Enemy invasion** replaces **defence battle** (owner corrected: it is the defending side, not invasion battle): a bigger event lasting a long period, made of **sub-events** such as **defence battle** and **siege** (Q9) (owner). Written into §9.4.
 - **2026-12-17:** the sub-events of an enemy invasion are **only battle and siege**; raid, sortie and relief are not added (Q10) (owner). Written into §9.4.
 - **2026-12-18:** the attacking side ("invasion battle") is named **Campaign**, the mirror of Enemy invasion (owner). Written into §9.4.
+- **2026-12-18:** the fight sub-event is named **defence** in an Enemy invasion and **battle** in a Campaign (owner). Written into §9.4.

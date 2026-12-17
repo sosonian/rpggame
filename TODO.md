@@ -433,8 +433,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-17) Q9: **Enemy invasion** (the defending side) replaces defence battle: a long event
     made of sub-events (owner)
   - [x] **Solved** (2026-12-18) Q9: the attacking side is named **Campaign** (owner)
-  - [x] **Solved** (2026-12-17) Q10 part: only two sub-events, **battle** and **siege**; a raid is a kind of battle
-    (owner)
+  - [x] **Solved** (2026-12-17) Q10 part: only two sub-events, the fight and **siege**; a raid is a kind of fight
+    (owner). The fight is called **defence** in an Enemy invasion, **battle** in a Campaign (owner, 2026-12-18)
   - [ ] Q10 the rest: each sub-event is its own event type, started only inside its parent; the stages in §9.2?
   - [ ] Q11 when hard moments are rolled: after each fight; each night in a siege; each week in a plague?
   - [ ] Q12 Campaign: in Chapter 1 or later? Declared names by aim (*Conquest of*, *Campaign against*, *Relief
