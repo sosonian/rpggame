@@ -19,6 +19,7 @@
 | 8 | **Chapter 1 only** for now | 2026-11-22 |
 | 9 | **War as events** ([A21 §9](analysis/A21-default-knowledge-and-known-events.md), [EVENTS.md §1.8](EVENTS.md)): the town lives the war as an **enemy invasion**, the invading empire as a **Campaign**. Each fight is a **defence** (defenders) or a **battle** (attackers); a **siege** can happen too. Each fight is one real-time fight with this battle system. The **result** of a fight (huge victory … rout) changes the Stress of everyone who believes it | 2026-12-18 |
 | 10 | **A siege can happen in Chapter 1.** A siege means **surrounding the town** and **blocking everything going in and out**, so **food, water and other resources run short**. It is one of the **plans the enemy general can choose** in Chapter 1 (§4.8) | 2026-12-18 |
+| 11 | **No separate morale: Stress replaces morale** ([A13](analysis/A13-stress-system.md)). A soldier's Stress is his morale. A **leader** judges his army's morale by **observing** his soldiers' Stress (an approximate perception, not exact numbers) (§4.4) | 2026-12-18 |
 
 ## 2. Core principles
 
@@ -28,8 +29,8 @@
 3. **Command needs communication.** Nobody controls troops directly. Orders spread by voice, flags, horns,
    messengers, or a plan agreed beforehand. Distance, delay and confusion are part of the game.
 4. **Every soldier is simulated.** Each person on the field is an individual with their own skills, traits,
-   equipment, health and morale, grouped into squads and units.
-5. **Morale wins battles.** Most battles end when one side breaks and runs, not when everyone is dead.
+   equipment, health and **Stress** (which is his morale, decision 11), grouped into squads and units.
+5. **Stress (morale) wins battles.** Most battles end when one side breaks and runs, not when everyone is dead.
 6. **Your role decides your battle.** The same battle feels different for a warrior in the line, a squad
    leader, a camp clerk or a villager caught in the middle.
 
@@ -39,7 +40,7 @@
 - **Final:** 2.5D, e.g. an isometric or angled view with height and depth. The exact style is **TBD**.
 - **The rules are kept separate from the drawing.** Battle logic works on positions and numbers only.
   The view just draws them, so moving from 2D to 2.5D does not mean rewriting the rules.
-- **Terrain that matters (proposal):** hills (range and morale bonus), forests (cover, broken formations),
+- **Terrain that matters (proposal):** hills (range bonus, and less Stress for those holding them), forests (cover, broken formations),
   rivers and fords (choke points), walls and buildings (cover, defence), roads (faster movement).
 
 ## 4. Chapter 1 battle (current focus)
@@ -89,11 +90,18 @@ The role is set by the player's story and choices earlier in the chapter.
   - Wounds slow you down and lower your skill.
   - After the battle they can become lasting health traits (Wounded, Maimed, Scarred).
   - Downed soldiers may survive, be captured, or be finished off.
-- **Morale:**
-  - Things that lower it: fear, losses, a leader falling, being flanked, arrows from an enemy you can't reach.
-  - Things that raise it: a leader nearby, a winning fight, defending your home.
-  - Traits matter: Brave holds longer, Craven breaks sooner.
-  - A squad with low morale wavers, then retreats, then routs.
+- **Stress is morale** (decision 11, owner 2026-12-18): there is **no separate morale number**. Each soldier's
+  **Stress** ([A13](analysis/A13-stress-system.md)) works as his morale. He comes to the fight with the Stress he
+  already has (the war events' base Stress, [EVENTS.md §1.8](EVENTS.md); hunger in a siege; his own life).
+  - Things that **raise** Stress in a fight: fear, losses, a leader falling, being flanked, arrows from an enemy
+    you can't reach.
+  - Things that **lower** it (or stop it rising): a leader nearby, a winning fight, defending your home.
+  - Traits matter: Brave holds longer, Craven breaks sooner; Blooded or veteran soldiers are steadier (A20 §4.2).
+  - **A soldier with high Stress wavers, then retreats, then routs** (proposal: by A13's levels: **Strained**
+    40–59 wavers, **Stressed** 60–79 may fall back, **Breaking** 80+ may run).
+  - **The leader observes it:** a captain or sergeant judges his men's morale by **watching** them (faces, voices,
+    who hangs back). It is a **perception**, approximate, and better with experience and **Observant**
+    ([EVENTS.md §1.7](EVENTS.md), §8). He sees "the men are shaken", not a number.
 - **Fatigue (TBD):** running, fighting and heavy armour tire soldiers out. Tired soldiers fight worse.
 
 ### 4.5 Equipment and items
@@ -108,7 +116,7 @@ The role is set by the player's story and choices earlier in the chapter.
 
 ### 4.6 Who thinks during battle
 - **Soldiers run on rules** (battle AI): move with the squad, pick targets, keep formation,
-  react to morale. This is cheap and runs every moment.
+  react to their Stress. This is cheap and runs every moment.
 - **AI-played characters** (see [AI_CHARACTERS.md](AI_CHARACTERS.md)) are **not called every moment**.
   At most, they are called at key moments, such as a story character deciding whether to retreat,
   or a short exchange of words with the player. **TBD.**
@@ -175,7 +183,7 @@ a gate, talks).
 
 - **Performance:** 300–400 individual soldiers is easily manageable in Godot 4. Each soldier updates a few
   times per second, not every frame. Squads plan, soldiers follow.
-- **Battle logic in plain data:** positions, health, morale and orders live in data objects. The 2D or 2.5D
+- **Battle logic in plain data:** positions, health, Stress and orders live in data objects. The 2D or 2.5D
   view only reads and draws them.
 - **Testable on its own:** a headless test can run a whole battle without drawing, so the balance can be
   tuned quickly. It can also be repeated with the same random seed.
@@ -190,7 +198,7 @@ a gate, talks).
 ### 7.1 The lord on the field
 - The player is still one person on the same map, surrounded by their **staff and guards**: bodyguards,
   messengers, a standard-bearer, advisors.
-- **Leading from the front:** fighting in person raises morale and brings prestige, but risks injury or death,
+- **Leading from the front:** fighting in person calms his men (lowers their Stress) and brings prestige, but risks injury or death,
   which ends the game.
 
 ### 7.2 Ways to command

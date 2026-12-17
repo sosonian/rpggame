@@ -210,7 +210,7 @@ The full table of traits is in [TRAITS.md](TRAITS.md); the names below are examp
 
 ### 6.5 Band & followers
 - A personal group of named companions plus nameless fighters.
-- Upkeep: gold, food, morale. Followers leave if unpaid or unhappy.
+- Upkeep: gold, food, and their Stress and satisfaction (no separate morale). Followers leave if unpaid or unhappy.
 - Activities: mercenary contracts, raiding, protection, seizing a keep or village.
 
 ### 6.6 Land & realm
@@ -231,7 +231,7 @@ In short:
 - **Real-time battles on the same map** the player walks around on. The prototype is pure 2D; the final game is 2.5D.
 - **The player is always one person:** a team leader, warrior, civilian staff or civilian, and later a lord
   with staff and guards. Death in battle means game over.
-- **Every soldier is simulated**, with melee and ranged combat, wounds, morale, and equipment
+- **Every soldier is simulated**, with melee and ranged combat, wounds, **Stress (which is his morale**, [WARFARE.md](WARFARE.md) decision 11), and equipment
   (weapons, armour, machines, items).
 - **Command needs communication:** voice, flags and horns, messengers, plans prepared before the battle,
   and later the lord's **sand table**.
@@ -322,7 +322,7 @@ start; the others run on rules. All 69 traits mentioned so far are used, with **
 | D3 | Player & time | The player character, the real-time clock (10 game minutes = 5 real seconds), basic jobs and orders, death means game over |
 | D4 | Items & town economy | Item types with value, quality and durability; needs (food, tools); inventory and equipment; repair; production chains and the frontier-town market ([ITEMS.md](ITEMS.md)) |
 | D5 | Dialogue | Choice-based dialogue with options from traits and backgrounds, and hand-written fallback lines |
-| D6 | Battle prototype | Pure 2D, real-time battle with 300–400 individual soldiers: squads, melee and ranged, wounds, morale, basic equipment, the player as one person in one of the roles ([WARFARE.md §4](WARFARE.md)) |
+| D6 | Battle prototype | Pure 2D, real-time battle with 300–400 individual soldiers: squads, melee and ranged, wounds, Stress (as morale), basic equipment, the player as one person in one of the roles ([WARFARE.md §4](WARFARE.md)) |
 | D7 | Story & invasion | The Chapter 1 plot, story characters, the invasion event and its effect on prices and supplies, the skirmishes and the final battle |
 | D8 | AI characters | AI-played story and encountered characters through a small server, with the cap and fallbacks |
 | D9 | Demo polish | Chapter ending, save/load, basic art and UI (moving towards 2.5D), playtesting |

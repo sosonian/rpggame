@@ -295,7 +295,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q9 Duels between named characters: same system or a special one?
   - [ ] Q10 Civilian roles: real-time actions, short choice events, or both?
 - **Links to check:**
-  - morale, and the A09 outcome spill (for example, being maimed in battle);
+  - ~~morale~~: **Stress replaces morale** (owner, 2026-12-18, WARFARE.md decision 11); still to check: the A09
+    outcome spill (for example, being maimed in battle);
   - battle effects grouped for AI spill ([A11 §4.4](analysis/A11-ai-spill-cost.md));
   - soldiers' **works** and **skills** ([A20](analysis/A20-jobs-works-skills.md); A10's fields are removed).
 
