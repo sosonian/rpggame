@@ -362,7 +362,7 @@ Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoa
 - **Proposal (to check):**
   - **Sub-events of an enemy invasion: only two (owner, 2026-12-17, Q10):** **defence battle** (one real-time
     fight, WARFARE.md) and **siege** (the enemy surrounds the walls). Raid, sortie and relief were offered and
-    **not** taken.
+    **not** taken: **a raid is a kind of battle** (owner), so it is covered by the defence battle sub-event.
   - A sub-event is an event type of its own (with its own declaration, plans, temporary traits, music level and
     base Stress), but it can start only **while its parent event is running**.
   - **Base Stress:** the enemy invasion keeps the battle numbers (floor 15, +1 a day, ceiling 60); a siege inside
