@@ -1,6 +1,6 @@
 # A21 — Default knowledge and known events
 
-> **Status:** Draft
+> **Status:** Final (decided by the owner, 2026-12-17)
 > **Date:** 2026-12-17
 > **Asked by the owner** (while discussing A20 Q14, how a hard moment is detected): "Some events are default
 > knowledge for all people, like 'defend battle', 'invasion battle', 'trial of heresy', 'plague', 'crop failure',
@@ -274,7 +274,7 @@ A character **believes** an event is real when he learns of it, as for any major
    +2 a day; siege (floor 10, +1 every two days) and plague (floor 15 in town, lower far away) also carry it (owner).
 
 ## 7. The owner's decision
-**Decided so far (the report stays a Draft until the rest is decided):**
+**All questions decided; the owner confirmed the report as Final on 2026-12-17.**
 - **2026-12-17:** the owner's rules in §3: **known event types** are default knowledge for all; a **declaration**
   by an authority, heard, read or told, makes people know the event will happen or is happening; the player's
   **music** changes, more tense and grand with time and as more people know; a character who **believes** it makes
@@ -311,4 +311,9 @@ A character **believes** an event is real when he learns of it, as for any major
 - **2026-12-17:** music levels are a **mix**: **4** for big, long events (battles, siege, plague), **3** for small ones (Q7) (owner). Written into §4.7.
 
 ## 8. Changes made to the plan documents
-*(None yet: this report is a Draft.)*
+- [EVENTS.md](../EVENTS.md): decisions 40–44; new §1.8 (known event types, declarations, signs, base Stress)
+- [MEMORIES.md](../MEMORIES.md): decision 13; new §1.1 (default knowledge)
+- [TRAITS.md](../TRAITS.md): decision 16; new §2.6 (Event state)
+- [IDEAS.md](../IDEAS.md): decision 4; new §3.6 (plans for known events)
+- [PLAN.md](../PLAN.md): new §6.11 (music for events)
+- Not changed: [A20](A20-jobs-works-skills.md) (still a Draft; its job list is shown as default knowledge in MEMORIES.md §1.1)

@@ -27,6 +27,7 @@
 | 13 | **Proud is a lasting (permanent) trait,** not an emotion. It is a personality trait, listed as a candidate (§3). The short **feeling of pride** is covered by **Joyful** with a reason, e.g. *Joyful, because I won the duel*. A Proud character feels **stronger Joy about his own successes** and is **hurt more by shame** (§2.4) | Owner | 2026-11-27 |
 | 14 | **Taciturn** is added as a personality candidate (§3): a character who **says little** and often **does not respond** when spoken to. It differs from **Shy**: a shy person is uneasy with people; a taciturn one is at ease but simply speaks little | Owner; [A08 §4.2](analysis/A08-plan-goals-and-responses.md) | 2026-12-09 |
 | 15 | **Impulsive / Cautious** is a personality pair (§3). An **Impulsive** character acts on feeling without stopping to think: rough or sudden actions (e.g. `brawl`) get a **higher** chance, most of all when an emotion is strong. A **Cautious** character thinks first: rough or risky actions get a **lower** chance | Owner; [A08 §4.5.3](analysis/A08-plan-goals-and-responses.md) | 2026-12-09 |
+| 16 | **A third group of temporary traits, "Event state":** traits that exist **only because of an event**, like **Battle-eager**, gained by a character's traits when he believes the event is real and **removed when he learns it ended**. Everyday feelings like **Afraid** stay in **Emotion** (§2.6) | [A21](analysis/A21-default-knowledge-and-known-events.md) | 2026-12-17 |
 
 ## 1. What every trait defines
 
@@ -220,6 +221,21 @@ events add or remove traits).
   know **why** ([EVENTS.md §1.7](EVENTS.md), [EVENTS.md §8](EVENTS.md)).
 - **Body status has no target** (being Hungry is not *about* anyone), but it can have a reason (*no food
   since yesterday*).
+
+### 2.6 Event state (temporary traits, decision 16)
+**Event state** traits come with a known event ([EVENTS.md §1.8](EVENTS.md)) and go when the character **learns** it
+is over. A man who has not heard that the siege ended keeps them. Feelings that can come from many things (Afraid)
+stay **Emotions** (§2.2).
+
+| Event | Has these traits | May gain |
+|---|---|---|
+| Invasion, siege | Brave, Wrathful | **Battle-eager** (Event state) |
+| Invasion, siege | Craven, Paranoid | **Afraid** (Emotion) |
+
+Other examples from [A21](analysis/A21-default-knowledge-and-known-events.md) §4.6 (Panicked, Defiant, Fear of sickness, Penitent, Worried, Festive, Hopeful) still need
+their group decided (proposal: Event state where they exist only because of the event).
+
+**Brave, Craven and veterans and base Stress:** see [EVENTS.md §1.8](EVENTS.md) (decision 44).
 
 ## 3. Candidates (mentioned in the documents, not defined yet)
 

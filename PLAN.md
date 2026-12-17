@@ -259,6 +259,13 @@ Items have their own design document: [ITEMS.md](ITEMS.md) (**design in progress
 - **Production chains:** e.g. wheat → flour → bread, and ore + coal → iron → sword.
 - **Chapter 1** takes place in a frontier town with its own small economy, which the invasion disrupts.
 
+### 6.11 Music for events (decided 2026-12-17, [A21](analysis/A21-default-knowledge-and-known-events.md))
+- The music follows **the player's knowledge**, not the truth: it changes only when the player knows of an event,
+  so it never gives away a secret.
+- It grows more intense with **time** and with **how many people in town know** (one counter per event).
+- **Big, long events** (battles, siege, plague) have **4 levels**, e.g. uneasy → tense → grand and tense → battle;
+  **small events** (festival, tournament, coronation) have **3**. Each event type has its own music set.
+
 ## 7. Technical direction
 
 - **Engine:** Godot 4.3+ (GDScript), PC first.

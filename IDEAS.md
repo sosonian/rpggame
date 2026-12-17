@@ -13,6 +13,7 @@
 | 1 | **An idea (or plan) is made of several actions.** Ideas are **not limited to a fixed list**: they arise **after an event** and are **produced by the AI**. Impersonation is an idea, not a single action (§1) *(was ACTIONS.md decision 7)* | 2026-11-25 |
 | 2 | **The AI also suggests ideas to the player character**, based on the player's traits and situation. The player can follow or ignore them (§3.5) *(was ACTIONS.md decision 9)* | 2026-11-25 |
 | 3 | Ideas get **their own document** (this one), moved out of ACTIONS.md §2.3 | 2026-11-27 |
+| 4 | **Each known event type has its own plan templates.** Rule-run characters get one chosen by their **traits, job and family**; AI-played characters get a plan written by the AI and checked by the rules; the player makes his own (§3.6, [A21](analysis/A21-default-knowledge-and-known-events.md)) | 2026-12-17 |
 
 ## 1. What an idea is
 
@@ -82,6 +83,18 @@ Another example, Marta the innkeeper's beer plan, is in [AI_CHARACTERS.md §5.3]
   but the player still decides.
 - **Proposal:** ideas are suggested only after events that matter, so they stay special
   (perhaps a few per hour of play).
+
+### 3.6 Plans for known events (decision 4)
+When a character believes a known event is real ([EVENTS.md §1.8](EVENTS.md)), he makes a plan. For an invasion:
+
+| His traits (examples) | Plan |
+|---|---|
+| Brave, loyal to the lord | Go to the walls; join the defence |
+| Craven, has a family | Flee with the family; or hide in the cellar |
+| Greedy | Hoard food to sell dear; buy weapons cheap from those who flee |
+| Zealous | Pray at the church; preach courage |
+| Ambitious | Volunteer to lead; seek the captain's notice |
+| Deceitful, disloyal | Offer to open the gate to the enemy (rare) |
 
 ## 4. Open questions
 

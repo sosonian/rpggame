@@ -45,7 +45,7 @@ WARFARE.md, ITEMS.md) hold only the **agreed design**.
 | A18 | [Trade and prices: how characters know prices, and how they trade](A18-trade-and-prices.md) | 2026-12-13 | **Draft** | — |
 | A19 | [The skill system: know-how, strategies and perks learned by work](A19-skill-system.md) | 2026-12-14 | **Draft** | — |
 | A20 | [Jobs, works and skills: the job system re-designed](A20-jobs-works-skills.md) | 2026-12-14 | **Draft** | — |
-| A21 | [Default knowledge and known events](A21-default-knowledge-and-known-events.md) | 2026-12-17 | **Draft** | — |
+| A21 | [Default knowledge and known events](A21-default-knowledge-and-known-events.md) | 2026-12-17 | Final | EVENTS.md §1.8, MEMORIES.md §1.1, TRAITS.md §2.6, IDEAS.md §3.6, PLAN.md §6.11 |
 
 ## Template for a new report
 

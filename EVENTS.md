@@ -54,6 +54,11 @@ These decisions were made in other documents. They are collected here because th
 | 37 | **The time unit:** in normal life, **1 unit = 10 game minutes = 5 real seconds**, so 6 real hours ≈ 1 game month. Battles are different (§5.1) | Owner | 2026-11-27 |
 | 38 | **When the game checks for events:** every time unit (10 game minutes), plus **at once** when something big happens, plus **when an action ends** (§5.4) | Owner | 2026-11-27 |
 | 39 | **Who notices is decided by distance, walls and chance.** Hearing has short ranges, seeing longer ones; the closer, the more one learns. Facing matters for sight. Details in §1.7 and [A02 Part 2](analysis/A02-who-is-affected.md) | [A02](analysis/A02-who-is-affected.md) | 2026-11-27 |
+| 40 | **Known event types are default knowledge:** everyone knows them (battle, plague, coronation…); for **rare** ones everyone knows they exist, but only a related background knows how they work. The Chapter 1 list has **14 types** (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) | 2026-12-17 |
+| 41 | **A declaration** by an authority (heard, read or told) makes people **believe** the event will happen or is happening (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) | 2026-12-17 |
+| 42 | **Signs before the declaration:** the player and AI-played characters can read them; **rule-run characters can guess from strong signs** (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) | 2026-12-17 |
+| 43 | **Each event type is one data entry** with eight parts: who declares it, the declaration, signs, plans, temporary traits, how it ends, music and the hard-moment tag, plus **base Stress** (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) | 2026-12-17 |
+| 44 | **Base Stress:** everyone who knows of a battle has a Stress **floor of 15**, **+1 a day** up to **60**; veterans (50%) and Brave people (30%) may skip the daily rise (they add up, max 70%); Craven people gain **+2 a day**. A **siege** (floor 10, +1 every two days) and a **plague** (floor 15 in town, 5 far away) also have it (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) | 2026-12-17 |
 
 ## 1. What an event is
 
@@ -251,6 +256,32 @@ A character becomes aware of something (decision 12) by **seeing** or **hearing*
   lower at the sides, very low behind; hearing works the same in every direction.
 - **What you learn is stored with how sure you are** (decision 35).
 - These ranges are starting values, to be tuned in playtesting.
+
+### 1.8 Known event types and declarations (decisions 40–44, [A21](analysis/A21-default-knowledge-and-known-events.md))
+- **Known event types** (invasion battle, defence battle, siege, plague, crop failure, fire, flood, a trial of
+  heresy, a public execution, a jousting tournament, a fair or festival, a wedding of the lord's family, a
+  coronation, the death of the lord) are **default knowledge** ([MEMORIES.md §1.1](MEMORIES.md)). For **rare** ones
+  everyone knows they exist; only a related background knows how they work (a priest knows a heresy trial).
+- **Believing:** a character believes an event is real when he hears or reads the **declaration** (sure), is told
+  (fairly sure), hears a rumour (unsure), sees it, or reads the **signs** (a guess). A false rumour works too
+  (decision 14).
+- **Signs:** the player sees them and decides what they mean; AI-played characters notice them by rules and the AI
+  decides; rule-run characters can guess from **strong** signs, or several weaker ones together.
+- **Each event type is one data entry** with: who can declare it, the declaration, signs, plans
+  ([IDEAS.md §3.6](IDEAS.md)), temporary traits ([TRAITS.md §2.6](TRAITS.md)), how it ends, music
+  ([PLAN.md §6.11](PLAN.md)), the hard-moment tag, and **base Stress**.
+- **Base Stress** (Stress: [A13](analysis/A13-stress-system.md)): while the event lasts, everyone who knows of it
+  has a **floor**: his Stress rises up to it, still falls as usual, but never below it until he learns the event
+  ended. The event also adds Stress each day, rolled each day, up to a **ceiling** (other causes can go higher).
+
+| Event | Floor | Daily rise | Ceiling |
+|---|---|---|---|
+| Invasion or defence battle | 15 | +1 a day | 60 |
+| Siege | 10 | +1 every two days | 60 |
+| Plague | 15 in the town; 5 far away | +1 a day | 60 |
+
+  Each day a **veteran** has a 50% chance and a **Brave** character a 30% chance to skip the daily rise (both add
+  up, at most 70%). A **Craven** character gains **twice** the daily rise.
 
 ## 2. Where events come from
 

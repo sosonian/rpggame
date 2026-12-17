@@ -23,6 +23,7 @@
 | 10 | **Details fade first**; the main fact lasts longest (§3) | Owner | 2026-11-27 |
 | 11 | **Recalling a memory refreshes it** (§3, §5) | Owner | 2026-11-27 |
 | 12 | **The fading check happens at night** (§3) | Owner | 2026-11-27 |
+| 13 | **Default knowledge** has **two layers**: what **everyone** knows and what a **background** adds. Knowledge about **how the world works** (what a job or a plague is) **never fades**; knowledge about the **current state** (today's price, who is where) fades as usual (§1.1) | [A21](analysis/A21-default-knowledge-and-known-events.md) | 2026-12-17 |
 
 ## 1. What a memory is
 
@@ -42,6 +43,19 @@ A **memory** is one piece of information a character holds. Proposal for what ea
 **One storage for all information (decision 9).** Besides memories of events, the same storage holds
 **knowledge** ("the smith sells swords for 3 silver"), **beliefs about other characters** (their perception,
 [EVENTS.md §8](EVENTS.md)) and **rumours**. Everything a character "knows" lives here, and all of it can fade.
+
+### 1.1 Default knowledge (decision 13, [A21](analysis/A21-default-knowledge-and-known-events.md))
+**Default knowledge** is what a character knows **from the start**, set by the game's data and his background. It
+lives in the same storage as everything else (decision 9).
+
+| Kind | Known by | Fades? |
+|---|---|---|
+| Common jobs | Everyone | Never |
+| Special jobs | Related background | Never |
+| Event types ([EVENTS.md §1.8](EVENTS.md)) | Everyone; rare ones: everyone knows they exist, a related background knows how they work | Never |
+| Initial prices | Related people | Yes, like other price notes |
+| Works he knows at the start | His background | Experience fades only inside a level |
+| The town and people around him | His background | Like ordinary memories |
 
 ## 2. Where memories come from
 

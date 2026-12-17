@@ -410,7 +410,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   knowledge; a **declaration** makes people know them; the player's **music** grows more tense and grand with time
   and as more people know; believers make **plans** by traits (AI for AI-played) and gain **temporary traits** until
   they learn it ended; the player and AI-played characters can read **signs** before the declaration
-- [ ] Answer A21's questions (§6):
+- [x] **Solved** (2026-12-17) Answer A21's questions (§6); A21 is **Final** and copied into the plan documents:
   - [x] **Solved** (2026-12-17) Q1 default knowledge: **two layers** (everyone / background); world knowledge
     never fades, current state fades (owner)
   - [x] **Solved** (2026-12-17) Q2: the **14 event types** accepted (more later, owner); rare ones: everyone knows
