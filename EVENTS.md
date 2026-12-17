@@ -59,9 +59,9 @@ These decisions were made in other documents. They are collected here because th
 | 42 | **Signs before the declaration:** the player and AI-played characters can read them; **rule-run characters can guess from strong signs** (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) | 2026-12-17 |
 | 43 | **Each event type is one data entry** with eight parts: who declares it, the declaration, signs, plans, temporary traits, how it ends, music and the hard-moment tag, plus **base Stress** (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) | 2026-12-17 |
 | 44 | **Base Stress:** everyone who knows of a war event has a Stress **floor** and a **daily rise** up to **60**: **enemy invasion 10, siege 15, defence 20** (+1 a day; siege +1 every two days); the **attacking side** (Campaign 5, battle 10) gets **half**, with +1 every two days, and **no** Stress from a siege it lays. Plague: floor 15 in town, 5 far away. Veterans (50%) and Brave people (30%) may skip the daily rise (they add up, max 70%); Craven people gain **twice** the rise (§1.8). *(Changed 2026-12-18: was "a battle 15, a siege 10".)* | [A21](analysis/A21-default-knowledge-and-known-events.md) §9 | 2026-12-17, changed 2026-12-18 |
-| 45 | **War events (Chapter 1):** the town lives the war as an **enemy invasion** (a long event); the invading empire lives it as a **Campaign** (declared by its aim: *Conquest of*, *Campaign against*, *Relief of*; the aim can be a lie). A fight is a **defence** for the defenders and a **battle** for the attackers; with a **siege**, these are event types of their own, can happen alone, and a defence can happen many times in one invasion. A raid is a kind of fight. Stages: signs → declared → the enemy is near → fights and maybe a siege → the end (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) §9 | 2026-12-18 |
+| 45 | **War events (Chapter 1)** (details in [WARFARE.md §4.9](WARFARE.md)): the town lives the war as an **enemy invasion** (a long event); the invading empire lives it as a **Campaign** (declared by its aim: *Conquest of*, *Campaign against*, *Relief of*; the aim can be a lie). A fight is a **defence** for the defenders and a **battle** for the attackers; with a **siege**, these are event types of their own, can happen alone, and a defence can happen many times in one invasion. A raid is a kind of fight. Stages: signs → declared → the enemy is near → fights and maybe a siege → the end (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) §9 | 2026-12-18 |
 | 46 | **Several events at once add up:** during an invasion a person can be in the invasion, a siege and a defence at once; their base Stress **adds up** (each rise stops at its own 60; the total is limited only by 100). Breaking is normal in such times (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) §9.4 | 2026-12-18 |
-| 47 | **The result of a fight changes Stress** for everyone who believes it: huge victory −20, victory −10, successful defence −5, **Pyrrhic victory +10**; retreat +10, defeat +20, rout or the walls fall +30 (a rumour counts half; never below the floors still running). The rules decide the result from each side's losses and who left the field (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) §9.4a | 2026-12-18 |
+| 47 | **The result of a fight changes Stress** (table in [WARFARE.md §4.7](WARFARE.md)) for everyone who believes it: huge victory −20, victory −10, successful defence −5, **Pyrrhic victory +10**; retreat +10, defeat +20, rout or the walls fall +30 (a rumour counts half; never below the floors still running). The rules decide the result from each side's losses and who left the field (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) §9.4a | 2026-12-18 |
 | 48 | **When hard moments are rolled:** once per person **after each fight** (the worst thing he lived or saw); **each night** in a siege; **each week** in a plague; lasting traits from them come **at night** (§1.8) | [A21](analysis/A21-default-knowledge-and-known-events.md) §9.3 | 2026-12-18 |
 
 ## 1. What an event is
@@ -290,26 +290,12 @@ A character becomes aware of something (decision 12) by **seeing** or **hearing*
 
   Each day a **veteran** has a 50% chance and a **Brave** character a 30% chance to skip the daily rise (both add
   up, at most 70%). A **Craven** character gains **twice** the daily rise.
-- **War events** (decision 45, [A21 §9](analysis/A21-default-knowledge-and-known-events.md)): one war is an
-  **enemy invasion** for the town and a **Campaign** for the empire. Its fights are **defences** (or **battles**,
-  for the attackers) and maybe a **siege**; each is its own event type and can also happen alone. Stages: signs →
-  declared → the enemy is near → fights and maybe a siege → the end.
+- **War events** (decision 45): one war is an **enemy invasion** for the town and a **Campaign** for the empire,
+  with **defences** (or **battles**) and maybe a **siege**. Details, stages and sieges: [WARFARE.md §4.8–4.9](WARFARE.md).
 - **Several events at once** (decision 46): their base Stress **adds up**; each rise stops at its own 60, the
   total only at 100. A man on the wall during a siege in an invasion has at least 10 + 15 + 20 = **45**.
-- **The result of a fight** (decision 47):
-
-| Result | What happened | Stress for those who believe it |
-|---|---|---|
-| Huge victory | No losses for us, huge losses for them, the enemy leaves the field | −20 |
-| Victory | Some losses for us, huge for them, the enemy leaves | −10 |
-| Successful defence | About equal losses, the enemy leaves | −5 |
-| Pyrrhic victory | Huge losses for us, the enemy leaves | **+10** |
-| Retreat | We lose but most men escape | +10 |
-| Defeat | Heavy losses, we flee | +20 |
-| Rout, or the walls fall | | +30 |
-
-  A rumour of the result counts half; Stress never falls below the floors still running. The same table works for
-  both sides. ([WARFARE.md §4.7](WARFARE.md))
+- **The result of a fight** (decision 47) changes the Stress of everyone who believes it (huge victory −20 …
+  Pyrrhic victory +10 … rout +30). The table and its rules: [WARFARE.md §4.7](WARFARE.md).
 - **Hard moments** (decision 48): rolled once per person after each fight, each night in a siege, each week in a
   plague; separate from the result's Stress change.
 

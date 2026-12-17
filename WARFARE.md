@@ -17,7 +17,7 @@
 | 6 | Later, as a lord, the player is still **an individual on the same map**, with staff and guards around them, and commands other units **through messengers** | 2026-11-22 |
 | 7 | Later, a lord has a **sand table** for command, but orders still need **messengers, flags or a plan prepared before the battle** | 2026-11-22 |
 | 8 | **Chapter 1 only** for now | 2026-11-22 |
-| 9 | **War as events** ([A21 §9](analysis/A21-default-knowledge-and-known-events.md), [EVENTS.md §1.8](EVENTS.md)): the town lives the war as an **enemy invasion**, the invading empire as a **Campaign**. Each fight is a **defence** (defenders) or a **battle** (attackers); a **siege** can happen too. Each fight is one real-time fight with this battle system. The **result** of a fight (huge victory … rout) changes the Stress of everyone who believes it | 2026-12-18 |
+| 9 | **War as events** (§4.9; [A21 §9](analysis/A21-default-knowledge-and-known-events.md), [EVENTS.md §1.8](EVENTS.md)): the town lives the war as an **enemy invasion**, the invading empire as a **Campaign**. Each fight is a **defence** (defenders) or a **battle** (attackers); a **siege** can happen too. Each fight is one real-time fight with this battle system. The **result** of a fight (huge victory … rout) changes the Stress of everyone who believes it | 2026-12-18 |
 | 10 | **A siege can happen in Chapter 1.** A siege means **surrounding the town** and **blocking everything going in and out**, so **food, water and other resources run short**. It is one of the **plans the enemy general can choose** in Chapter 1 (§4.8) | 2026-12-18 |
 | 11 | **Chapter 1: no morale degree; Stress replaces morale** ([A13](analysis/A13-stress-system.md)), because the world is tiny and every soldier is a character. A soldier's Stress is his morale. A **leader** judges his men's morale by **observing** their Stress (an approximate perception, not exact numbers) (§4.4) | 2026-12-18 |
 | 12 | **Later chapters: an army is one character, with a morale degree, unless the player is in it.** When a lord, king or general controls **several armies**, not every soldier can be a character. An army **the player is in** (even as king or lord) fights on the local map with the battle system, every soldier a character. An army **without the player** (he is on another field, or stays in the capital) is treated as **one character** with a **morale degree** (§7.4) | 2026-12-18 |
@@ -129,10 +129,24 @@ The role is set by the player's story and choices earlier in the chapter.
 - Their traits still matter through the rules, e.g. a Brave captain charges, an Ambitious one seeks glory.
 
 ### 4.7 After the battle
-- **Result** (decision 9, [EVENTS.md §1.8](EVENTS.md) decision 47): **huge victory**, **victory**, **successful
-  defence**, **Pyrrhic victory** (won at a terrible cost: it still adds Stress), **retreat**, **defeat**, **rout or
-  the walls fall**. The rules decide it from each side's losses and who left the field. The story continues
-  differently for each.
+- **Result** (decision 9; [A21 §9.4a](analysis/A21-default-knowledge-and-known-events.md), [EVENTS.md](EVENTS.md)
+  decision 47). The rules decide it from each side's **losses** (as a share of its army: "huge" is more than about
+  40%, "none" under about 5%) and **who left the field**. The story continues differently for each. The result
+  also changes the **Stress** of everyone who **believes** it:
+
+| Result | What happened | Stress |
+|---|---|---|
+| **Huge victory** | No losses for us, huge losses for them, the enemy leaves the field | −20 |
+| **Victory** | Some losses for us, huge for them, the enemy leaves | −10 |
+| **Successful defence** | About equal losses, the enemy leaves | −5 |
+| **Pyrrhic victory** | Huge losses for us, the enemy leaves | **+10** |
+| **Retreat** | We lose, but most men escape | +10 |
+| **Defeat** | Heavy losses, we flee | +20 |
+| **Rout, or the walls fall** | | +30 |
+
+  - **Who feels it:** the fighters at once; the town when the news reaches them; a **rumour** of the result counts
+    **half**. Stress never falls below the war events' floors still running ([EVENTS.md §1.8](EVENTS.md)).
+  - **Both sides:** the same table works for the empire's soldiers in a Campaign.
 - **Hard moments:** one roll per person after the fight, for the worst thing he lived or saw
   ([EVENTS.md §1.8](EVENTS.md) decision 48); lasting traits come at night.
 - The dead and wounded, including named and story characters.
@@ -174,6 +188,32 @@ Cautious prefer a siege; Impulsive and Ambitious an assault) **and on the inform
 learns that the town's food is very short (only **5–6 days**), he has a **high chance to choose a siege**. Because
 the general is **AI-played**, he can find **more options** than these (a spy to poison the well, a traitor to open
 a gate, talks).
+
+### 4.9 The war as events (Chapter 1; [A21 §9](analysis/A21-default-knowledge-and-known-events.md), decision 9)
+- **One war, two event types by side:** the town lives it as an **enemy invasion** (a long event); the invading
+  empire lives it as a **Campaign**, declared by its aim: *Conquest of X*, *Campaign against X*, *Relief of X* (the
+  aim can be a lie).
+- **Fights and sieges are events of their own** (no "sub-events"): a fight is a **defence** for the defenders and a
+  **battle** for the attackers; a **siege** (§4.8) can happen too. Each can also happen **alone**, and a defence can
+  happen **many times** in one invasion. A raid is a kind of fight. Each fight is one real-time fight with this
+  battle system.
+- **Stages of a war event:**
+
+| Stage | What happens | Music ([PLAN.md §6.11](PLAN.md)) |
+|---|---|---|
+| 1. **Signs** | Rumours, refugees, smoke; not declared yet ([EVENTS.md §1.8](EVENTS.md)) | Uneasy (only if the player believes it) |
+| 2. **Declared** | The lord or captain declares it; people make plans; base Stress starts | Tense |
+| 3. **The enemy is near** | The army is seen close; most of the town knows | Grand and tense |
+| 4. **Fights** | Defences (or battles): real-time fights on this map; there can be several | Battle |
+| 5. **Siege** (if it happens) | The enemy surrounds the town (§4.8) | Grand and tense; battle during assaults |
+| 6. **The end** | Declared over (victory, defeat, the enemy leaves) or seen; temporary traits and the Stress floors go when he learns it | Back to normal |
+
+  Between fights, normal life goes on, with fear: people work, hoard, pray, flee.
+- **Stress during a war** (the rules are in [EVENTS.md §1.8](EVENTS.md), decisions 44 and 46): enemy invasion floor
+  10, siege 15, defence 20, and they **add up**; the attacking side gets half (Campaign 5, battle 10) and nothing
+  from a siege it lays. Stress is the soldiers' morale (decision 11), so this is how the war wears men down before
+  a fight.
+- **Hard moments** after each fight and each night of a siege: §4.7.
 
 ## 5. Battle time
 

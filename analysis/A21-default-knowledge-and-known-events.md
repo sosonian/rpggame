@@ -322,8 +322,10 @@ A character **believes** an event is real when he learns of it, as for any major
 - Not changed: [A20](A20-jobs-works-skills.md) (still a Draft; its job list is shown as default knowledge in MEMORIES.md §1.1)
 - **§9 (2026-12-18):** [EVENTS.md](../EVENTS.md): decision 44 changed, new decisions 45–48, §1.8 (event names,
   base Stress table, several events at once, fight results, when hard moments are rolled); [PLAN.md](../PLAN.md)
-  §6.11 (event names in the music levels); [WARFARE.md](../WARFARE.md) §4.1, §4.7 (links to the war events and the
-  fight results)
+  §6.11 (event names in the music levels); [WARFARE.md](../WARFARE.md) §4.1, §4.7 (the fight results table) and
+  new §4.9 (war events and their stages). **Moved 2026-12-18:** the war details first put in EVENTS.md §1.8 now
+  live in WARFARE.md §4.7 and §4.9; EVENTS.md keeps the general rules (base Stress, events at once, hard moments)
+  with links.
 
 ## 9. Battle events in more detail (reopened 2026-12-17; Final 2026-12-18)
 > **Asked by the owner** (while discussing A20 Q14, when a hard moment is rolled): *"We should decide the event
