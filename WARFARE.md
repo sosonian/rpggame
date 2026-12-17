@@ -151,8 +151,8 @@ as much as he can** to help the whole town through the siege (or to sell it dear
 waste make it shorter.
 
 **Getting through the lines (owner's example, 2026-12-18):** during a siege, a player can **sneak** past the enemy,
-or **bribe a guard**, to reach **the general's tent**. For example a player who is a beautiful woman may do this to
-meet the general (see [A15](analysis/A15-intimacy.md), *the general's bargain*: she may bargain for mercy to the
+or **bribe a guard**, to reach **the general's tent**. For example a **female player with a goddess's looks** may do
+this to meet the general (see [A15](analysis/A15-intimacy.md), *the general's bargain*: she may bargain for mercy to the
 citizens).
 
 **Still open:** whether the wells are inside the walls (MAP.md), and how the general chooses between siege and
