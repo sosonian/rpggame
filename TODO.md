@@ -432,6 +432,11 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 
 ---
 
+- [ ] A21 §9 reopened (2026-12-17): battle events in more detail (owner: in A21, not a new report):
+  - [ ] Q9 invasion battle vs defence battle: A (war event vs one fight), B (two sides), or C (one War event)?
+  - [ ] Q10 a war event contains fights, in six stages?
+  - [ ] Q11 hard moments rolled after each fight; each night in a siege; each week in a plague?
+
 ## [A08 — Goals and responses](analysis/A08-plan-goals-and-responses.md)
 - [x] **Solved** (2026-12-09): all questions answered.
 - [ ] Mark A08 **Final** after A10 is done; then update ACTIONS.md and AI_CHARACTERS.md.

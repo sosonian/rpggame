@@ -1,6 +1,7 @@
 # A21 — Default knowledge and known events
 
-> **Status:** Final (decided by the owner, 2026-12-17)
+> **Status:** Final for §1–§8 (decided by the owner, 2026-12-17). **§9 reopened as a Draft** (2026-12-17): battle
+> events in more detail. The plan documents change again only when §9 is decided.
 > **Date:** 2026-12-17
 > **Asked by the owner** (while discussing A20 Q14, how a hard moment is detected): "Some events are default
 > knowledge for all people, like 'defend battle', 'invasion battle', 'trial of heresy', 'plague', 'crop failure',
@@ -317,3 +318,50 @@ A character **believes** an event is real when he learns of it, as for any major
 - [IDEAS.md](../IDEAS.md): decision 4; new §3.6 (plans for known events)
 - [PLAN.md](../PLAN.md): new §6.11 (music for events)
 - Not changed: [A20](A20-jobs-works-skills.md) (still a Draft; its job list is shown as default knowledge in MEMORIES.md §1.1)
+
+## 9. Battle events in more detail (reopened 2026-12-17, Draft)
+> **Asked by the owner** (while discussing A20 Q14, when a hard moment is rolled): *"We should decide the event
+> system in more detail, for example the types of battle like invasion battle and defence battle."* The owner chose
+> to do this here in A21, not in a new report.
+
+### 9.1 The gap: "battle" means two things
+| Where | What a "battle" is | How long |
+|---|---|---|
+| This report (§4.2, §4.6.1) | A **known event**: declared, with base Stress rising +1 a day to 60 | **Weeks** (about 45 days to reach 60) |
+| [WARFARE.md](../WARFARE.md) §4, §5 | The **fight itself**: about 300–400 men, real time, on the battle map | **10–20 real minutes** (proposal there) |
+
+A20 Q14 needs to know **when** a hard moment is rolled, so the two must fit together.
+
+### 9.2 Proposal: a war event contains fights, in stages
+A **war event** (e.g. an invasion) is the long event. It moves through **stages**; each stage is set by the rules
+or declared by an authority:
+
+| Stage | What happens | Music (§4.7, 4 levels) |
+|---|---|---|
+| 1. **Signs** | Rumours, refugees, smoke (§4.4); not declared yet | Uneasy (only if the player believes it) |
+| 2. **Declared** | The lord or captain declares it; people make plans (§4.5); base Stress starts (§4.6.1) | Tense |
+| 3. **The enemy is near** | The army is seen close; most of the town knows | Grand and tense |
+| 4. **A fight** | One real-time fight on the battle map (WARFARE.md). There can be **several fights** in one war | Battle |
+| 5. **Siege** (if it happens) | The enemy surrounds the walls; the **siege** event starts inside the war (its own base Stress, §4.6.1) | Grand and tense, battle during assaults |
+| 6. **The end** | Declared over (victory, defeat, the enemy leaves) or seen; temporary traits and the Stress floor go when he learns it | Back to normal |
+
+Between fights (stages 3 and 5) normal life goes on, with fear: people work, hoard, pray, flee.
+
+### 9.3 Proposal: when a hard moment is rolled (for A20 Q14)
+- **After each fight:** **one roll per person**, for the worst thing he lived or saw in that fight (A20 Q14; how
+  extra deaths count is A20's choice A, B or C). It is rolled **when the fight ends for him** (the fight is over, or
+  he leaves it).
+- **During a siege:** one roll **each night**, for the worst thing that day.
+- **During a plague:** one roll **each week**.
+- **Lasting traits** from it (Blooded, Battle-scarred) are gained **at night**, like other trait changes (A09 §4.12).
+
+### 9.4 Questions for the owner (§9)
+9. **Invasion battle and defence battle: what is the difference?** Options:
+   - **A.** *Invasion* is the **war event** (an enemy invades our land); *defence battle* is **one fight** inside it
+     (defending the walls, the ford).
+   - **B.** *Invasion* = **our side attacks** another land; *defence battle* = **the enemy attacks us**. Two war
+     events, seen from two sides.
+   - **C.** Merge them into one event, **War**, with the side (attacker / defender) as a part of the entry.
+10. **A war event contains fights, in stages** (§9.2): accept the six stages?
+11. **When hard moments are rolled** (§9.3): after each fight; each night in a siege; each week in a plague?
+
