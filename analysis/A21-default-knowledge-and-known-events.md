@@ -210,8 +210,8 @@ A character **believes** an event is real when he learns of it, as for any major
   - **siege:** floor **10**, **+1 every two days** (it drags on longer, so it rises more slowly);
   - **plague:** floor **15** for people **in the town** where it spreads; **lower** for people who only hear of it
     from far away.
-- **Small details not yet set:** the ceilings for siege and plague, and the exact floor for a far-away plague.
-  Until the owner sets them (proposal): use the battle ceiling 60, and a far-away plague floor of 5.
+- **Ceilings and far-away plague (owner accepted, 2026-12-17):** siege and plague also stop rising at **60**, like a
+  battle; a far-away plague has a floor of **5**.
 
 - **Effects:** like Emotions: they change dialogue chances, plans, Stress (A13), work. They also change how the
   **hard moments** of the event hit him (Afraid → more likely to break; Battle-eager → less).
@@ -296,6 +296,7 @@ A character **believes** an event is real when he learns of it, as for any major
 - **2026-12-17:** the rest of Q8: skip chance **veteran 50%**, **Brave 30%**, they add up, **capped at 70%**;
   **Craven +2 a day**; **siege** (floor 10, +1 every two days) and **plague** (floor 15 in town, lower far away)
   also carry base Stress (owner). Written into §4.2 and §4.6.1.
+- **2026-12-17:** siege and plague ceiling **60**; far-away plague floor **5** (owner accepted the proposal). Written into §4.6.1.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
