@@ -21,6 +21,7 @@
 | 10 | **A siege can happen in Chapter 1.** A siege means **surrounding the town** and **blocking everything going in and out**, so **food, water and other resources run short**. It is one of the **plans the enemy general can choose** in Chapter 1 (§4.8) | 2026-12-18 |
 | 11 | **Chapter 1: no morale degree; Stress replaces morale** ([A13](analysis/A13-stress-system.md)), because the world is tiny and every soldier is a character. A soldier's Stress is his morale. A **leader** judges his men's morale by **observing** their Stress (an approximate perception, not exact numbers) (§4.4) | 2026-12-18 |
 | 12 | **Later chapters: an army is one character, with a morale degree, unless the player is in it.** When a lord, king or general controls **several armies**, not every soldier can be a character. An army **the player is in** (even as king or lord) fights on the local map with the battle system, every soldier a character. An army **without the player** (he is on another field, or stays in the capital) is treated as **one character** with a **morale degree** (§7.4) | 2026-12-18 |
+| 13 | **The player can be knocked down or killed** in battle. Knocked down, he may be rescued, captured or finished off; killed is game over (§4.4) | 2026-12-18 |
 
 ## 2. Core principles
 
@@ -92,6 +93,9 @@ The role is set by the player's story and choices earlier in the chapter.
   - Wounds slow you down and lower your skill.
   - After the battle they can become lasting health traits (Wounded, Maimed, Scarred).
   - Downed soldiers may survive, be captured, or be finished off.
+  - **The player too** (decision 13, owner 2026-12-18): a hit can **knock him down** instead of killing him, or
+    **kill** him. Knocked down, he may be rescued, captured, or finished off, like anyone else; killed means game
+    over.
 - **Stress is morale** (decision 11, owner 2026-12-18): in **Chapter 1** there is **no separate morale number**. Each soldier's
   **Stress** ([A13](analysis/A13-stress-system.md)) works as his morale. He comes to the fight with the Stress he
   already has (the war events' base Stress, [EVENTS.md §1.8](EVENTS.md); hunger in a siege; his own life).
@@ -228,7 +232,7 @@ a gate, talks).
   - **An army without the player** (he is on another field, or stays in the capital): it is treated as **one
     character** with a **morale degree** (instead of each soldier's Stress), and probably its size, its condition
     and its commander (proposal).
-  - **Still open (proposal):** how two army-characters fight each other when the player is not there (a quick
+  - **How it works (accepted by the owner, 2026-12-18):** how two army-characters fight each other when the player is not there (a quick
     result by numbers, morale and the commanders' traits); how an army's morale rises and falls (pay, food,
     victories, the commander's traits); what happens when the player **joins** an army-character (it turns into
     individual soldiers, with their Stress set from its morale) or **leaves** it (back to one character).
@@ -238,7 +242,8 @@ a gate, talks).
 ## 8. Open questions
 
 1. How does the player control their character in battle: mouse, keyboard, or both?
-2. How deadly is battle for the player? Can they be knocked down and rescued or captured instead of dying outright?
+2. ~~Can the player be knocked down instead of dying?~~ **Decided 2026-12-18:** yes, he can be knocked down **or**
+   killed (decision 13). Still open: how deadly battle is for him (how often a hit kills rather than knocks down).
 3. How detailed is melee: facing, formations, blocking and dodging, or simpler?
 4. Which equipment, machines and items are in the Chapter 1 battle? Horses or not?
 5. Can the player pause or slow time in battle?
