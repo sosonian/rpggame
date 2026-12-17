@@ -21,6 +21,7 @@ These decisions were made in other documents. They are collected here because th
 | 5 | Everyone in town needs **food, tools and materials**; the town has its own small economy | [ITEMS.md](ITEMS.md) decision 2 | 2026-11-22 |
 | 6 | The map gets **its own plan document** (this one) | Owner | 2026-11-27 |
 | 7 | **The size of the town is set by its people:** about **100 inhabitants** and about **100 soldiers**. The **enemy invasion force** is about **200–300 men** (§1.1) | Owner | 2026-11-27 |
+| 8 | **The lord's stronghold (the keep) stands near the town** and has **a well** inside. In a siege, **all citizens flee into the stronghold**. An enemy spy may try to **poison the well** ([WARFARE.md §4.8](WARFARE.md)) | Owner | 2026-12-18 |
 
 ## 1. What the map must do
 

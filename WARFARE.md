@@ -139,7 +139,7 @@ town).
 | **When it starts** | The general's army **closes the roads and the gates' approaches**; the town is declared under siege (a known event, [EVENTS.md §1.8](EVENTS.md): base Stress floor 15 for the besieged, none for the besiegers) |
 | **What is blocked** | People, carts, merchants and messengers can no longer come or go freely. **Market day** brings no outside goods or news ([A18 §4.3](analysis/A18-trade-and-prices.md)). Getting through needs a plan: sneak out at night, bribe a guard, a secret path |
 | **Shortages** | The town lives on **what it holds**: stores in houses, the granary, the keep, the wells. Each day people eat and burn fuel; nothing comes in. **Prices rise** by the rules of supply (A18 §4.2), people **hoard**, hunger grows ([A12](analysis/A12-desire-and-daily-needs.md)) |
-| **Water** | If the town has **wells inside** the walls, water lasts; if it depends on the river or a spring outside, the enemy can **cut it** (MAP.md decides which) |
+| **Water and refuge** | The **lord's stronghold** (the keep) stands **near the town**. In a siege, **all citizens flee into the stronghold**, and it has **a well** inside (owner, 2026-12-18; [MAP.md](MAP.md) decision 8). If the general learns of the well, he may send a **spy to poison it** (owner) |
 | **Fights during it** | **Assaults** on the walls are **defences** (§4.1; each a real-time fight). The defenders may make **sorties** (a sally out); a raid is a kind of fight |
 | **Days between fights** | Normal life goes on inside, with fear, hunger and rising prices; this is where many stories happen (hoarders, thieves, traitors, a secret path) |
 | **How it ends** | The town **surrenders**, the walls are **taken** by assault, the enemy **gives up** (losses, sickness in camp, the general's deadline), or **help arrives** |
@@ -155,8 +155,11 @@ or **bribe a guard**, to reach **the general's tent**. For example a **female pl
 this to meet the general (see [A15](analysis/A15-intimacy.md), *the general's bargain*: she may bargain for mercy to the
 citizens).
 
-**Still open:** whether the wells are inside the walls (MAP.md), and how the general chooses between siege and
-assault (proposal: by his traits: Patient and Cautious prefer a siege; Impulsive and Ambitious an assault).
+**The general's choice between siege and assault (owner, 2026-12-18):** it depends on his **traits** (Patient and
+Cautious prefer a siege; Impulsive and Ambitious an assault) **and on the information he has**. For example, if he
+learns that the town's food is very short (only **5–6 days**), he has a **high chance to choose a siege**. Because
+the general is **AI-played**, he can find **more options** than these (a spy to poison the well, a traitor to open
+a gate, talks).
 
 ## 5. Battle time
 
