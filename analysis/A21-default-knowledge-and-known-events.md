@@ -136,7 +136,7 @@ A character **believes** an event is real when he learns of it, as for any major
 - **Story value:** the player who reads the signs early can act first: warn the captain, hide his savings, buy grain
   before prices rise (A18), or leave town.
 
-### 4.5 Plans for an event (the owner's rule 3A; details are a proposal)
+### 4.5 Plans for an event (the owner's rule 3A; plan templates per event type decided by the owner, 2026-12-17)
 - **Rule-run characters:** each event type lists **plan templates** (A12 intents, IDEAS.md). The rules choose one by
   his **traits and personality**, his **job** and his **family**:
 
@@ -157,8 +157,10 @@ A character **believes** an event is real when he learns of it, as for any major
 - When he **believes** the event is real, the rules give him **temporary traits**, chosen by the **traits he
   already has**. They are **removed when he learns the event is finished** (declared, seen, or told). A man who has
   not heard that the siege ended **keeps** them.
-- **Which group (question 6):** use the existing **Emotion** group (TRAITS.md §2.2), or a new group **Event state**,
-  so the player can see why he feels this way?
+- **Which group (owner, 2026-12-17, Q6): split by kind.** A feeling that can come from many things, like
+  **Afraid**, stays in the existing **Emotion** group (TRAITS.md §2.2). A trait that exists only because of the
+  event, like **Battle-eager**, goes into a **new group, Event state**, and is removed when he learns the event ended.
+  Which group each other example goes into: proposal, to check with the owner.
 - **Examples:**
 
 | Event | Has these traits | May gain (temporary) |
@@ -256,8 +258,10 @@ A character **believes** an event is real when he learns of it, as for any major
    Stress** for events like battles (owner).
 4. ~~**Rule-run characters and signs** (§4.4)~~: **Decided 2026-12-17:** rule-run characters **can guess from strong
    signs** (owner). (How: sign strength, background or work, Observant, several signs add up: proposal.)
-5. **Plans** (§4.5): plan templates per event type, chosen by traits, job and family?
-6. **Temporary traits** (§4.6): the Emotion group, or a new group **Event state**? The examples?
+5. ~~**Plans** (§4.5)~~: **Decided 2026-12-17:** each event type has its own **plan templates**, chosen by traits,
+   job and family (owner).
+6. ~~**Temporary traits** (§4.6)~~: **Decided 2026-12-17:** split: everyday feelings like **Afraid** stay in
+   **Emotion**; event-only traits like **Battle-eager** go into a new **Event state** group (owner).
 7. **Music** (§4.7): it follows the player's knowledge, not the truth; 3–4 levels per event type; rises with time
    and the share of the town that knows?
 8. **Base Stress** (§4.6.1, the owner's rule 2026-12-17; **everyone who knows of the event** gets it; it works as
@@ -297,6 +301,10 @@ A character **believes** an event is real when he learns of it, as for any major
   **Craven +2 a day**; **siege** (floor 10, +1 every two days) and **plague** (floor 15 in town, lower far away)
   also carry base Stress (owner). Written into §4.2 and §4.6.1.
 - **2026-12-17:** siege and plague ceiling **60**; far-away plague floor **5** (owner accepted the proposal). Written into §4.6.1.
+- **2026-12-17:** each event type has its own **plan templates**, chosen by traits, job and family (Q5) (owner).
+  Written into §4.5.
+- **2026-12-17:** temporary traits are **split**: Afraid stays in **Emotion**; event-only traits like
+  **Battle-eager** go into a new **Event state** group (Q6) (owner). Written into §4.6.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

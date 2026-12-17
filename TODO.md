@@ -418,8 +418,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-17) Q3: the **seven parts** accepted, plus an eighth, **base Stress** during events like
     battles (owner)
   - [x] **Solved** (2026-12-17) Q4: rule-run characters **can guess from strong signs** (owner, A21 §4.4)
-  - [ ] Q5 plans: templates per event type, chosen by traits, job and family?
-  - [ ] Q6 temporary traits: Emotion group or a new **Event state** group? The examples?
+  - [x] **Solved** (2026-12-17) Q5 plans: **templates per event type**, chosen by traits, job and family (owner)
+  - [x] **Solved** (2026-12-17) Q6 temporary traits: **split**: Afraid stays **Emotion**; event-only ones like
+    Battle-eager go into a new **Event state** group (owner)
   - [ ] Q7 music: follows the player's knowledge, not the truth; 3–4 levels; rises with time and who knows?
   - [x] **Solved** (2026-12-17) Q8 base Stress during a battle event (the owner's rule, 2026-12-17): **everyone who knows of it** gets it (owner);
     it works as a **floor** (owner, 2026-12-17): Stress rises up to it, falls as usual but never below it, gone when
