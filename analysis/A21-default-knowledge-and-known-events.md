@@ -175,8 +175,22 @@ A character **believes** an event is real when he learns of it, as for any major
 #### 4.6.1 Base Stress during an event (the owner's rule, 2026-12-17; details are open)
 - **The owner's rule:** during events such as an **invasion battle** or a **defence battle**, **everyone who knows
   of the event** (believes it, §4.3) gains a **basic Stress degree** (A13) for as long as the event lasts.
-- **Open (Q8):** how much; whether it is added **once**, added **each day**, or a **floor** Stress cannot fall below
-  while the event lasts; which traits change it
+- **How it works: a floor (owner, 2026-12-17, Q8).** Three options were compared: **once** (one jump), **each day**
+  (a little more every day), and a **floor** (a lowest level). On cost, *once* is cheapest, the *floor* nearly as
+  cheap (one check when Stress would fall), *each day* costs most (every person, every day). On fitting the real
+  world, *once* fits worst (fear does not end after one good night while the enemy is outside), *each day* can pile
+  up too high (people get used to danger), and the *floor* fits best. **The owner chose the floor:**
+  - when he learns of the battle, his Stress rises **up to the floor** if it is below it; if it is already higher,
+    nothing is added;
+  - other things can still push it **higher**;
+  - his Stress still **falls** each day as usual (sleep, fading, `pray`), but **never below the floor** while the
+    event lasts;
+  - when he **learns the event is over**, the floor goes away and his Stress fades normally. A man who has not heard
+    that it ended **keeps** the floor.
+- **Example (proposal):** floor **30** (Stress is 0–100). A man at 10 jumps to 30; a man at 50 stays at 50; sleep and
+  prayer cannot bring him under 30 until he learns the battle ended.
+- **Still open (Q8):** the floor's size; which traits move it (Craven higher, Brave or a veteran lower?); which other
+  event types have
   (Brave less, Craven more?); which other event types have it (siege, plague?).
 
 - **Effects:** like Emotions: they change dialogue chances, plans, Stress (A13), work. They also change how the
@@ -226,8 +240,8 @@ A character **believes** an event is real when he learns of it, as for any major
 6. **Temporary traits** (§4.6): the Emotion group, or a new group **Event state**? The examples?
 7. **Music** (§4.7): it follows the player's knowledge, not the truth; 3–4 levels per event type; rises with time
    and the share of the town that knows?
-8. **Base Stress** (§4.6.1, the owner's rule 2026-12-17; **everyone who knows of the event** gets it): how much;
-   added once, each day, or a floor while the event lasts; which traits change it; which event types have it?
+8. **Base Stress** (§4.6.1, the owner's rule 2026-12-17; **everyone who knows of the event** gets it; it works as
+   a **floor**, owner 2026-12-17): the floor's size (30?); which traits move it; which event types have it?
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**
@@ -247,6 +261,9 @@ A character **believes** an event is real when he learns of it, as for any major
   Stress**: during events like an invasion or defence battle, **everyone who knows of it** gains a basic Stress
   degree (Q3) (owner).
   Written into §4.2 and §4.6.1; the details are the new Q8.
+- **2026-12-17:** part of Q8: base Stress works as a **floor**: Stress rises up to it when he learns of the event,
+  still falls each day as usual but never below it, and the floor goes away when he learns the event is over
+  (owner). Written into §4.6.1.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
