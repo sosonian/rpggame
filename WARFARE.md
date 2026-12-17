@@ -18,6 +18,7 @@
 | 7 | Later, a lord has a **sand table** for command, but orders still need **messengers, flags or a plan prepared before the battle** | 2026-11-22 |
 | 8 | **Chapter 1 only** for now | 2026-11-22 |
 | 9 | **War as events** ([A21 §9](analysis/A21-default-knowledge-and-known-events.md), [EVENTS.md §1.8](EVENTS.md)): the town lives the war as an **enemy invasion**, the invading empire as a **Campaign**. Each fight is a **defence** (defenders) or a **battle** (attackers); a **siege** can happen too. Each fight is one real-time fight with this battle system. The **result** of a fight (huge victory … rout) changes the Stress of everyone who believes it | 2026-12-18 |
+| 10 | **A siege can happen in Chapter 1.** A siege means **surrounding the town** and **blocking everything going in and out**, so **food, water and other resources run short**. It is one of the **plans the enemy general can choose** in Chapter 1 (§4.8) | 2026-12-18 |
 
 ## 2. Core principles
 
@@ -125,6 +126,29 @@ The role is set by the player's story and choices earlier in the chapter.
 - Loot, prisoners and ransom.
 - Memories: characters remember the battle, which can unlock dialogue options later.
 
+### 4.8 Siege (Chapter 1; owner, 2026-12-18)
+**The owner's rule:** a siege **can happen in Chapter 1**. A siege means the enemy **surrounds the town** and
+**blocks everything going in and out**, so **food, water and other resources run short**. It is a **plan the enemy
+general may choose** ([EVENTS.md §7.1](EVENTS.md): the general is an AI-played character who plans how to take the
+town).
+
+**How it works (proposal):**
+
+| Part | Rule (proposal) |
+|---|---|
+| **When it starts** | The general's army **closes the roads and the gates' approaches**; the town is declared under siege (a known event, [EVENTS.md §1.8](EVENTS.md): base Stress floor 15 for the besieged, none for the besiegers) |
+| **What is blocked** | People, carts, merchants and messengers can no longer come or go freely. **Market day** brings no outside goods or news ([A18 §4.3](analysis/A18-trade-and-prices.md)). Getting through needs a plan: sneak out at night, bribe a guard, a secret path |
+| **Shortages** | The town lives on **what it holds**: stores in houses, the granary, the keep, the wells. Each day people eat and burn fuel; nothing comes in. **Prices rise** by the rules of supply (A18 §4.2), people **hoard**, hunger grows ([A12](analysis/A12-desire-and-daily-needs.md)) |
+| **Water** | If the town has **wells inside** the walls, water lasts; if it depends on the river or a spring outside, the enemy can **cut it** (MAP.md decides which) |
+| **Fights during it** | **Assaults** on the walls are **defences** (§4.1; each a real-time fight). The defenders may make **sorties** (a sally out); a raid is a kind of fight |
+| **Days between fights** | Normal life goes on inside, with fear, hunger and rising prices; this is where many stories happen (hoarders, thieves, traitors, a secret path) |
+| **How it ends** | The town **surrenders**, the walls are **taken** by assault, the enemy **gives up** (losses, sickness in camp, the general's deadline), or **help arrives** |
+| **The general's choice** | A siege is slower than an assault but costs fewer men. The general weighs it against his **deadline** (EVENTS.md §7.1, within 1 month): a long siege may not fit, so he may starve the town **and** assault it when it is weak |
+
+**Open (proposal):** how much food the town holds at the start (days of supply), whether the wells are inside the
+walls, and the general's choice between siege and assault (by his traits: Patient and Cautious prefer a siege;
+Impulsive and Ambitious an assault).
+
 ## 5. Battle time
 
 - In normal life the world clock moves in **10-game-minute steps, each 5 real seconds** ([PLAN.md §7](PLAN.md)). A battle needs a much finer pace,
@@ -174,7 +198,7 @@ The role is set by the player's story and choices earlier in the chapter.
 - **TBD:** how it is shown (a separate screen or an overlay), what it shows, and how it is used during battle.
 
 ### 7.4 Realm-scale war
-- Armies move across the world map, with sieges, occupation, war score, peace and truces.
+- Armies move across the world map, with sieges (the Chapter 1 siege is in §4.8), occupation, war score, peace and truces.
 - When armies meet, the battle is fought on the local map with the battle system above.
 - **Reasons for war (TBD):** claims, de jure titles (lands a title rightfully includes), independence,
   and outlaw land grabs.
