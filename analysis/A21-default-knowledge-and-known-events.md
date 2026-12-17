@@ -223,7 +223,9 @@ A character **believes** an event is real when he learns of it, as for any major
   event (declared, told, or he believes the signs). This way the music never **gives away** a secret he has not
   learned (an invasion he has not noticed stays silent in the music).
 - **Intensity** goes up with two things (owner): **time** since the event began, and **how many people know it**
-  (the share of the town that believes it). Proposal: 3–4 levels per event type, for example for an invasion:
+  (the share of the town that believes it). **Number of levels (owner, 2026-12-17, Q7): a mix.** Big, long events
+  with a large impact (invasion and defence battles, siege, plague) get **4 levels**; smaller events (festival,
+  tournament, coronation…) get **3**. This saves music where a fourth level adds little. For example, an invasion:
   *uneasy* (rumours) → *tense* (declared) → *grand and tense* (most of the town knows; the enemy is near) →
   *battle* (the fight starts).
 - **Counting who knows:** the rules keep one **counter** per event: how many characters believe it. It changes
@@ -262,7 +264,8 @@ A character **believes** an event is real when he learns of it, as for any major
    job and family (owner).
 6. ~~**Temporary traits** (§4.6)~~: **Decided 2026-12-17:** split: everyday feelings like **Afraid** stay in
    **Emotion**; event-only traits like **Battle-eager** go into a new **Event state** group (owner).
-7. **Music** (§4.7): it follows the player's knowledge, not the truth; 3–4 levels per event type; rises with time
+7. ~~**Music** (§4.7)~~: **Decided 2026-12-17:** a mix: **4 levels** for big, long events (battles, siege,
+   plague), **3** for small ones (owner). Was:: it follows the player's knowledge, not the truth; 3–4 levels per event type; rises with time
    and the share of the town that knows?
 8. **Base Stress** (§4.6.1, the owner's rule 2026-12-17; **everyone who knows of the event** gets it; it works as
    a **floor**, plus a **daily rise** up to a **ceiling**, owner 2026-12-17): floor **15**, **+1 a day**, ceiling **60** for most
@@ -305,6 +308,7 @@ A character **believes** an event is real when he learns of it, as for any major
   Written into §4.5.
 - **2026-12-17:** temporary traits are **split**: Afraid stays in **Emotion**; event-only traits like
   **Battle-eager** go into a new **Event state** group (Q6) (owner). Written into §4.6.
+- **2026-12-17:** music levels are a **mix**: **4** for big, long events (battles, siege, plague), **3** for small ones (Q7) (owner). Written into §4.7.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

@@ -421,7 +421,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-17) Q5 plans: **templates per event type**, chosen by traits, job and family (owner)
   - [x] **Solved** (2026-12-17) Q6 temporary traits: **split**: Afraid stays **Emotion**; event-only ones like
     Battle-eager go into a new **Event state** group (owner)
-  - [ ] Q7 music: follows the player's knowledge, not the truth; 3–4 levels; rises with time and who knows?
+  - [x] **Solved** (2026-12-17) Q7 music: a **mix**: 4 levels for big, long events (battles, siege, plague), 3 for
+    small ones (owner)
   - [x] **Solved** (2026-12-17) Q8 base Stress during a battle event (the owner's rule, 2026-12-17): **everyone who knows of it** gets it (owner);
     it works as a **floor** (owner, 2026-12-17): Stress rises up to it, falls as usual but never below it, gone when
     he learns the event ended; **plus a daily rise up to a ceiling** (owner, 2026-12-17);
