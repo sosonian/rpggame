@@ -448,6 +448,11 @@ A character **cannot do a work he does not know.** He knows a work by:
    each step a chance); if he **breaks**, maybe a bad trait (**Battle-scarred**); starting characters get them from
    their **background** (owner).
 9. **Lifestyle traits** (Blacksmith, Hunter…, TRAITS.md): replace them with perk skills, or keep them as traits?
+   **Partly decided 2026-12-31:** option **(a)**: lifestyle traits are **replaced**: each becomes a **job name**
+   (smith, hunter), **work experience** (*Smithing*, *Hunt*) and **skills**, mostly **perks** (*Steady hand*, *Eye
+   for metal*, *Blade master*); **Mystic** is not a work, so it becomes a **personality** trait (proposal) (owner).
+   Still open: add a **title label** on top (option a+: "Master smith" shown at a very high work level, no bonus of
+   its own)?
 10. **Bargaining and Appraising** (used in A18): are they **works** (with experience) or **skills**?
 11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
@@ -567,6 +572,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   month, ~3 months of work); one trait per kind; steps Blooded → Battle-hardened → Veteran (×0.8 / ×0.6 / ×0.4, each
   step a chance); Battle-scarred if he breaks; starting traits from background (owner accepted all). **Q8 is now
   decided.** Written into §4.2.
+- **2026-12-31:** **lifestyle traits are replaced** (option a, part of Q9): each becomes a job name, work
+  experience and skills (mostly perks) (owner). Still open: the title label (a+).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

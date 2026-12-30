@@ -396,7 +396,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-31) Q8 the rest: jump by size (~1 week / 1 month / 3 months of work); one trait per
     kind; Blooded → Battle-hardened → Veteran (×0.8 / 0.6 / 0.4); Battle-scarred if he breaks; starting traits from
     background (owner)
-  - [ ] Q9 lifestyle traits: replace with perk skills, or keep?
+  - [x] **Solved** (2026-12-31) part of Q9: option **(a)**: lifestyle traits are **replaced** by job name, work
+    experience and skills (mostly perks); Mystic becomes a personality trait (proposal) (owner)
+  - [ ] Q9 the rest: add a **title label** at a very high work level (a+: "Master smith", no bonus)?
   - [ ] Q10 Bargaining and Appraising (A18): works or skills?
   - [ ] Q11 which actions become works: `patrol`, `guard`, `hunt`, `work`, …?
   - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
