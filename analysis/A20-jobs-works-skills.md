@@ -347,7 +347,7 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
 | **Proud and Humble** | Proud: needs **one proof fewer**. Humble: needs **one more** |
 | **It is a perception** | It is what **he believes** about himself. It can be **wrong**: a Proud man with kind friends may call himself a master while his work is middling. His real work level does not change |
 | **Losing it** | Proposal: if he later remembers many **failures** or **criticism** from people who know the work, a night check may take it away (Humble or Insecure people more easily) |
-| **"Confidence about his work"** | No bonus to the work itself. Effects follow **the step**, not the title's name (proposal): **any title** gives some confidence, **the job's top title** the most. Proposal for its effects: he **tells** others he is a master (a claim, believed or not, §4.3); he asks **higher prices** (A18 §4.2 seller's factor); a **failure** in that work hurts him **more** (Ashamed one level higher) |
+| **"Confidence about his work"** | No bonus to the work itself. Effects follow **the step**, not the title's name (owner accepted, 2026-12-31): **any title** gives some confidence, **the job's top title** the most. Proposal for its effects: he **tells** others he is a master (a claim, believed or not, §4.3); he asks **higher prices** (A18 §4.2 seller's factor); a **failure** in that work hurts him **more** (Ashamed one level higher) |
 | **Cost** | Checked only for works he did recently, at night, or right after a special moment (a great piece, public praise). A few comparisons; no AI |
 
 This is the owner's answer to option (a+): instead of a title shown by the game, the **character gives it to
@@ -505,7 +505,8 @@ A character **cannot do a work he does not know.** He knows a work by:
 15. **Self-recognition details** (§4.4a): **Partly decided 2026-12-31:** the number of titles **depends on the job**;
     posts are kept apart: stored in memory **and** as an **identification document** (owner). **No fixed maximum** of
     titles; **common knowledge** holds at most **3**, further titles are **specific knowledge** (owner). Still open:
-    he can give himself and recognize only titles he knows; effects by step (any title / top title); the proofs (5 people, or 2 who know the work,
+    he can give himself and recognize only titles he knows; [effects by step: **decided 2026-12-31**, any title
+    some confidence, the top title the most]; the proofs (5 people, or 2 who know the work,
     plus 1 great piece); expert praise ×2, friends ×0.5; Proud one proof fewer, Humble one more; it can be lost;
     "confidence" means he claims it, asks higher prices, and failures hurt more?
 
@@ -625,6 +626,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   assistant teacher) (owner). Written into §4.4a.
 - **2026-12-31:** **no fixed maximum** of titles per job; in **common knowledge** a job has **at most 3** titles,
   and further titles are **specific knowledge** (owner). Written into §4.4a.
+- **2026-12-31:** **effects follow the step** (part of Q15): any title gives some confidence, the job's top title
+  the most (owner accepted the proposal). Written into §4.4a.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

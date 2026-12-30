@@ -413,7 +413,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     **identification document**, so he knows title from post (owner, A20 §4.4a)
   - [x] **Solved** (2026-12-31) part of Q15: **no fixed maximum**; common knowledge holds **at most 3** titles per
     job, further titles are specific knowledge (owner, A20 §4.4a)
-  - [ ] Q15 the rest: he can give himself and recognize only titles he knows; effects by step (any / top title); proofs (5 people, or 2 who know the work, plus 1 great
+  - [x] **Solved** (2026-12-31) part of Q15: effects follow the step: any title some confidence, the top title the
+    most (owner)
+  - [ ] Q15 the rest: he can give himself and recognize only titles he knows; proofs (5 people, or 2 who know the work, plus 1 great
     piece); expert praise ×2, friends ×0.5; Proud one fewer, Humble one more; can be lost; confidence = claims it,
     higher prices, failures hurt more?
 
