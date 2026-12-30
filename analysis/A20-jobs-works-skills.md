@@ -323,7 +323,8 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
   **knowledge system**: each job's definition says what a good and a master worker can do (default knowledge,
   [A21](A21-default-knowledge-and-known-events.md), [MEMORIES.md §1.1](../MEMORIES.md)). This gives the player a
   **clear goal**.
-- **Self-recognition** for the player and for characters: **every night, or at a special moment**, the rules check
+- **Self-recognition** for the player and for characters: **at the moment he receives praise or criticism, or makes a
+  great piece** (changed by the owner 2026-12-31; was: every night or at a special moment), the rules check
   his **memories** of two kinds:
   - **what others say about his work** (his reputation): *"Until today, Elsa, Ann and two other girls have told me
     the clothes I made are very comfortable."*
@@ -350,9 +351,10 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
 | **Praise and criticism are memories with a reason** (owner accepted, 2026-12-31) | Each is stored with **who said it and why it seemed to be said** (MEMORIES.md decision 3). The **receiver** judges the reason by his traits, as above: an **Observant** man sees flattery and haggling for what they are and counts them **less**; an **Oblivious** one counts them at face value. **Criticism from a rival or a haggler** counts against his title **only if he believes it** |
 | **Proud and Humble** | Proud: needs **one proof fewer**. Humble: needs **one more** |
 | **It is a perception** | It is what **he believes** about himself. It can be **wrong**: a Proud man with kind friends may call himself a master while his work is middling. His real work level does not change |
-| **Losing it** | Proposal: if he later remembers many **failures** or **criticism** from people who know the work, a night check may take it away (Humble or Insecure people more easily) |
+| **Losing it** (owner accepted, 2026-12-31) | Only through **new failures or criticism** he believes (from people who know the work), checked **at that moment**; Humble people lose it more easily. A title is **not** lost just because old praise **fades** from memory, so **no night check** is needed |
 | **"Confidence about his work"** | No bonus to the work itself. Effects follow **the step**, not the title's name (owner accepted, 2026-12-31): **any title** gives some confidence, **the job's top title** the most. Proposal for its effects: he **tells** others he is a master (a claim, believed or not, §4.3); he asks **higher prices** (A18 §4.2 seller's factor); a **failure** in that work hurts him **more** (Ashamed one level higher) |
-| **Cost** | Checked only for works he did recently, at night, or right after a special moment (a great piece, public praise). A few comparisons; no AI |
+| **When it is checked** (owner, 2026-12-31) | **At the moment** of: praise or criticism of his work (heard himself, or **second-hand**: *"Hedda says your bread is the best"*, counting **half**); or finishing an **excellent piece**. **No night check.** At most **one title gained per conversation or scene** (ten praises at a festival add up, but the title comes once) |
+| **Cost** (owner accepted, 2026-12-31) | Each character keeps a small **counter per work**: weighted praise points (after the receiver's traits and love bias) and the number of excellent pieces. Each event adds to it, then **one comparison** with the next title's proofs (only the **next** title is checked). About 50–300 events a day in Chapter 1, spread over the day; cheaper than a nightly check of everyone; no AI |
 
 This is the owner's answer to option (a+): instead of a title shown by the game, the **character gives it to
 himself** from what he remembers.
@@ -647,6 +649,10 @@ A character **cannot do a work he does not know.** He knows a work by:
   Cautious / Craven, flattery, courting, Jealous, Angry / Vengeful, haggling, Kind; praise and criticism are
   **memories with a reason**, judged by the receiver's traits; a rival's or haggler's criticism counts only if he
   believes it (owner accepted the proposals). Written into §4.4a.
+- **2026-12-31:** **when self-recognition is checked**: **at the moment** of praise, criticism (also second-hand,
+  counting half) or finishing an excellent piece, **not every night**; at most one title per conversation or scene;
+  a title is lost only through new failures or criticism, not when old praise fades; a counter per work keeps it
+  cheap (owner accepted all). Written into §4.4a.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

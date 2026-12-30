@@ -506,7 +506,7 @@ people goes down**; how much depends on the **result**. A **Pyrrhic victory** (w
 - **No fixed maximum** of titles; in **common knowledge** a job has **at most 3**; further titles are **specific
   knowledge** (a related background).
 - A character can **give himself**, or **recognize in others**, only titles he **knows**.
-- **Self-recognition:** every night or at a special moment, the rules check his **memories** (what others said
+- **Self-recognition:** **at the moment** of praise, criticism or a great piece (no night check; A20 §4.4a), the rules check his **memories** (what others said
   about his work, what he has made or done) against the definition; if he passes, he gains the **job-name trait**
   (confidence, no other bonus).
 
