@@ -346,13 +346,13 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
 | **What the definition asks** | A few **proofs** from memory. **Moved to the knowledge system** (owner, 2026-12-31): see [A21 §10](A21-default-knowledge-and-known-events.md) (question 16 there) |
 | **Who counts: the receiver's traits** (owner accepted, 2026-12-31) | Not everyone judges praise clearly. With **no** related trait, every praise counts **×1**. **Observant**: an expert's praise ×2, a friend's or lover's ×0.5 (he sees that they may only be kind). **Oblivious**: ×1 for all (he can't tell the difference). **Trusting**: a friend's or lover's ×1.5. **Paranoid** or **Cynical**: a friend's or lover's ×0.3 (*"they only say that to please me"*). **Proud**: needs one proof fewer. Several traits **multiply** |
 | **Love bias: the giver's side** (owner accepted, 2026-12-31) | People who love or like someone **judge his work better** than it is, so they **praise more**, sometimes undeserved: their opinion of his work gets a bonus: **lover or close family +20**, **friend +10**, **someone they dislike −10**. An **Honest** person still praises only what he believes, but the bias changes what he believes |
-| **Traits that cut love bias** (owner, 2026-12-31: some traits must **reduce** it, never remove it) | Proposal: **Fair** ×0.5 (he tries to judge the work, not the man); **Observant** ×0.5 (he sees the real quality); **Honest** ×0.75 (he wants to speak true); **Cynical** ×0.75; a judge who **knows the work well** (high work level in it) ×0.5. They **multiply**, but the bias never goes below **×0.25** of its size, so love always colours a little. (Traits that **raise** it, proposal: **Trusting** and **Kind** ×1.25) |
+| **Traits that cut love bias** (owner, 2026-12-31: some traits must **reduce** it, never remove it; details accepted 2026-12-31) | **Fair** ×0.5 (he tries to judge the work, not the man); **Observant** ×0.5 (he sees the real quality); **Honest** ×0.75 (he wants to speak true); **Cynical** ×0.75; a judge who **knows the work well** (high work level in it) ×0.5. They **multiply**, but the bias never goes below **×0.25** of its size, so love always colours a little. (Traits that **raise** it: **Trusting** and **Kind** ×1.25) |
 | **Other reasons to praise or run down work** (owner accepted, 2026-12-31) | Besides love bias, existing rules make people praise or criticize, **truly or falsely**: **opinion** of the person (A09; ACTIONS.md §2.4); **Deceitful / Schemer** false praise to hide plans, **Honest** true words, **Cautious / Craven** mild words (A08 §4.5.1); **flattery** before a request (A08 §4.6); **courting** (A14); **Jealous** runs down a rival's work (TRAITS.md §2.2); **Angry / Vengeful** harsh words; **haggling**: the buyer runs the goods down, the seller praises his own (A18 §7.3); **Kind** praises to comfort |
 | **Praise and criticism are memories with a reason** (owner accepted, 2026-12-31) | Each is stored with **who said it and why it seemed to be said** (MEMORIES.md decision 3). The **receiver** judges the reason by his traits, as above: an **Observant** man sees flattery and haggling for what they are and counts them **less**; an **Oblivious** one counts them at face value. **Criticism from a rival or a haggler** counts against his title **only if he believes it** |
-| **Proud and Humble** | Proud: needs **one proof fewer**. Humble: needs **one more** |
+| **Proud and Humble** (owner accepted, 2026-12-31) | Proud: needs **one proof fewer**. Humble: needs **one more** |
 | **It is a perception** | It is what **he believes** about himself. It can be **wrong**: a Proud man with kind friends may call himself a master while his work is middling. His real work level does not change |
 | **Losing it** (owner accepted, 2026-12-31) | Only through **new failures or criticism** he believes (from people who know the work), checked **at that moment**; Humble people lose it more easily. A title is **not** lost just because old praise **fades** from memory, so **no night check** is needed |
-| **"Confidence about his work"** | No bonus to the work itself. Effects follow **the step**, not the title's name (owner accepted, 2026-12-31): **any title** gives some confidence, **the job's top title** the most. Proposal for its effects: he **tells** others he is a master (a claim, believed or not, §4.3); he asks **higher prices** (A18 §4.2 seller's factor); a **failure** in that work hurts him **more** (Ashamed one level higher) |
+| **"Confidence about his work"** (owner accepted, 2026-12-31) | No bonus to the work itself. Effects follow **the step**, not the title's name (owner accepted, 2026-12-31): **any title** gives some confidence, **the job's top title** the most. Its effects: he **tells** others he is a master (a claim, believed or not, §4.3); he asks **higher prices** (A18 §4.2 seller's factor); a **failure** in that work hurts him **more** (Ashamed one level higher) |
 | **When it is checked** (owner, 2026-12-31) | **At the moment** of: praise or criticism of his work (heard himself, or **second-hand**: *"Hedda says your bread is the best"*, counting **half**); or finishing an **excellent piece**. **No night check.** At most **one title gained per conversation or scene** (ten praises at a festival add up, but the title comes once) |
 | **Cost** (owner accepted, 2026-12-31) | Each character keeps a small **counter per work**: weighted praise points (after the receiver's traits and love bias) and the number of excellent pieces. Each event adds to it, then **one comparison** with the next title's proofs (only the **next** title is checked). About 50–300 events a day in Chapter 1, spread over the day; cheaper than a nightly check of everyone; no AI |
 
@@ -508,15 +508,14 @@ A character **cannot do a work he does not know.** He knows a work by:
     [A21](A21-default-knowledge-and-known-events.md). **2026-12-18:** **when** a hard moment is rolled is decided in
     [A21 §9.3](A21-default-knowledge-and-known-events.md): one roll per person **after each fight** (the worst thing
     he lived or saw), each night in a siege, each week in a plague (owner). Still open here: the four steps.
-15. **Self-recognition details** (§4.4a): **Partly decided 2026-12-31:** the number of titles **depends on the job**;
-    posts are kept apart: stored in memory **and** as an **identification document** (owner). **No fixed maximum** of
-    titles; **common knowledge** holds at most **3**, further titles are **specific knowledge** (owner). **Also decided:** effects
-    follow the step (any title some confidence, the top title the most); he can **give himself** and **recognize**
-    only **titles he knows** (owner). The **proofs** moved to the knowledge system,
-    [A21 §10](A21-default-knowledge-and-known-events.md) (owner, 2026-12-31). **Also decided:** praise is counted by the **receiver's traits** (Observant, Oblivious, Trusting, Paranoid, Cynical);
-    **love bias** makes people praise those they love more (owner). Still open here: the traits that **cut** love
-    bias (Fair, Observant, Honest, Cynical, an expert; never below ×0.25); Proud one proof fewer, Humble one more; it can be lost;
-    "confidence" means he claims it, asks higher prices, and failures hurt more?
+15. ~~**Self-recognition details** (§4.4a)~~: **Decided 2026-12-31:** titles **depend on the job**, no fixed maximum,
+    at most **3** in common knowledge; posts are memories **and** identification documents; only **known** titles;
+    effects follow the step; praise counted by the **receiver's traits**; **love bias** (lover +20, friend +10,
+    disliked −10), cut by Fair, Observant, an expert (×0.5), Honest, Cynical (×0.75), never below ×0.25, raised by
+    Trusting, Kind (×1.25); other reasons to praise or criticize; praise as **memories with a reason**; checked **at
+    the moment** of praise, criticism or a great piece; Proud one proof fewer, Humble one more; confidence: he
+    claims the title, asks higher prices, failures hurt more (owner). The **proofs** are in
+    [A21 §10](A21-default-knowledge-and-known-events.md).
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**
@@ -653,6 +652,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   counting half) or finishing an excellent piece, **not every night**; at most one title per conversation or scene;
   a title is lost only through new failures or criticism, not when old praise fades; a counter per work keeps it
   cheap (owner accepted all). Written into §4.4a.
+- **2026-12-31:** the last parts of Q15 accepted: the traits that cut love bias; Proud and Humble; what confidence
+  does (owner). **Q15 is now decided** (the proofs are in A21 §10).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

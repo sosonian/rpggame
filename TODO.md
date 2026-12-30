@@ -425,9 +425,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-31) part of Q15: self-recognition is checked **at the moment** of praise, criticism
     (second-hand counts half) or a great piece, **no night check**; one title per scene at most; lost only through
     new failures or criticism; a counter per work (owner, A20 §4.4a)
-  - [ ] Q15 the rest (the proofs moved to A21 §10): traits that cut love bias (Fair, Observant ×0.5; Honest,
-    Cynical ×0.75; an expert ×0.5; never below ×0.25; Trusting, Kind ×1.25); Proud one fewer, Humble one more; confidence = claims it, higher
-    prices, failures hurt more?
+  - [x] **Solved** (2026-12-31) Q15 the rest: traits that cut love bias (Fair, Observant, expert ×0.5; Honest,
+    Cynical ×0.75; floor ×0.25; Trusting, Kind ×1.25); Proud one proof fewer, Humble one more; confidence = claims
+    it, higher prices, failures hurt more (owner). **Q15 decided** (proofs in A21 §10)
 
 
 ### 8. Default knowledge and known events (owner, 2026-12-17)
