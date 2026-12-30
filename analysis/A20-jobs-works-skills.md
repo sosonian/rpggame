@@ -495,6 +495,14 @@ A character **cannot do a work he does not know.** He knows a work by:
    a check of his memories (praise, great work) against the **master definition** in the knowledge system; no
    bonus but confidence; **Proud** passes more easily (owner, §4.4a). The details of §4.4a were decided in Q15 (2026-12-31).
 10. **Bargaining and Appraising** (used in A18): are they **works** (with experience) or **skills**?
+    Options (2026-12-31): **A** two works, *Bargaining* and *Appraising*; **B** one work **Trading** (buy, sell,
+    haggle, judge worth) (proposal): haggling strength = Trading level + traits; a price guess uses the **higher** of
+    Trading and the level of the work that makes the item (a smith judges swords); skills such as *Silver Tongue*
+    (haggling only) and *Eye for Quality* (appraising only); **C** perks only, with no experience number.
+    Weak points of B: haggling and appraising grow together; everyone shops, so everyone could gain Trading
+    experience. Fixes (proposal): Trading counts fully only for goods he has **price notes** for (half or none for
+    others); daily shopping gives little or no experience, only selling for a living and haggling give the normal
+    rate. Not decided yet.
 11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
     did, plus a few skill chances?

@@ -401,7 +401,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-31) Q9 the rest: no game title; **self-recognition**: memories of praise and great work
     checked against the **master definition** (knowledge system) give a **job-name trait** (*Master smith*), no
     bonus but confidence; **Proud** passes more easily (owner, A20 §4.4a)
-  - [ ] Q10 Bargaining and Appraising (A18): works or skills?
+  - [ ] Q10 Bargaining and Appraising (A18): works or skills? Options discussed 2026-12-31: A two works, **B one
+    work "Trading"** (proposal), C only perks. Next: decide B with its two fixes (Trading counts fully only for goods
+    he has price notes for; daily shopping gives little or no experience), or another option
   - [ ] Q11 which actions become works: `patrol`, `guard`, `hunt`, `work`, …?
   - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
   - [ ] Q13 the trait **Chosen One**: what else does it do? Only the player?
