@@ -346,6 +346,8 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
 | **Who counts: the receiver's traits** (owner accepted, 2026-12-31) | Not everyone judges praise clearly. With **no** related trait, every praise counts **×1**. **Observant**: an expert's praise ×2, a friend's or lover's ×0.5 (he sees that they may only be kind). **Oblivious**: ×1 for all (he can't tell the difference). **Trusting**: a friend's or lover's ×1.5. **Paranoid** or **Cynical**: a friend's or lover's ×0.3 (*"they only say that to please me"*). **Proud**: needs one proof fewer. Several traits **multiply** |
 | **Love bias: the giver's side** (owner accepted, 2026-12-31) | People who love or like someone **judge his work better** than it is, so they **praise more**, sometimes undeserved: their opinion of his work gets a bonus: **lover or close family +20**, **friend +10**, **someone they dislike −10**. An **Honest** person still praises only what he believes, but the bias changes what he believes |
 | **Traits that cut love bias** (owner, 2026-12-31: some traits must **reduce** it, never remove it) | Proposal: **Fair** ×0.5 (he tries to judge the work, not the man); **Observant** ×0.5 (he sees the real quality); **Honest** ×0.75 (he wants to speak true); **Cynical** ×0.75; a judge who **knows the work well** (high work level in it) ×0.5. They **multiply**, but the bias never goes below **×0.25** of its size, so love always colours a little. (Traits that **raise** it, proposal: **Trusting** and **Kind** ×1.25) |
+| **Other reasons to praise or run down work** (owner accepted, 2026-12-31) | Besides love bias, existing rules make people praise or criticize, **truly or falsely**: **opinion** of the person (A09; ACTIONS.md §2.4); **Deceitful / Schemer** false praise to hide plans, **Honest** true words, **Cautious / Craven** mild words (A08 §4.5.1); **flattery** before a request (A08 §4.6); **courting** (A14); **Jealous** runs down a rival's work (TRAITS.md §2.2); **Angry / Vengeful** harsh words; **haggling**: the buyer runs the goods down, the seller praises his own (A18 §7.3); **Kind** praises to comfort |
+| **Praise and criticism are memories with a reason** (owner accepted, 2026-12-31) | Each is stored with **who said it and why it seemed to be said** (MEMORIES.md decision 3). The **receiver** judges the reason by his traits, as above: an **Observant** man sees flattery and haggling for what they are and counts them **less**; an **Oblivious** one counts them at face value. **Criticism from a rival or a haggler** counts against his title **only if he believes it** |
 | **Proud and Humble** | Proud: needs **one proof fewer**. Humble: needs **one more** |
 | **It is a perception** | It is what **he believes** about himself. It can be **wrong**: a Proud man with kind friends may call himself a master while his work is middling. His real work level does not change |
 | **Losing it** | Proposal: if he later remembers many **failures** or **criticism** from people who know the work, a night check may take it away (Humble or Insecure people more easily) |
@@ -641,6 +643,10 @@ A character **cannot do a work he does not know.** He knows a work by:
   they multiply. **Love bias**: people judge the work of those they love better (lover or family +20, friend +10,
   disliked −10), so they praise more. **Some traits must reduce love bias, never remove it** (owner). Written into
   §4.4a.
+- **2026-12-31:** **other reasons to praise or run down work** (part of Q15): opinion, Deceitful / Schemer, Honest,
+  Cautious / Craven, flattery, courting, Jealous, Angry / Vengeful, haggling, Kind; praise and criticism are
+  **memories with a reason**, judged by the receiver's traits; a rival's or haggler's criticism counts only if he
+  believes it (owner accepted the proposals). Written into §4.4a.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

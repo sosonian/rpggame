@@ -419,6 +419,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-31) part of Q15: praise counted by the **receiver's traits** (Observant expert ×2 /
     friend ×0.5; Oblivious ×1; Trusting friend ×1.5; Paranoid, Cynical friend ×0.3); **love bias**: people praise
     those they love more (lover +20, friend +10, disliked −10); some traits must **reduce** it, never remove it (owner)
+  - [x] **Solved** (2026-12-31) part of Q15: other reasons to praise or run down work (opinion, false praise,
+    flattery, courting, Jealous, haggling, Kind…); praise and criticism are **memories with a reason**, judged by
+    the receiver's traits; a rival's criticism counts only if believed (owner, A20 §4.4a)
   - [ ] Q15 the rest (the proofs moved to A21 §10): traits that cut love bias (Fair, Observant ×0.5; Honest,
     Cynical ×0.75; an expert ×0.5; never below ×0.25; Trusting, Kind ×1.25); Proud one fewer, Humble one more; can be lost; confidence = claims it,
     higher prices, failures hurt more?
