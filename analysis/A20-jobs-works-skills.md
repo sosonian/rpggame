@@ -343,7 +343,9 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
 | **Common and special knowledge of titles** (owner, 2026-12-31) | In **common knowledge** (what everyone knows, A21 two layers) a job has **at most 3** titles. **Further titles** are **specific knowledge**: only people with a related background know them (a sword master knows the higher ranks of swordsmanship). **Owner accepted (2026-12-31):** a character can **give himself** only a title he **knows**, and others can **recognize** only titles they know |
 | **Titles are not posts** (owner, 2026-12-31) | A **post** given by an authority is stored in **memory** **and** as a **real item**: an **identification document** (a letter of office, a guild certificate). So a character **knows the difference** between what he believes he is and what he was given. *Almond may think he is good enough to be a professor, but the authority did not make him one: his document says only assistant teacher.* (A forged document is possible: `forge`, ACTIONS.md.) |
 | **What the definition asks** | A few **proofs** from memory. **Moved to the knowledge system** (owner, 2026-12-31): see [A21 §10](A21-default-knowledge-and-known-events.md) (question 16 there) |
-| **Who counts** | Praise from someone who **knows the work** counts more (×2), like the watcher rule in §4.4; praise from a friend or lover counts less (×0.5: they may only be kind) |
+| **Who counts: the receiver's traits** (owner accepted, 2026-12-31) | Not everyone judges praise clearly. With **no** related trait, every praise counts **×1**. **Observant**: an expert's praise ×2, a friend's or lover's ×0.5 (he sees that they may only be kind). **Oblivious**: ×1 for all (he can't tell the difference). **Trusting**: a friend's or lover's ×1.5. **Paranoid** or **Cynical**: a friend's or lover's ×0.3 (*"they only say that to please me"*). **Proud**: needs one proof fewer. Several traits **multiply** |
+| **Love bias: the giver's side** (owner accepted, 2026-12-31) | People who love or like someone **judge his work better** than it is, so they **praise more**, sometimes undeserved: their opinion of his work gets a bonus: **lover or close family +20**, **friend +10**, **someone they dislike −10**. An **Honest** person still praises only what he believes, but the bias changes what he believes |
+| **Traits that cut love bias** (owner, 2026-12-31: some traits must **reduce** it, never remove it) | Proposal: **Fair** ×0.5 (he tries to judge the work, not the man); **Observant** ×0.5 (he sees the real quality); **Honest** ×0.75 (he wants to speak true); **Cynical** ×0.75; a judge who **knows the work well** (high work level in it) ×0.5. They **multiply**, but the bias never goes below **×0.25** of its size, so love always colours a little. (Traits that **raise** it, proposal: **Trusting** and **Kind** ×1.25) |
 | **Proud and Humble** | Proud: needs **one proof fewer**. Humble: needs **one more** |
 | **It is a perception** | It is what **he believes** about himself. It can be **wrong**: a Proud man with kind friends may call himself a master while his work is middling. His real work level does not change |
 | **Losing it** | Proposal: if he later remembers many **failures** or **criticism** from people who know the work, a night check may take it away (Humble or Insecure people more easily) |
@@ -507,7 +509,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     titles; **common knowledge** holds at most **3**, further titles are **specific knowledge** (owner). **Also decided:** effects
     follow the step (any title some confidence, the top title the most); he can **give himself** and **recognize**
     only **titles he knows** (owner). The **proofs** moved to the knowledge system,
-    [A21 §10](A21-default-knowledge-and-known-events.md) (owner, 2026-12-31). Still open here: expert praise ×2, friends ×0.5; Proud one proof fewer, Humble one more; it can be lost;
+    [A21 §10](A21-default-knowledge-and-known-events.md) (owner, 2026-12-31). **Also decided:** praise is counted by the **receiver's traits** (Observant, Oblivious, Trusting, Paranoid, Cynical);
+    **love bias** makes people praise those they love more (owner). Still open here: the traits that **cut** love
+    bias (Fair, Observant, Honest, Cynical, an expert; never below ×0.25); Proud one proof fewer, Humble one more; it can be lost;
     "confidence" means he claims it, asks higher prices, and failures hurt more?
 
 ## 7. The owner's decision
@@ -632,6 +636,11 @@ A character **cannot do a work he does not know.** He knows a work by:
   titles he knows (owner accepted the proposal). Written into §4.4a.
 - **2026-12-31:** **the proofs for titles** move to the **knowledge system**: [A21 §10](A21-default-knowledge-and-known-events.md),
   question 16 there (owner).
+- **2026-12-31:** **whose praise counts** (part of Q15): by the **receiver's traits**: no trait ×1; Observant: expert
+  ×2, friend or lover ×0.5; Oblivious ×1; Trusting: friend or lover ×1.5; Paranoid or Cynical: friend or lover ×0.3;
+  they multiply. **Love bias**: people judge the work of those they love better (lover or family +20, friend +10,
+  disliked −10), so they praise more. **Some traits must reduce love bias, never remove it** (owner). Written into
+  §4.4a.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

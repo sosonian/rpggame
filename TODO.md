@@ -416,7 +416,11 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-31) part of Q15: effects follow the step: any title some confidence, the top title the
     most (owner)
   - [x] **Solved** (2026-12-31) part of Q15: he can give himself and recognize **only titles he knows** (owner)
-  - [ ] Q15 the rest (the proofs moved to A21 §10): expert praise ×2, friends ×0.5; Proud one fewer, Humble one more; can be lost; confidence = claims it,
+  - [x] **Solved** (2026-12-31) part of Q15: praise counted by the **receiver's traits** (Observant expert ×2 /
+    friend ×0.5; Oblivious ×1; Trusting friend ×1.5; Paranoid, Cynical friend ×0.3); **love bias**: people praise
+    those they love more (lover +20, friend +10, disliked −10); some traits must **reduce** it, never remove it (owner)
+  - [ ] Q15 the rest (the proofs moved to A21 §10): traits that cut love bias (Fair, Observant ×0.5; Honest,
+    Cynical ×0.75; an expert ×0.5; never below ×0.25; Trusting, Kind ×1.25); Proud one fewer, Humble one more; can be lost; confidence = claims it,
     higher prices, failures hurt more?
 
 
