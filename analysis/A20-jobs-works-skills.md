@@ -493,7 +493,7 @@ A character **cannot do a work he does not know.** He knows a work by:
    experience and skills (mostly perks); Mystic becomes a personality trait (proposal). Instead of a title shown by
    the game (a+), the character gains a **job-name trait** (*Good smith*, *Master smith*) by **self-recognition**:
    a check of his memories (praise, great work) against the **master definition** in the knowledge system; no
-   bonus but confidence; **Proud** passes more easily (owner, §4.4a). The details of §4.4a are a proposal (Q15).
+   bonus but confidence; **Proud** passes more easily (owner, §4.4a). The details of §4.4a were decided in Q15 (2026-12-31).
 10. **Bargaining and Appraising** (used in A18): are they **works** (with experience) or **skills**?
 11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
