@@ -1,6 +1,6 @@
 # To-do: questions not decided yet
 
-The owner's list of open questions from the analysis reports. Updated: **2026-12-18**.
+The owner's list of open questions from the analysis reports. Updated: **2026-12-31**.
 
 - `[ ]` = still open. `[x] **Solved**` = decided (with the date and the answer).
 - When a question is decided, it is marked here **and** recorded in its report.
@@ -393,8 +393,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-17) part of Q8: a hard moment survived **without breaking** gives a **related trait**,
     with a high chance to pass the next related hard moment; it **also gives related work experience** (a survivor
     must learn something) (owner, A20 §4.2)
-  - [ ] Q8 the rest: how much work experience (small 1 week, medium 1 month, large 3 months of work); one trait per kind; steps (Blooded → Battle-hardened → Veteran); Battle-scarred if he breaks;
-    starting traits from background?
+  - [x] **Solved** (2026-12-31) Q8 the rest: jump by size (~1 week / 1 month / 3 months of work); one trait per
+    kind; Blooded → Battle-hardened → Veteran (×0.8 / 0.6 / 0.4); Battle-scarred if he breaks; starting traits from
+    background (owner)
   - [ ] Q9 lifestyle traits: replace with perk skills, or keep?
   - [ ] Q10 Bargaining and Appraising (A18): works or skills?
   - [ ] Q11 which actions become works: `patrol`, `guard`, `hunt`, `work`, …?

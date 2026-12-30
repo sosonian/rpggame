@@ -178,14 +178,14 @@ owner will find them, and set each work's rate, **as the works are designed**.
   - **He also gains related work experience** (owner, 2026-12-17): *"if someone survives a battle, he must learn
     something from it."* The experience goes to the **work he was doing** (the farm boy: *Defend the wall*).
     So the **trait** makes him **steadier**, and the **work experience** makes him a little **better** at the work.
-  - **How much (proposal):** much more than the time alone gives (a few hours = about 100 points). A hard moment
+  - **How much (owner accepted, 2026-12-31):** much more than the time alone gives (a few hours = about 100 points). A hard moment
     gives a **jump**, like a story event, by its size (A09 §4.11.1): **small** about 1 week of steady work (about
     350 points), **medium** about 1 month (about 1,500), **large** about 3 months (about 4,500). For a farm boy at
     level 0, one large battle is a big step towards his first levels; for a veteran near level 60 it is small,
     because each next level needs more points.
   - **The owner's example:** a farm boy is sent to defend the wall. He survives the battle and sees his friend
     killed, but does not break. He gains a trait that lets him hold more easily in the next battle.
-  - **Details (proposal):**
+  - **Details (owner accepted, 2026-12-31):**
     - **One trait per kind of hard moment**, from A09's kinds: battle and death → **Blooded**; a patient dies →
       **Steady-handed** (healers); sins heard and deaths seen → **Unshaken** (priests); a cheat or a big loss →
       **Hard-nosed** (traders). The names are only examples.
@@ -441,13 +441,12 @@ A character **cannot do a work he does not know.** He knows a work by:
    with power** accepts it; he must **persuade** people. A new **job name** only **spreads person by person**
    (option D) and never becomes "common" by a rule, not even at the next chapter: the people who know it carry it
    on (owner).
-8. **Hard moments** (§4.2): they give experience of the work he was doing at that moment?
-   **Partly decided 2026-12-17:** a hard moment he **survives without breaking** gives a **related trait**, which
-   gives a **high chance to pass the next related hard moment**; it **also** gives **related work experience**: a
-   survivor must learn something from the battle (owner). Still open: how much (a jump: small 1 week, medium 1
-   month, large 3 months of steady work); one trait per kind, growing in
-   steps (Blooded → Battle-hardened → Veteran); a bad trait (Battle-scarred) if he breaks; starting traits from
-   background (proposal).
+8. ~~**Hard moments** (§4.2)~~: **Decided 2026-12-17/31:** a hard moment he **survives without breaking** gives a
+   **related trait** (a high chance to pass the next one) **and** a jump of **related work experience** (small ~1
+   week, medium ~1 month, large ~3 months of steady work); one trait per kind (**Blooded**, Steady-handed, Unshaken,
+   Hard-nosed; names are examples), growing in steps (**Blooded → Battle-hardened → Veteran**, ×0.8 / ×0.6 / ×0.4,
+   each step a chance); if he **breaks**, maybe a bad trait (**Battle-scarred**); starting characters get them from
+   their **background** (owner).
 9. **Lifestyle traits** (Blacksmith, Hunter…, TRAITS.md): replace them with perk skills, or keep them as traits?
 10. **Bargaining and Appraising** (used in A18): are they **works** (with experience) or **skills**?
 11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
@@ -564,6 +563,10 @@ A character **cannot do a work he does not know.** He knows a work by:
   moment** (the farm boy who survives a battle and sees his friend killed) (owner). Written into §4.2.
 - **2026-12-17:** a hard moment **also gives related work experience**: *"if someone survives a battle, he must learn
   something from it"* (owner). It goes to the work he was doing. The amount is a proposal. Written into §4.2.
+- **2026-12-31:** **the details of hard moments** (the rest of Q8): the work-experience jump by size (~1 week, ~1
+  month, ~3 months of work); one trait per kind; steps Blooded → Battle-hardened → Veteran (×0.8 / ×0.6 / ×0.4, each
+  step a chance); Battle-scarred if he breaks; starting traits from background (owner accepted all). **Q8 is now
+  decided.** Written into §4.2.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
