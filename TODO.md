@@ -411,7 +411,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     **When** it is rolled is decided in A21 Q11 (one roll per person after each fight) (owner, 2026-12-18)
   - [x] **Solved** (2026-12-31) part of Q15: titles **depend on the job**; posts kept in memory **and** as an
     **identification document**, so he knows title from post (owner, A20 §4.4a)
-  - [ ] Q15 the rest: 0–3 titles per job; effects by step (any / top title); proofs (5 people, or 2 who know the work, plus 1 great
+  - [x] **Solved** (2026-12-31) part of Q15: **no fixed maximum**; common knowledge holds **at most 3** titles per
+    job, further titles are specific knowledge (owner, A20 §4.4a)
+  - [ ] Q15 the rest: he can give himself and recognize only titles he knows; effects by step (any / top title); proofs (5 people, or 2 who know the work, plus 1 great
     piece); expert praise ×2, friends ×0.5; Proud one fewer, Humble one more; can be lost; confidence = claims it,
     higher prices, failures hurt more?
 
