@@ -339,13 +339,14 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
 
 | Part | Rule (proposal) |
 |---|---|
-| **Levels** | Two titles per job: **Good** (e.g. *Good smith*) and **Master** (*Master smith*). Each job's definition lists what each needs |
+| **Levels** | **Depends on the job** (owner, 2026-12-31): each job's definition lists **its own** titles and what each needs. Proposal: **0 to 3** per job (a farmer only *Good farmer*; a smith *Good smith* and *Master smith*; a swordsman *Good fighter*, *Fine swordsman*, *Blademaster*; a messenger none) |
+| **Titles are not posts** (owner, 2026-12-31) | A **post** given by an authority is stored in **memory** **and** as a **real item**: an **identification document** (a letter of office, a guild certificate). So a character **knows the difference** between what he believes he is and what he was given. *Almond may think he is good enough to be a professor, but the authority did not make him one: his document says only assistant teacher.* (A forged document is possible: `forge`, ACTIONS.md.) |
 | **What the definition asks** | A few **proofs** from memory, for example for *Master smith*: praised by **at least 5 people**, or by **2 people who know the work** (other smiths, soldiers); and **at least 1 great piece** he made himself (quality "excellent", ITEMS.md §4.2) |
 | **Who counts** | Praise from someone who **knows the work** counts more (×2), like the watcher rule in §4.4; praise from a friend or lover counts less (×0.5: they may only be kind) |
 | **Proud and Humble** | Proud: needs **one proof fewer**. Humble: needs **one more** |
 | **It is a perception** | It is what **he believes** about himself. It can be **wrong**: a Proud man with kind friends may call himself a master while his work is middling. His real work level does not change |
 | **Losing it** | Proposal: if he later remembers many **failures** or **criticism** from people who know the work, a night check may take it away (Humble or Insecure people more easily) |
-| **"Confidence about his work"** | No bonus to the work itself. Proposal for its effects: he **tells** others he is a master (a claim, believed or not, §4.3); he asks **higher prices** (A18 §4.2 seller's factor); a **failure** in that work hurts him **more** (Ashamed one level higher) |
+| **"Confidence about his work"** | No bonus to the work itself. Effects follow **the step**, not the title's name (proposal): **any title** gives some confidence, **the job's top title** the most. Proposal for its effects: he **tells** others he is a master (a claim, believed or not, §4.3); he asks **higher prices** (A18 §4.2 seller's factor); a **failure** in that work hurts him **more** (Ashamed one level higher) |
 | **Cost** | Checked only for works he did recently, at night, or right after a special moment (a great piece, public praise). A few comparisons; no AI |
 
 This is the owner's answer to option (a+): instead of a title shown by the game, the **character gives it to
@@ -500,7 +501,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     [A21](A21-default-knowledge-and-known-events.md). **2026-12-18:** **when** a hard moment is rolled is decided in
     [A21 §9.3](A21-default-knowledge-and-known-events.md): one roll per person **after each fight** (the worst thing
     he lived or saw), each night in a siege, each week in a plague (owner). Still open here: the four steps.
-15. **Self-recognition details** (§4.4a): two titles (Good, Master); the proofs (5 people, or 2 who know the work,
+15. **Self-recognition details** (§4.4a): **Partly decided 2026-12-31:** the number of titles **depends on the job**;
+    posts are kept apart: stored in memory **and** as an **identification document** (owner). Still open: 0–3 titles
+    per job; effects by step (any title / top title); the proofs (5 people, or 2 who know the work,
     plus 1 great piece); expert praise ×2, friends ×0.5; Proud one proof fewer, Humble one more; it can be lost;
     "confidence" means he claims it, asks higher prices, and failures hurt more?
 
@@ -614,6 +617,10 @@ A character **cannot do a work he does not know.** He knows a work by:
   system**; every night or at a special moment the rules check his memories (praise, great work) against it; if he
   passes he gains a **job-name trait** (*Good smith*, *Master smith*) with no bonus but **confidence**; **Proud**
   passes more easily, the opposite less (owner). Written into §4.4a.
+- **2026-12-31:** **titles depend on the job** (part of Q15), not two for every job; **posts** given by an authority
+  are kept in memory **and** as a real **identification document**, so a character knows the difference between a
+  title he gives himself and a post he was given (Almond: thinks he could be a professor, but his document says
+  assistant teacher) (owner). Written into §4.4a.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

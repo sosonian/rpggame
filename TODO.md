@@ -409,7 +409,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     roll decides "broken"; one hard moment per person per battle? (proposal, A20 §4.2). The tagging base is
     accepted; known event types moved to [A21](analysis/A21-default-knowledge-and-known-events.md) (owner, 2026-12-17)
     **When** it is rolled is decided in A21 Q11 (one roll per person after each fight) (owner, 2026-12-18)
-  - [ ] Q15 self-recognition details: Good and Master titles; proofs (5 people, or 2 who know the work, plus 1 great
+  - [x] **Solved** (2026-12-31) part of Q15: titles **depend on the job**; posts kept in memory **and** as an
+    **identification document**, so he knows title from post (owner, A20 §4.4a)
+  - [ ] Q15 the rest: 0–3 titles per job; effects by step (any / top title); proofs (5 people, or 2 who know the work, plus 1 great
     piece); expert praise ×2, friends ×0.5; Proud one fewer, Humble one more; can be lost; confidence = claims it,
     higher prices, failures hurt more?
 
