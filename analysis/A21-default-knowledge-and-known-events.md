@@ -1,7 +1,8 @@
 # A21 — Default knowledge and known events
 
-> **Status:** **Final** (decided by the owner: §1–§8 on 2026-12-17, §9 on 2026-12-18). Where §9 changed an earlier
-> decision (event names, base Stress floors), §9 wins and the text below is marked.
+> **Status:** **Final** for §1–§9 (decided by the owner: §1–§8 on 2026-12-17, §9 on 2026-12-18). Where §9 changed an
+> earlier decision (event names, base Stress floors), §9 wins and the text below is marked. **§10 opened as a Draft**
+> (2026-12-31): job definitions and the proofs for titles.
 > **Date:** 2026-12-17
 > **Asked by the owner** (while discussing A20 Q14, how a hard moment is detected): "Some events are default
 > knowledge for all people, like 'defend battle', 'invasion battle', 'trial of heresy', 'plague', 'crop failure',
@@ -494,3 +495,39 @@ people goes down**; how much depends on the **result**. A **Pyrrhic victory** (w
   victory** still **adds** Stress (owner). Written into §9.4a.
 - **2026-12-18:** **all the §9.4a proposals accepted** (Q15): the amounts, defeats, who feels it, the floors, how
   the result is decided, both sides (owner). **All §9 questions are now decided.**
+
+## 10. Job definitions: what each title needs (opened 2026-12-31, Draft)
+> **Asked by the owner** (while discussing [A20](A20-jobs-works-skills.md) Q15, self-recognition): *"Proofs for a
+> master … would be discussed at the knowledge system, please put this question into the knowledge system."*
+
+### 10.1 What is already decided (A20 §4.4a, owner 2026-12-31)
+- Each job's **definition** (default knowledge, §4.1) lists its **titles** in order (*Good smith*, *Master smith*…)
+  and **what each needs**. This gives the player a clear goal.
+- **No fixed maximum** of titles; in **common knowledge** a job has **at most 3**; further titles are **specific
+  knowledge** (a related background).
+- A character can **give himself**, or **recognize in others**, only titles he **knows**.
+- **Self-recognition:** every night or at a special moment, the rules check his **memories** (what others said
+  about his work, what he has made or done) against the definition; if he passes, he gains the **job-name trait**
+  (confidence, no other bonus).
+
+### 10.2 The proofs (proposal)
+A title's definition lists **proofs**: kinds of memory he must have. Example for *Master smith*:
+
+| Proof | Example | Notes (proposal) |
+|---|---|---|
+| **Praise from many** | Praised by **at least 5 people** for his work | Memories of being told, "sure" |
+| **or praise from those who know** | Praised by **2 people who know the work** (other smiths, soldiers who use swords) | Experts count more (A20 §4.4: the watcher rule) |
+| **plus a great piece** | **At least 1 excellent piece** he made himself (quality "excellent", ITEMS.md §4.2) | A memory of what he did |
+
+- **Lower titles** ask less (*Good smith*: praised by 3 people, or 1 expert; one good piece).
+- **Other jobs use other kinds of proof:** a swordsman: fights won, a duel won against a known fighter; a farmer:
+  good harvests; a healer: patients saved.
+- The proofs are written **per title**, as data, so new jobs can have their own.
+
+### 10.3 Questions for the owner (§10)
+16. **The proofs** (§10.2): for a master, praised by 5 people, or by 2 people who know the work, **plus** one
+    excellent piece he made himself? Lower titles ask less? Other jobs use other kinds of proof (fights won,
+    harvests, patients saved)?
+
+### 10.4 The owner's decisions (§10)
+*(None yet.)*

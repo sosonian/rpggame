@@ -416,8 +416,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-31) part of Q15: effects follow the step: any title some confidence, the top title the
     most (owner)
   - [x] **Solved** (2026-12-31) part of Q15: he can give himself and recognize **only titles he knows** (owner)
-  - [ ] Q15 the rest: proofs (5 people, or 2 who know the work, plus 1 great
-    piece); expert praise ×2, friends ×0.5; Proud one fewer, Humble one more; can be lost; confidence = claims it,
+  - [ ] Q15 the rest (the proofs moved to A21 §10): expert praise ×2, friends ×0.5; Proud one fewer, Humble one more; can be lost; confidence = claims it,
     higher prices, failures hurt more?
 
 
@@ -467,6 +466,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     +10, defeat +20, rout or walls fall +30; who feels it; floors; how the result is decided) (owner)
   - [x] **Solved** (2026-12-18): A21 §9 marked **Final**; EVENTS.md (decisions 44–48, §1.8), PLAN.md §6.11 and
     WARFARE.md (decision 9, §4.1, §4.7) updated (owner)
+- [ ] Answer A21 §10's question (job definitions, opened 2026-12-31 as a Draft):
+  - [ ] Q16 the proofs for a title: for a master, praised by 5 people, or by 2 who know the work, plus one excellent
+    piece; lower titles ask less; other jobs use other proofs (fights won, harvests, patients saved)?
   - [x] **Solved** (2026-12-18) Q13: base Stress **adds up**; floors **enemy invasion 10, siege 15, defence 20**;
     each event's rise stops at its own ceiling (60); the total is limited only by 100 (owner)
 

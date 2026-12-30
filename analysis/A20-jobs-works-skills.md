@@ -342,7 +342,7 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
 | **Levels** | **Depends on the job** (owner, 2026-12-31): each job's definition lists **its own** titles, in order, and what each needs. **No fixed maximum** (owner). Each title must have **clearly different proofs** from the one below it (proposal). Examples: a farmer only *Good farmer*; a smith *Good smith* and *Master smith*; a swordsman *Good fighter*, *Fine swordsman*, *Blademaster*; a messenger none |
 | **Common and special knowledge of titles** (owner, 2026-12-31) | In **common knowledge** (what everyone knows, A21 two layers) a job has **at most 3** titles. **Further titles** are **specific knowledge**: only people with a related background know them (a sword master knows the higher ranks of swordsmanship). **Owner accepted (2026-12-31):** a character can **give himself** only a title he **knows**, and others can **recognize** only titles they know |
 | **Titles are not posts** (owner, 2026-12-31) | A **post** given by an authority is stored in **memory** **and** as a **real item**: an **identification document** (a letter of office, a guild certificate). So a character **knows the difference** between what he believes he is and what he was given. *Almond may think he is good enough to be a professor, but the authority did not make him one: his document says only assistant teacher.* (A forged document is possible: `forge`, ACTIONS.md.) |
-| **What the definition asks** | A few **proofs** from memory, for example for *Master smith*: praised by **at least 5 people**, or by **2 people who know the work** (other smiths, soldiers); and **at least 1 great piece** he made himself (quality "excellent", ITEMS.md §4.2) |
+| **What the definition asks** | A few **proofs** from memory. **Moved to the knowledge system** (owner, 2026-12-31): see [A21 §10](A21-default-knowledge-and-known-events.md) (question 16 there) |
 | **Who counts** | Praise from someone who **knows the work** counts more (×2), like the watcher rule in §4.4; praise from a friend or lover counts less (×0.5: they may only be kind) |
 | **Proud and Humble** | Proud: needs **one proof fewer**. Humble: needs **one more** |
 | **It is a perception** | It is what **he believes** about himself. It can be **wrong**: a Proud man with kind friends may call himself a master while his work is middling. His real work level does not change |
@@ -506,8 +506,8 @@ A character **cannot do a work he does not know.** He knows a work by:
     posts are kept apart: stored in memory **and** as an **identification document** (owner). **No fixed maximum** of
     titles; **common knowledge** holds at most **3**, further titles are **specific knowledge** (owner). **Also decided:** effects
     follow the step (any title some confidence, the top title the most); he can **give himself** and **recognize**
-    only **titles he knows** (owner). Still open: the proofs (5 people, or 2 who know the work,
-    plus 1 great piece); expert praise ×2, friends ×0.5; Proud one proof fewer, Humble one more; it can be lost;
+    only **titles he knows** (owner). The **proofs** moved to the knowledge system,
+    [A21 §10](A21-default-knowledge-and-known-events.md) (owner, 2026-12-31). Still open here: expert praise ×2, friends ×0.5; Proud one proof fewer, Humble one more; it can be lost;
     "confidence" means he claims it, asks higher prices, and failures hurt more?
 
 ## 7. The owner's decision
@@ -630,6 +630,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   the most (owner accepted the proposal). Written into §4.4a.
 - **2026-12-31:** **only known titles** (part of Q15): a character can give himself, or recognize in others, only
   titles he knows (owner accepted the proposal). Written into §4.4a.
+- **2026-12-31:** **the proofs for titles** move to the **knowledge system**: [A21 §10](A21-default-knowledge-and-known-events.md),
+  question 16 there (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
