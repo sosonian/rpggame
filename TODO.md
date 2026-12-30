@@ -398,7 +398,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     background (owner)
   - [x] **Solved** (2026-12-31) part of Q9: option **(a)**: lifestyle traits are **replaced** by job name, work
     experience and skills (mostly perks); Mystic becomes a personality trait (proposal) (owner)
-  - [ ] Q9 the rest: add a **title label** at a very high work level (a+: "Master smith", no bonus)?
+  - [x] **Solved** (2026-12-31) Q9 the rest: no game title; **self-recognition**: memories of praise and great work
+    checked against the **master definition** (knowledge system) give a **job-name trait** (*Master smith*), no
+    bonus but confidence; **Proud** passes more easily (owner, A20 §4.4a)
   - [ ] Q10 Bargaining and Appraising (A18): works or skills?
   - [ ] Q11 which actions become works: `patrol`, `guard`, `hunt`, `work`, …?
   - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
@@ -407,6 +409,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     roll decides "broken"; one hard moment per person per battle? (proposal, A20 §4.2). The tagging base is
     accepted; known event types moved to [A21](analysis/A21-default-knowledge-and-known-events.md) (owner, 2026-12-17)
     **When** it is rolled is decided in A21 Q11 (one roll per person after each fight) (owner, 2026-12-18)
+  - [ ] Q15 self-recognition details: Good and Master titles; proofs (5 people, or 2 who know the work, plus 1 great
+    piece); expert praise ×2, friends ×0.5; Proud one fewer, Humble one more; can be lost; confidence = claims it,
+    higher prices, failures hurt more?
 
 
 ### 8. Default knowledge and known events (owner, 2026-12-17)

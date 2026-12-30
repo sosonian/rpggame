@@ -317,6 +317,40 @@ captain should know *Patrol* well and have *Organize a patrol team*); the superi
 - **Higher experience = easier to recognize**, and more likely to be judged "good". The result is still a
   **perception** and can be wrong (owner). How high "high" is, and the exact chances, are a **(proposal)** for later.
 
+### 4.4a Self-recognition: "I am a good smith" (owner, 2026-12-31)
+**The owner's rules:**
+- **The definition of a master** (what makes a *good* or *master* smith, tailor, swordsman…) is part of the
+  **knowledge system**: each job's definition says what a good and a master worker can do (default knowledge,
+  [A21](A21-default-knowledge-and-known-events.md), [MEMORIES.md §1.1](../MEMORIES.md)). This gives the player a
+  **clear goal**.
+- **Self-recognition** for the player and for characters: **every night, or at a special moment**, the rules check
+  his **memories** of two kinds:
+  - **what others say about his work** (his reputation): *"Until today, Elsa, Ann and two other girls have told me
+    the clothes I made are very comfortable."*
+  - **what he has done**: *"Today I finally made a really sharp sword; I tested it, and it cut the spear of the
+    guard."*
+- The rules compare these memories with the **job definition he knows**. If they **pass**, he says to himself *"I
+  am quite a good smith"* (or *"a master smith"*) and gains a **job-name trait**: **Good smith**, **Master smith**…
+- **The trait gives no other bonus**, only **confidence about his work**.
+- **Proud** people pass the check **more easily**; the opposite (**Humble**, a proposal in TRAITS.md) **less
+  easily**.
+
+**How it works (proposal):**
+
+| Part | Rule (proposal) |
+|---|---|
+| **Levels** | Two titles per job: **Good** (e.g. *Good smith*) and **Master** (*Master smith*). Each job's definition lists what each needs |
+| **What the definition asks** | A few **proofs** from memory, for example for *Master smith*: praised by **at least 5 people**, or by **2 people who know the work** (other smiths, soldiers); and **at least 1 great piece** he made himself (quality "excellent", ITEMS.md §4.2) |
+| **Who counts** | Praise from someone who **knows the work** counts more (×2), like the watcher rule in §4.4; praise from a friend or lover counts less (×0.5: they may only be kind) |
+| **Proud and Humble** | Proud: needs **one proof fewer**. Humble: needs **one more** |
+| **It is a perception** | It is what **he believes** about himself. It can be **wrong**: a Proud man with kind friends may call himself a master while his work is middling. His real work level does not change |
+| **Losing it** | Proposal: if he later remembers many **failures** or **criticism** from people who know the work, a night check may take it away (Humble or Insecure people more easily) |
+| **"Confidence about his work"** | No bonus to the work itself. Proposal for its effects: he **tells** others he is a master (a claim, believed or not, §4.3); he asks **higher prices** (A18 §4.2 seller's factor); a **failure** in that work hurts him **more** (Ashamed one level higher) |
+| **Cost** | Checked only for works he did recently, at night, or right after a special moment (a great piece, public praise). A few comparisons; no AI |
+
+This is the owner's answer to option (a+): instead of a title shown by the game, the **character gives it to
+himself** from what he remembers.
+
 ### 4.5 Knowing a work (owner's point 6; how he learns it is a proposal)
 A character **cannot do a work he does not know.** He knows a work by:
 
@@ -447,12 +481,11 @@ A character **cannot do a work he does not know.** He knows a work by:
    Hard-nosed; names are examples), growing in steps (**Blooded → Battle-hardened → Veteran**, ×0.8 / ×0.6 / ×0.4,
    each step a chance); if he **breaks**, maybe a bad trait (**Battle-scarred**); starting characters get them from
    their **background** (owner).
-9. **Lifestyle traits** (Blacksmith, Hunter…, TRAITS.md): replace them with perk skills, or keep them as traits?
-   **Partly decided 2026-12-31:** option **(a)**: lifestyle traits are **replaced**: each becomes a **job name**
-   (smith, hunter), **work experience** (*Smithing*, *Hunt*) and **skills**, mostly **perks** (*Steady hand*, *Eye
-   for metal*, *Blade master*); **Mystic** is not a work, so it becomes a **personality** trait (proposal) (owner).
-   Still open: add a **title label** on top (option a+: "Master smith" shown at a very high work level, no bonus of
-   its own)?
+9. ~~**Lifestyle traits** (TRAITS.md)~~: **Decided 2026-12-31:** option **(a)**: replaced by job name, work
+   experience and skills (mostly perks); Mystic becomes a personality trait (proposal). Instead of a title shown by
+   the game (a+), the character gains a **job-name trait** (*Good smith*, *Master smith*) by **self-recognition**:
+   a check of his memories (praise, great work) against the **master definition** in the knowledge system; no
+   bonus but confidence; **Proud** passes more easily (owner, §4.4a). The details of §4.4a are a proposal (Q15).
 10. **Bargaining and Appraising** (used in A18): are they **works** (with experience) or **skills**?
 11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
@@ -467,6 +500,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     [A21](A21-default-knowledge-and-known-events.md). **2026-12-18:** **when** a hard moment is rolled is decided in
     [A21 §9.3](A21-default-knowledge-and-known-events.md): one roll per person **after each fight** (the worst thing
     he lived or saw), each night in a siege, each week in a plague (owner). Still open here: the four steps.
+15. **Self-recognition details** (§4.4a): two titles (Good, Master); the proofs (5 people, or 2 who know the work,
+    plus 1 great piece); expert praise ×2, friends ×0.5; Proud one proof fewer, Humble one more; it can be lost;
+    "confidence" means he claims it, asks higher prices, and failures hurt more?
 
 ## 7. The owner's decision
 **Decided so far (the report stays a Draft until the rest is decided):**
@@ -574,6 +610,10 @@ A character **cannot do a work he does not know.** He knows a work by:
   decided.** Written into §4.2.
 - **2026-12-31:** **lifestyle traits are replaced** (option a, part of Q9): each becomes a job name, work
   experience and skills (mostly perks) (owner). Still open: the title label (a+).
+- **2026-12-31:** **self-recognition** (the rest of Q9): the definition of a master lives in the **knowledge
+  system**; every night or at a special moment the rules check his memories (praise, great work) against it; if he
+  passes he gains a **job-name trait** (*Good smith*, *Master smith*) with no bonus but **confidence**; **Proud**
+  passes more easily, the opposite less (owner). Written into §4.4a.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
