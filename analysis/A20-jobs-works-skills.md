@@ -422,7 +422,7 @@ A character **cannot do a work he does not know.** He knows a work by:
 | A08, A12, A17 | Work intents point to a **work** (*"patrol the walls"*, *"run my stall"*) |
 | A09 §4.11.1 3c, Q9 | Experience that hardens opinions: from **hard-moment traits** (Q8), not fields; hard moments also give related work experience |
 | A13 | *"his lifestyle skill"* → a work he likes |
-| A18 | Bargaining and Appraising become works or skills (question 10); *related people* = those who know the item's works |
+| A18 | **Trading** is a common work; **Bargaining** and **Appraising** are perk skills with their own skill experience (Q10, decided); *related people* = those who know the item's works |
 | A19 | Skills open by **work experience thresholds** (done in A19 already) |
 | A10 §4.2 | The job list: **sergeant, captain, knight** (and apprentice) move to a separate **list of ranks**; the "Rank" number on jobs is removed (owner 2026-12-16: every rank is a post) |
 | A12 §3.7.1 | The chance to get **a rank or post**: from the **superior's perception** of him (his work as seen, trust), not A10's field level |
