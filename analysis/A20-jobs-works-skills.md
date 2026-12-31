@@ -495,14 +495,21 @@ A character **cannot do a work he does not know.** He knows a work by:
    a check of his memories (praise, great work) against the **master definition** in the knowledge system; no
    bonus but confidence; **Proud** passes more easily (owner, §4.4a). The details of §4.4a were decided in Q15 (2026-12-31).
 10. **Bargaining and Appraising** (used in A18): are they **works** (with experience) or **skills**?
-    Options (2026-12-31): **A** two works, *Bargaining* and *Appraising*; **B** one work **Trading** (buy, sell,
-    haggle, judge worth) (proposal): haggling strength = Trading level + traits; a price guess uses the **higher** of
-    Trading and the level of the work that makes the item (a smith judges swords); skills such as *Silver Tongue*
-    (haggling only) and *Eye for Quality* (appraising only); **C** perks only, with no experience number.
-    Weak points of B: haggling and appraising grow together; everyone shops, so everyone could gain Trading
-    experience. Fixes (proposal): Trading counts fully only for goods he has **price notes** for (half or none for
-    others); daily shopping gives little or no experience, only selling for a living and haggling give the normal
-    rate. Not decided yet.
+    **Partly decided 2026-12-31: option D** (owner): **Trading** is a **common work** that **everyone knows**
+    (A21 common layer): everyone buys and sells, so everyone gains Trading work experience; a merchant just does
+    much more. **Bargaining** and **Appraising** are **perk skills** that grow from Trading, each with its **own
+    skill experience** (A19 §4.9), so they can grow apart (a haggling fishwife who cannot judge silver). Bargaining
+    gains from haggling; Appraising from judging goods and later learning the true price, only for goods he deals
+    with often. A craftsman still judges his own goods by his own work. **Selling gains more than buying**, and a
+    **bigger deal** (more money) gains more. Both skills have an **advanced version** (owner).
+    Still open (proposal):
+    - **Unlock:** Bargaining and Appraising at Trading level **5**, so a farmer who sells at market can gain them.
+    - **Experience per deal:** the time points × **1** for selling or haggling, × **0.5** for buying; × **1** for a
+      small deal (under 1 silver), × **2** for a medium one (1–10 silver), × **3** for a large one (over 10 silver).
+    - **Advanced Bargaining: *Master Bargainer*** (needs Bargaining 60): may haggle a **second time** after a failed
+      haggle, and senses roughly how low the seller can go (his floor, A18 §7.3).
+    - **Advanced Appraising: *Connoisseur*** (needs Appraising 60): guesses within **±10%** (not ±30%), judges goods
+      **close to** his own (all metalwork, not only swords), and has a good chance to spot **fakes**.
 11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
     did, plus a few skill chances?
@@ -662,6 +669,10 @@ A character **cannot do a work he does not know.** He knows a work by:
   cheap (owner accepted all). Written into §4.4a.
 - **2026-12-31:** the last parts of Q15 accepted: the traits that cut love bias; Proud and Humble; what confidence
   does (owner). **Q15 is now decided** (the proofs are in A21 §10).
+
+- **2026-12-31:** **Q10 option D** (owner): Trading is a common work everyone knows; Bargaining and Appraising are
+  perk skills with their own skill experience; selling gains more than buying; bigger deals gain more; both skills
+  have an advanced version. Unlock level, numbers and the advanced skills are proposals (Q10).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
