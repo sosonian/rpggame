@@ -404,8 +404,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-31) Q10 part: **option D**: Trading = common work everyone knows; Bargaining and
     Appraising = perk skills with their own skill experience; selling gains more than buying; bigger deals more;
     both have an advanced version (owner)
-  - [ ] Q10 the rest (proposals): unlock at Trading 5; experience per deal (selling ×1, buying ×0.5; deal size
-    ×1/×2/×3); *Master Bargainer* and *Connoisseur* (need 60)
+  - [x] **Solved** (2026-12-31) Q10: unlock at Trading level 5; experience per deal: selling ×1, buying ×0.5;
+    deal size ×1 / ×2 / ×3 (owner)
+  - [ ] Q10 later: the details of the advanced Bargaining and Appraising (proposals saved: *Master Bargainer*,
+    *Connoisseur*, need 60)
   - [ ] Q11 which actions become works: `patrol`, `guard`, `hunt`, `work`, …?
   - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
   - [ ] Q13 the trait **Chosen One**: what else does it do? Only the player?

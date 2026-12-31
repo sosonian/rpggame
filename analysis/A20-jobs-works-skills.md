@@ -502,10 +502,12 @@ A character **cannot do a work he does not know.** He knows a work by:
     gains from haggling; Appraising from judging goods and later learning the true price, only for goods he deals
     with often. A craftsman still judges his own goods by his own work. **Selling gains more than buying**, and a
     **bigger deal** (more money) gains more. Both skills have an **advanced version** (owner).
-    Still open (proposal):
+    **Also decided 2026-12-31** (owner accepted the proposals):
     - **Unlock:** Bargaining and Appraising at Trading level **5**, so a farmer who sells at market can gain them.
     - **Experience per deal:** the time points × **1** for selling or haggling, × **0.5** for buying; × **1** for a
       small deal (under 1 silver), × **2** for a medium one (1–10 silver), × **3** for a large one (over 10 silver).
+
+    **Still open, left for later** (owner): the details of the two advanced versions. Saved proposals:
     - **Advanced Bargaining: *Master Bargainer*** (needs Bargaining 60): may haggle a **second time** after a failed
       haggle, and senses roughly how low the seller can go (his floor, A18 §7.3).
     - **Advanced Appraising: *Connoisseur*** (needs Appraising 60): guesses within **±10%** (not ±30%), judges goods
@@ -673,6 +675,8 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-31:** **Q10 option D** (owner): Trading is a common work everyone knows; Bargaining and Appraising are
   perk skills with their own skill experience; selling gains more than buying; bigger deals gain more; both skills
   have an advanced version. Unlock level, numbers and the advanced skills are proposals (Q10).
+- **2026-12-31:** Q10: unlock at Trading level 5 and the experience per deal accepted (owner). The details of the
+  **advanced versions** are **left for later**; the proposals (*Master Bargainer*, *Connoisseur*) are saved.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
