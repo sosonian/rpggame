@@ -521,16 +521,24 @@ A character **cannot do a work he does not know.** He knows a work by:
       **and** `threaten`, `blackmail`, `insult`, `provoke`.
     - **A common work, like Trading:** everyone knows it; small talk gains a little; talk with a goal and talk
       for a living gain the normal rate.
-    - **Traits still matter:** a **Shy** person gains **more Stress** doing it and has a **higher chance of a worse
-      result**. If he keeps doing it, the system **pushes him to change**: painful, but he may **lose Shy** and
-      **gain a negative trait** (Cynical or similar).
+    - **Traits still matter:** a **Shy** person gets **Stress** from these actions (by action, below) and has a
+      **higher chance of a worse result**. If he keeps doing them, the system **pushes him to change**: painful,
+      but he may **lose Shy** and **gain a negative trait** (Cynical or similar).
     - **Skills:** *Silver Tongue* (persuading works better), *Good Listener* (people tell him more news and
       secrets), *Pleasant Company* (opinion grows faster from `chat` and `invite`).
-    Proposal for the push to change (uses A09 §4.11.2, values change traits): each day of Socializing work while
-    Shy raises his **Company** value a little (+1, habit), so in time Shy is lost (value above −10); and each such
-    day with **high Stress** (60+) lowers another value (−1, the hurt), which can give the negative trait. Which
-    trait is open: *Cynical* has a name clash (TRAITS §3: it is the opposite of Zealous); options are
-    **Paranoid** (trust falls), **Bitter** (the TRAITS candidate name) or **Cold**.
+    **The push to change, by action (owner, 2026-12-31; replaces "more Stress doing Socializing work"):**
+    **every action that belongs to Socializing** adds pressure (Stress) to a **Shy** person, at work or not (a
+    feast, a report to the lord); if it goes on, the pressure **clashes** with the trait. Shy people therefore
+    choose these actions less, and the ones who keep doing them have a reason (forced, money, love).
+    **Taciturn** gets **no Stress** from them: he is at ease, just says little (TRAITS decision 14), so nothing
+    pushes him and **Taciturn stays**. Numbers (owner accepted, 2026-12-31):
+    - **Stress per action for a Shy person:** small talk (`chat`, `invite`, `comfort`, `give`) **+1**; talk with a
+      goal (`persuade`, `ask_favour`, `court`, `apologise`, `bribe`) **+2**; hard talk (`threaten`, `blackmail`,
+      `insult`, `provoke`) **+3**. It fades the normal way.
+    - **Habit:** each such action raises his **Company** value (A09 §4.6) by **+0.2**; above −10, Shy may be lost
+      (20% a night, A09 §4.11.2).
+    - **Hurt:** each such action done at **Stress 60+** lowers another value by **−0.2** (Kindness for a Kind
+      person, Trust for a Trusting one…); then the chances table below decides what changes.
     **Decided 2026-12-31 (owner): it depends on the person, and all of it is by chance.** His traits set the
     chances: e.g. a **Kind** person has a **high chance to lose Kind** and a **lower chance to gain Cold**. **Some
     traits can't be together**, not only the opposite pairs: nobody is **Kind and Cold**, or **Kind and Bitter**.
@@ -724,6 +732,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-31:** Q11 part: the negative trait from forced Socializing **depends on the person**, all by chance
   (a Kind person: high chance to lose Kind, lower chance to gain Cold); **some traits can't be together** (Kind and
   Cold, Kind and Bitter) (owner). Chances and the clash list are proposals.
+
+- **2026-12-31:** Q11 part: the push to change works **by action**: every Socializing action gives a Shy person
+  Stress (+1 / +2 / +3), Company +0.2 (habit), and at Stress 60+ another value −0.2 (hurt); **Taciturn** gets no
+  Stress and stays (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
