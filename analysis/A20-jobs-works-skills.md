@@ -543,7 +543,7 @@ A character **cannot do a work he does not know.** He knows a work by:
     chances: e.g. a **Kind** person has a **high chance to lose Kind** and a **lower chance to gain Cold**. **Some
     traits can't be together**, not only the opposite pairs: nobody is **Kind and Cold**, or **Kind and Bitter**.
     So a trait that clashes with one he has can't be gained until that one is lost.
-    Proposal for the chances (when the hurt reaches the line, one roll picks the change):
+    The chances (owner accepted, 2026-12-31; when the hurt reaches the line, one roll picks the change):
 
     | He has | Most likely | Less likely |
     |---|---|---|
@@ -553,9 +553,14 @@ A character **cannot do a work he does not know.** He knows a work by:
     | **Gregarious** (gained from the habit) | Nothing (60%) | Bitter (40%) |
     | **None of these** | Bitter, Cold or Paranoid (30% each) | Nothing (10%) |
 
-    Proposal for the clash list (beyond the opposite pairs): **Cold** clashes with Kind and Gregarious; **Bitter**
-    clashes with Kind and Content; **Paranoid** with Trusting (already its opposite). The TRAITS table would need a
-    **"Can't be with"** column next to *Opposite*.
+    The clash list (owner accepted, 2026-12-31; beyond the opposite pairs): **Cold** clashes with Kind and
+    Gregarious; **Bitter** clashes with Kind and Content; **Paranoid** with Trusting (already its opposite). The
+    TRAITS table gets a **"Can't be with"** column next to *Opposite*.
+
+    **New trait idea (owner, 2026-12-31): Dissociative Identity.** A person with this trait can have **multiple
+    personalities**. Details open; proposal in chat (each personality its own set of personality traits, so the
+    clash rule holds inside each one, not across them; how it starts, how he switches, what each one remembers,
+    and how others perceive him).
     Still open: the full list of works (the table proposed in chat: Soldiering, Crafts, Land, Trade, Care, Office,
     Shadow, Faith), and whether Fighting is one work or one per weapon.
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
@@ -736,6 +741,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-31:** Q11 part: the push to change works **by action**: every Socializing action gives a Shy person
   Stress (+1 / +2 / +3), Company +0.2 (habit), and at Stress 60+ another value −0.2 (hurt); **Taciturn** gets no
   Stress and stays (owner).
+
+- **2026-12-31:** Q11 part: the chances table and the clash list ("Can't be with" column) accepted (owner). New
+  trait idea: **Dissociative Identity**, multiple personalities (owner); details open.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

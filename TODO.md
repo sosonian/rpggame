@@ -417,8 +417,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-31) Q11 part: the push to change **by action**: each Socializing action gives a Shy
     person Stress +1 / +2 / +3, Company +0.2, and at Stress 60+ another value −0.2; Taciturn gets no Stress and
     stays (owner)
-  - [ ] Q11 the chances table (Kind → lose Kind 60%…) and the clash list ("Can't be with" column in TRAITS)
-    (proposals)
+  - [x] **Solved** (2026-12-31) Q11 part: the chances table (Kind → lose Kind 60%…) and the clash list ("Can't be
+    with" column in TRAITS) (owner accepted)
+  - [ ] Q11 new trait **Dissociative Identity** (multiple personalities, owner idea): how it starts, switching,
+    memories, perception?
   - [ ] Q11 the rest: the full list of works; Fighting one work or one per weapon?
   - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
   - [ ] Q13 the trait **Chosen One**: what else does it do? Only the player?
