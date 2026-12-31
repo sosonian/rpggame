@@ -408,7 +408,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     deal size ×1 / ×2 / ×3 (owner)
   - [ ] Q10 later: the details of the advanced Bargaining and Appraising (proposals saved: *Master Bargainer*,
     *Connoisseur*, need 60)
-  - [ ] Q11 which actions become works: `patrol`, `guard`, `hunt`, `work`, …?
+  - [x] **Solved** (2026-12-31) Q11 part: the **social actions** get a work of their own, like *Schmoozing* (owner)
+  - [ ] Q11 the rest: the full list of works; the social work's name and contents; Fighting one work or one per
+    weapon?
   - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
   - [ ] Q13 the trait **Chosen One**: what else does it do? Only the player?
   - [ ] Q14 detecting a hard moment by rules: tagged outcomes (kind, size); who lived, saw, heard it; the A09 spill

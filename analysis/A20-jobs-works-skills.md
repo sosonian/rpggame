@@ -513,6 +513,11 @@ A character **cannot do a work he does not know.** He knows a work by:
     - **Advanced Appraising: *Connoisseur*** (needs Appraising 60): guesses within **±10%** (not ±30%), judges goods
       **close to** his own (all metalwork, not only swords), and has a good chance to spot **fakes**.
 11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
+    **Partly decided 2026-12-31:** the **social actions** also get a **work** of their own, like *Schmoozing*,
+    because many careers live by it (owner's examples: PR, a prostitute; in the game: innkeeper, courtesan, envoy,
+    priest, con man). Still open: the full list of works (the table proposed in chat: Soldiering, Crafts, Land,
+    Trade, Care, Office, Shadow, Faith), the name and contents of the social work, and whether Fighting is one
+    work or one per weapon.
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
     did, plus a few skill chances?
 13. **The trait Chosen One** (§4.2): what else does it do, besides showing exact numbers? Can only the player have
@@ -677,6 +682,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   have an advanced version. Unlock level, numbers and the advanced skills are proposals (Q10).
 - **2026-12-31:** Q10: unlock at Trading level 5 and the experience per deal accepted (owner). The details of the
   **advanced versions** are **left for later**; the proposals (*Master Bargainer*, *Connoisseur*) are saved.
+
+- **2026-12-31:** Q11 part: the **social actions** get a work of their own (like *Schmoozing*) (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
