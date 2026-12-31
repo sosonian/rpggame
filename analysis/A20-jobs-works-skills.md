@@ -531,6 +531,23 @@ A character **cannot do a work he does not know.** He knows a work by:
     day with **high Stress** (60+) lowers another value (−1, the hurt), which can give the negative trait. Which
     trait is open: *Cynical* has a name clash (TRAITS §3: it is the opposite of Zealous); options are
     **Paranoid** (trust falls), **Bitter** (the TRAITS candidate name) or **Cold**.
+    **Decided 2026-12-31 (owner): it depends on the person, and all of it is by chance.** His traits set the
+    chances: e.g. a **Kind** person has a **high chance to lose Kind** and a **lower chance to gain Cold**. **Some
+    traits can't be together**, not only the opposite pairs: nobody is **Kind and Cold**, or **Kind and Bitter**.
+    So a trait that clashes with one he has can't be gained until that one is lost.
+    Proposal for the chances (when the hurt reaches the line, one roll picks the change):
+
+    | He has | Most likely | Less likely |
+    |---|---|---|
+    | **Kind** | Lose Kind (60%) | Nothing yet (40%); after Kind is lost: Cold or Bitter |
+    | **Trusting** | Lose Trusting (60%) | Nothing yet (40%); after: Paranoid |
+    | **Proud** | Cold (50%) | Bitter (30%), nothing (20%) |
+    | **Gregarious** (gained from the habit) | Nothing (60%) | Bitter (40%) |
+    | **None of these** | Bitter, Cold or Paranoid (30% each) | Nothing (10%) |
+
+    Proposal for the clash list (beyond the opposite pairs): **Cold** clashes with Kind and Gregarious; **Bitter**
+    clashes with Kind and Content; **Paranoid** with Trusting (already its opposite). The TRAITS table would need a
+    **"Can't be with"** column next to *Opposite*.
     Still open: the full list of works (the table proposed in chat: Soldiering, Crafts, Land, Trade, Care, Office,
     Shadow, Faith), and whether Fighting is one work or one per weapon.
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
@@ -703,6 +720,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2026-12-31:** Q11 part: the social work is **Socializing**, with the friendly and the hard social actions; a
   common work like Trading; Shy people gain more Stress, do worse, and are pushed to change (lose Shy, gain a
   negative trait); the skills Silver Tongue, Good Listener, Pleasant Company (owner).
+
+- **2026-12-31:** Q11 part: the negative trait from forced Socializing **depends on the person**, all by chance
+  (a Kind person: high chance to lose Kind, lower chance to gain Cold); **some traits can't be together** (Kind and
+  Cold, Kind and Bitter) (owner). Chances and the clash list are proposals.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

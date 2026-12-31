@@ -412,8 +412,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2026-12-31) Q11 part: **Socializing** (friendly and hard social actions, incl. threaten,
     blackmail, insult, provoke); common work like Trading; Shy: more Stress, worse results, pushed to change (lose
     Shy, gain a negative trait); skills Silver Tongue, Good Listener, Pleasant Company (owner)
-  - [ ] Q11 the push to change (proposal: Company +1 a day, a value −1 on high-Stress days); which negative trait
-    (Paranoid, Bitter, Cold; Cynical clashes)?
+  - [x] **Solved** (2026-12-31) Q11 part: the negative trait **depends on the person**, all by chance (Kind: high
+    chance to lose Kind, lower to gain Cold); **some traits can't be together** (Kind & Cold, Kind & Bitter) (owner)
+  - [ ] Q11 the push to change (proposal: Company +1 a day, a value −1 on high-Stress days); the chances table and
+    the clash list ("Can't be with" column in TRAITS) (proposals)
   - [ ] Q11 the rest: the full list of works; Fighting one work or one per weapon?
   - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
   - [ ] Q13 the trait **Chosen One**: what else does it do? Only the player?
