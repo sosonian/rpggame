@@ -419,8 +419,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     stays (owner)
   - [x] **Solved** (2026-12-31) Q11 part: the chances table (Kind → lose Kind 60%…) and the clash list ("Can't be
     with" column in TRAITS) (owner accepted)
-  - [ ] Q11 new trait **Dissociative Identity** (multiple personalities, owner idea): how it starts, switching,
-    memories, perception?
+  - [ ] Q11 new trait **Dissociative Identity** (multiple personalities, owner idea): 7 proposals saved in A20 Q11
+    (own trait sets, shared body and skills; starts from birth or a 5% split at extreme hurt; switching by Stress
+    and stimulus; memories tagged by personality; confused perception; AI-played first; tone). **Next:** which to
+    use, and can the player have it?
   - [ ] Q11 the rest: the full list of works; Fighting one work or one per weapon?
   - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
   - [ ] Q13 the trait **Chosen One**: what else does it do? Only the player?

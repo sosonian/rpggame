@@ -558,9 +558,22 @@ A character **cannot do a work he does not know.** He knows a work by:
     TRAITS table gets a **"Can't be with"** column next to *Opposite*.
 
     **New trait idea (owner, 2026-12-31): Dissociative Identity.** A person with this trait can have **multiple
-    personalities**. Details open; proposal in chat (each personality its own set of personality traits, so the
-    clash rule holds inside each one, not across them; how it starts, how he switches, what each one remembers,
-    and how others perceive him).
+    personalities**. Details open. Proposals (not decided):
+    1. **What a personality holds:** its own personality traits and concept values; the clash rule holds
+       **inside** each personality, not across them. Body traits, work experience and skills are **shared** (one
+       body); a personality may refuse to use a skill.
+    2. **How it starts:** rarely from birth or background (set for some story characters); or from **extreme hurt**:
+       a new line in the chances table: at very deep hurt (Stress near 100 for a long time) a **small chance (5%)**
+       that instead of losing Kind she **splits**: the new personality takes Cold or Bitter, the old one keeps Kind.
+    3. **Switching:** by chance, raised by **Stress** and by a **stimulus** linked to the hurt (a place, a person, a
+       kind of talk).
+    4. **Memories:** each memory is tagged with the personality that was present (MEMORIES.md); some are shared,
+       some are missing or half there (*"I lost the evening"*).
+    5. **Perception:** others see different traits on different days and are confused; an Observant watcher or
+       someone close may slowly understand.
+    6. **Who:** AI-played characters first (the AI writes both sides); a simple rule-run version (trait sets and
+       switching only) is possible. **The player?** Open: the game might take control during a switch.
+    7. **Tone:** written with care, as a way a hurt person survives, not as a "madman" or "evil twin" trick.
     Still open: the full list of works (the table proposed in chat: Soldiering, Crafts, Land, Trade, Care, Office,
     Shadow, Faith), and whether Fighting is one work or one per weapon.
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
