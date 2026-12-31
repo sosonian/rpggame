@@ -409,8 +409,12 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q10 later: the details of the advanced Bargaining and Appraising (proposals saved: *Master Bargainer*,
     *Connoisseur*, need 60)
   - [x] **Solved** (2026-12-31) Q11 part: the **social actions** get a work of their own, like *Schmoozing* (owner)
-  - [ ] Q11 the rest: the full list of works; the social work's name and contents; Fighting one work or one per
-    weapon?
+  - [x] **Solved** (2026-12-31) Q11 part: **Socializing** (friendly and hard social actions, incl. threaten,
+    blackmail, insult, provoke); common work like Trading; Shy: more Stress, worse results, pushed to change (lose
+    Shy, gain a negative trait); skills Silver Tongue, Good Listener, Pleasant Company (owner)
+  - [ ] Q11 the push to change (proposal: Company +1 a day, a value −1 on high-Stress days); which negative trait
+    (Paranoid, Bitter, Cold; Cynical clashes)?
+  - [ ] Q11 the rest: the full list of works; Fighting one work or one per weapon?
   - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
   - [ ] Q13 the trait **Chosen One**: what else does it do? Only the player?
   - [ ] Q14 detecting a hard moment by rules: tagged outcomes (kind, size); who lived, saw, heard it; the A09 spill

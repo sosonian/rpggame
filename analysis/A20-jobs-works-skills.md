@@ -515,9 +515,24 @@ A character **cannot do a work he does not know.** He knows a work by:
 11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
     **Partly decided 2026-12-31:** the **social actions** also get a **work** of their own, like *Schmoozing*,
     because many careers live by it (owner's examples: PR, a prostitute; in the game: innkeeper, courtesan, envoy,
-    priest, con man). Still open: the full list of works (the table proposed in chat: Soldiering, Crafts, Land,
-    Trade, Care, Office, Shadow, Faith), the name and contents of the social work, and whether Fighting is one
-    work or one per weapon.
+    priest, con man). **Decided 2026-12-31** (owner):
+    - **Name: Socializing.**
+    - **Actions:** `chat`, `persuade`, `invite`, `comfort`, `apologise`, `give`, `ask_favour`, `court`, `bribe`,
+      **and** `threaten`, `blackmail`, `insult`, `provoke`.
+    - **A common work, like Trading:** everyone knows it; small talk gains a little; talk with a goal and talk
+      for a living gain the normal rate.
+    - **Traits still matter:** a **Shy** person gains **more Stress** doing it and has a **higher chance of a worse
+      result**. If he keeps doing it, the system **pushes him to change**: painful, but he may **lose Shy** and
+      **gain a negative trait** (Cynical or similar).
+    - **Skills:** *Silver Tongue* (persuading works better), *Good Listener* (people tell him more news and
+      secrets), *Pleasant Company* (opinion grows faster from `chat` and `invite`).
+    Proposal for the push to change (uses A09 §4.11.2, values change traits): each day of Socializing work while
+    Shy raises his **Company** value a little (+1, habit), so in time Shy is lost (value above −10); and each such
+    day with **high Stress** (60+) lowers another value (−1, the hurt), which can give the negative trait. Which
+    trait is open: *Cynical* has a name clash (TRAITS §3: it is the opposite of Zealous); options are
+    **Paranoid** (trust falls), **Bitter** (the TRAITS candidate name) or **Cold**.
+    Still open: the full list of works (the table proposed in chat: Soldiering, Crafts, Land, Trade, Care, Office,
+    Shadow, Faith), and whether Fighting is one work or one per weapon.
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
     did, plus a few skill chances?
 13. **The trait Chosen One** (§4.2): what else does it do, besides showing exact numbers? Can only the player have
@@ -684,6 +699,10 @@ A character **cannot do a work he does not know.** He knows a work by:
   **advanced versions** are **left for later**; the proposals (*Master Bargainer*, *Connoisseur*) are saved.
 
 - **2026-12-31:** Q11 part: the **social actions** get a work of their own (like *Schmoozing*) (owner).
+
+- **2026-12-31:** Q11 part: the social work is **Socializing**, with the friendly and the hard social actions; a
+  common work like Trading; Shy people gain more Stress, do worse, and are pushed to change (lose Shy, gain a
+  negative trait); the skills Silver Tongue, Good Listener, Pleasant Company (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
