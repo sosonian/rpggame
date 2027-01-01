@@ -736,7 +736,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     **60% is the top for the whole try** (owner, 2027-01-02, option b), **even with trust** (owner, option b):
     each step done well adds **+4.5%**; **"give your word"** adds **double (+9%)** if the person **trusts** the
     helper or the helper's **rank is equal or higher**. A perfect try: about **52%** without trust, about **62%**
-    with it.
+    with it. **Also accepted (owner, 2027-01-02):** a clumsy step +1.5%; a step is done well with 50% + skill
+    experience × 0.5 (at most 95%); under heavy fire each step ×0.75; untrained `yell` or `shake`: 10% recover, 60%
+    worse, 30% no change; a second try starts again at 0; after two failures he is taken away from the fight.
     New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
     experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
     goal, window, path roll.
@@ -979,6 +981,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2027-01-02:** Q14 part: Steadying the Shaken rolls after every step; **60% is the top for the whole try**,
   even with trust: +4.5% per step done well, "give your word" +9% with trust or an equal or higher rank (perfect
   try about 52%, or 62% with trust) (owner).
+
+- **2027-01-02:** Q14 part: the rest of Steadying the Shaken's numbers accepted (clumsy +1.5%, done well 50% +
+  exp × 0.5, under fire ×0.75, untrained 10 / 60 / 30, two tries) (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
