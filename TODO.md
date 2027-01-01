@@ -441,6 +441,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     or bottom band; the total is rolled once, evenly (maximum not decided); aim **1 in 100 players overall**
     (owner)
   - [ ] Q13 the band size and the chance inside (proposal: top and bottom 5%, 10% inside)
+  - [ ] Q13 later (maybe after Chapter 1 is published, owner): how the player gains Chosen One during play
   - [ ] Q13 the rest: the chance during play; does it do anything else?
   - [ ] Q14 detecting a hard moment by rules: tagged outcomes (kind, size); who lived, saw, heard it; the A09 spill
     roll decides "broken"; one hard moment per person per battle? (proposal, A20 §4.2). The tagging base is

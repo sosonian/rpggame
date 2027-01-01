@@ -621,6 +621,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     chance inside them must give 1% together (band share × chance inside = 1%). Proposal: the bands are the **top
     5% and bottom 5% of the range** (10% of players), and the chance inside is **10%**. With a maximum of 90:
     about 0–4 and 86–90.
+    **How the player gains it during play is left for later**, maybe after Chapter 1 is published (owner,
+    2027-01-01). Saved proposal: rare moments (near breaking, a dream at a shrine, a mystic, near death), about 1%
+    each, at most once per chapter, shown by a short scene.
     Still open: the chance during play, and whether it does anything else ((a) nothing, (b) a price, (c) a story
     meaning).
 14. **Detecting a hard moment by rules** (§4.2, proposal): outcomes tagged with kind and size in the data; the
@@ -824,6 +827,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2027-01-01:** Q13 part: the attribute total is **rolled once, evenly**, from 0 to a maximum **not yet
   decided** (90 was an example); the aim is **1 in 100 players overall** (owner). Bands and the chance inside are a
   proposal (top and bottom 5%, 10% inside).
+
+- **2027-01-01:** Q13 part: how the player gains Chosen One **during play** is left for later, maybe after
+  Chapter 1 is published (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
