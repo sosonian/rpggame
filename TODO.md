@@ -245,7 +245,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   4. There are **hidden attributes**, not shown to the player.
   5. **Chosen One** (A20 Q13, 2027-01-01): if the random total lands at the very top or the very bottom (e.g. of 90:
      85–90 or 5–10), a **1% chance** of the trait Chosen One.
-  6. **The total is rolled once, evenly, from 0 to 90** (owner, 2027-01-01): about 1 in 760 players gets Chosen One.
+  6. **The total is rolled once, evenly** (owner, 2027-01-01), from 0 to a maximum **not yet decided** (90 was an
+     example). Chosen One aims at **1 in 100 players overall** (proposal: bands = top and bottom 5% of the range,
+     10% chance inside).
 - **Also to decide here:** age at start (16+; sex-related content only if 18+ and chosen, A15), man or woman,
   starting position (STORY.md §2), looks (a top level such as **Beautiful**, A15 §4.5), traits, the attraction
   preference and hidden desire (A14).
@@ -436,7 +438,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-01) Q13 part: the chance comes **both** at character creation and, rarely, in play
     (owner)
   - [x] **Solved** (2027-01-01) Q13 part: at creation a **1% chance** only if the attribute total lands in the top
-    or bottom band (e.g. of 90: 85–90 or 5–10); the total is rolled once, evenly, 0–90 (about 1 in 760) (owner)
+    or bottom band; the total is rolled once, evenly (maximum not decided); aim **1 in 100 players overall**
+    (owner)
+  - [ ] Q13 the band size and the chance inside (proposal: top and bottom 5%, 10% inside)
   - [ ] Q13 the rest: the chance during play; does it do anything else?
   - [ ] Q14 detecting a hard moment by rules: tagged outcomes (kind, size); who lived, saw, heard it; the A09 spill
     roll decides "broken"; one hard moment per person per battle? (proposal, A20 §4.2). The tagging base is
