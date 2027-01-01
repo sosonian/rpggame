@@ -616,6 +616,8 @@ A character **cannot do a work he does not know.** He knows a work by:
     **At creation (owner, 2027-01-01):** only a player whose random **total of attribute points** (TODO §1f) lands
     at the **very top or the very bottom** gets a **1% chance**. E.g. if the total can be up to 90: the top band
     is **85–90**, the bottom band **5–10**. So both the luckiest and the unluckiest start can be "chosen".
+    **The total is rolled once, evenly, from 0 to 90** (owner, 2027-01-01), and the **1%** roll is enough (owner).
+    So about 13% of players land in a band, and about **1 in 760 players** (0.13%) starts as Chosen One.
     Still open: the chance during play, and whether it does anything else ((a) nothing, (b) a price, (c) a story
     meaning).
 14. **Detecting a hard moment by rules** (§4.2, proposal): outcomes tagged with kind and size in the data; the
@@ -815,6 +817,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-01:** Q13 part: at creation, a **1% chance** of Chosen One only if the random attribute total lands in
   the **top or bottom band** (e.g. of 90: 85–90 or 5–10) (owner).
+
+- **2027-01-01:** Q13 part: the attribute total is **rolled once, evenly, from 0 to 90**; the 1% chance stays;
+  about 1 in 760 players starts as Chosen One (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
