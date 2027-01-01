@@ -625,6 +625,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     that means in Chapter 1 (not decided): a **Mystic** or a priest who meets him has a chance to **sense**
     something (*"There is something on you, child"*), which gives them a perception of him, not the truth; a few
     story events (a dream, an omen) may react to it; it gives **no power** besides the sight of numbers.
+    **The rest of Q13 is left for later** (owner, 2027-01-01): Chosen One is an **add-on**, not the main part. Left
+    open: what the story meaning is exactly, how he gains it in play, and whether he can refuse the sight, turn it
+    on and off (a setting), or must keep it.
     **How the player gains it during play is left for later**, maybe after Chapter 1 is published (owner,
     2027-01-01). Saved proposal: rare moments (near breaking, a dream at a shrine, a mystic, near death), about 1%
     each, at most once per chapter, shown by a short scene.
@@ -839,6 +842,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   players overall (owner).
 
 - **2027-01-01:** Q13 part: Chosen One has a **small story meaning** (owner); what it is, is a proposal.
+
+- **2027-01-01:** the rest of Q13 is **left for later**: Chosen One is an add-on, not the main part (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
