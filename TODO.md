@@ -458,6 +458,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     leader's speech can steady the militia) (owner)
   - [x] **Solved** (2027-01-01) Q14 part: life goal certain at a turning point, 60% after a large break (option b)
     (owner)
+  - [x] **Solved** (2027-01-01) Q14 part: in the window the character also **seeks help himself** (owner)
+  - [ ] Q14 **next:** the two intents *find comfort* and *understand what happened* (owner's idea: "what happened
+    to me?"), proposals saved in A20 Q14: use them?
   - [ ] Q14 the details (proposals): window 7 / 30 days; ×2
     from people he looks up to; the `rally` action; the paths table (Craven, Cold, violence-hater, rage) and the
     violence-hater's name

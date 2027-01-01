@@ -662,6 +662,22 @@ A character **cannot do a work he does not know.** He knows a work by:
     fame; success = courage +10 (×2 in the window); it works both ways (a Cold sergeant pushes towards Cold, a
     gentle priest towards the violence-hater path). The break's path roll (Craven, Cold, violence-hater, rage) gives
     the first direction; the window can change it.
+    **The character seeks help himself (owner, 2027-01-01);** proposals saved (not decided):
+    - **Intent "find comfort"** (A12 intent): each day in the window a chance to act on it (50%; Gregarious 70%,
+      Shy 30%, Proud 20%). Traits pick where: the person he looks up to or loves (`talk_to`, new action
+      **`confide`**, Socializing); Zealous → the priest or shrine; Gregarious → a group at the tavern; Shy → one
+      person or alone (`recall`, `pray`); Proud → only in secret; Paranoid → alone. **Bad ways:** drinking (Stress
+      down, chance of Drunkard), a `brawl` (towards rage), the wrong person (a Schemer uses him, IDEAS.md). **The
+      helper's answer:** kind words → recovery (×2); "toughen up" from a Cold veteran → towards Cold; refused →
+      more hurt. Others may come to the **player** for help; a broken player gets options by chance.
+    - **Intent "understand what happened"** (the owner's idea: *"what happened to me?"*): more likely for Cautious,
+      Patient, Observant, Scholar; less for Impulsive. He uses `recall`, `ask_about` (people who were there), a
+      veteran, the priest. **What he learns changes the blame** (A09 step 1), so the path: *"everyone shakes the
+      first time"* → courage recovers; *"the captain's order was wrong"* → blames the captain; *"the enemy general
+      ordered it"* → rage, maybe a revenge life goal; *"God's test"* → faith rises; *"my fault, I ran"* → the bad
+      path, a better-self life goal; *"a traitor opened the gate"* → a story hook. **Answers can be false**
+      (rumour, a lie, a Schemer): stored as **perception**. The unfading memory keeps a **reason**, and a new
+      reason later **reinterprets** it. Others may ask the player *"Was it my fault?"*.
     New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
     experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
     goal, window, path roll.
@@ -878,6 +894,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-01:** Q14 part: the life goal after a break: certain at a turning point, 60% after a large break
   (option b, A12's design) (owner).
+
+- **2027-01-01:** Q14: in the window the character also **seeks help himself** (owner); the intents *find
+  comfort* and *understand what happened* (the owner's idea) are proposals saved in Q14.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
