@@ -475,8 +475,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     the Shaken: **`examine` first** (wounded or Stiff?), then **five steps**; each finished step raises the chance to
     recover, **at most 60%** (owner)
   - [x] **Solved** (2027-01-02) Q14 part: **every step rolls once** with the chance built so far (owner)
-  - [x] **Solved** (2027-01-02) Q14 part: 60% is the top for the **whole try**: +6% per step done well (owner)
-  - [ ] Q14 the skill's numbers (untrained 10% recover / 60% worse; a clumsy step; "give your word" with trust or rank;
+  - [x] **Solved** (2027-01-02) Q14 part: 60% is the top for the **whole try**, even with trust: +4.5% per step done
+    well; "give your word" +9% with trust or an equal or higher rank (52% / 62% for a perfect try) (owner)
+  - [ ] Q14 the skill's numbers (untrained 10% recover / 60% worse; a clumsy step; done-well chance 50% + exp × 0.5;
     trust, rank, under fire) and Rest Behind the Line (proposals)
   - [ ] Q14 **next:** the two intents *find comfort* and *understand what happened* (owner's idea: "what happened
     to me?"), proposals saved in A20 Q14: use them?

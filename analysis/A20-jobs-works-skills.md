@@ -733,8 +733,10 @@ A character **cannot do a work he does not know.** He knows a work by:
     plan has **five steps**: reach him → give your word → ask plain things → before, now, next → give one task.
     **Each finished step raises the chance to recover**, up to at most **60%**. **Every step rolls once** (owner,
     2027-01-02): after each step, one roll with the chance built so far; if he recovers, the plan ends there.
-    **60% is the top for the whole try** (owner, 2027-01-02, option b): so each step done well adds **+6%** (6%,
-    12%, 18%, 24%, 30%), about **64%** for a whole try with every step done well.
+    **60% is the top for the whole try** (owner, 2027-01-02, option b), **even with trust** (owner, option b):
+    each step done well adds **+4.5%**; **"give your word"** adds **double (+9%)** if the person **trusts** the
+    helper or the helper's **rank is equal or higher**. A perfect try: about **52%** without trust, about **62%**
+    with it.
     New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
     experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
     goal, window, path roll.
@@ -974,8 +976,9 @@ A character **cannot do a work he does not know.** He knows a work by:
   Shaken: he must **`examine`** first (wounded or Stiff?); five steps; each finished step raises the chance to
   recover, **at most 60%** (owner).
 
-- **2027-01-02:** Q14 part: Steadying the Shaken rolls after every step; **60% is the top for the whole try**:
-  +6% per step done well (about 64% for a perfect try) (owner).
+- **2027-01-02:** Q14 part: Steadying the Shaken rolls after every step; **60% is the top for the whole try**,
+  even with trust: +4.5% per step done well, "give your word" +9% with trust or an equal or higher rank (perfect
+  try about 52%, or 62% with trust) (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
