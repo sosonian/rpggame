@@ -430,7 +430,7 @@ A character **cannot do a work he does not know.** He knows a work by:
 | ITEMS.md §3.9 | A **forged commission** helps a character fake a rank |
 | PLAN.md §6.1 | The five **core skills** (Diplomacy, Martial, …): keep, replace or work out from work experience? (A10 Q10, still open) |
 | ITEMS.md §5 | Recipes are used inside works; know-how skills unlock them |
-| PLAN.md, STORY.md | The game covers **about 20 game years**; time jumps between chapters (PLAN.md open questions 1–2, STORY.md §2) |
+| PLAN.md, STORY.md | The game covers **about 20 game years**; time jumps between chapters (PLAN.md open questions 1–2, STORY.md §2); **Chapter 2 starts 1 year after Chapter 1** (Q12; STORY.md open question 4) |
 | TRAITS.md | The new trait **Chosen One** (the player can see exact numbers) |
 
 ### 4.9 Size and cost (proposal)
@@ -603,7 +603,7 @@ A character **cannot do a work he does not know.** He knows a work by:
     did, plus a few skill chances?
     **Partly decided 2027-01-01 (owner): the player** gets options at the jump, **like the character creation** of
     Chapter 1: he goes on building his character years later, but **limited by and based on what the character
-    experienced in Chapter 1**. **The rest is left for later** (owner): Chapter 1 must be published first, "this
+    experienced in Chapter 1**. **Chapter 2 starts 1 year after Chapter 1** (owner, 2027-01-01). **The rest is left for later** (owner): Chapter 1 must be published first, "this
     is the real deal". Saved proposals for then (not decided): rule-run characters take the work of their job or
     post at the end of the chapter; AI-played ones from a short AI summary of their years; experience in one
     calculation (main work at the default pace, side works 20%, unused works fade); one roll per skill whose level
@@ -797,6 +797,8 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2027-01-01:** Q12 part: at the jump the **player** goes on building his character with options, like the
   character creation, limited by what he experienced in Chapter 1; the rest **after Chapter 1 is published**
   (owner).
+
+- **2027-01-01:** **Chapter 2 starts 1 year after Chapter 1** (owner; Q12).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
