@@ -618,9 +618,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     is **85–90**, the bottom band **5–10**. So both the luckiest and the unluckiest start can be "chosen".
     **Corrected (owner, 2027-01-01):** the aim is **1 in 100 players overall**. The total is **rolled once,
     evenly**, from 0 to the maximum; **the maximum is not decided** (90 was only an example). So the bands and the
-    chance inside them must give 1% together (band share × chance inside = 1%). Proposal: the bands are the **top
-    5% and bottom 5% of the range** (10% of players), and the chance inside is **10%**. With a maximum of 90:
-    about 0–4 and 86–90.
+    chance inside them must give 1% together (band share × chance inside = 1%). **Narrow bands (owner,
+    2027-01-01):** the **top 2.5% and bottom 2.5% of the range** (5% of players), with a **20%** chance inside.
+    With a maximum of 90: about 0–2 and 88–90.
     **How the player gains it during play is left for later**, maybe after Chapter 1 is published (owner,
     2027-01-01). Saved proposal: rare moments (near breaking, a dream at a shrine, a mystic, near death), about 1%
     each, at most once per chapter, shown by a short scene.
@@ -830,6 +830,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-01:** Q13 part: how the player gains Chosen One **during play** is left for later, maybe after
   Chapter 1 is published (owner).
+
+- **2027-01-01:** Q13 part: **narrow bands**: top and bottom **2.5%** of the range, **20%** chance inside, 1 in 100
+  players overall (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
