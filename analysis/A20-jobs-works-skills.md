@@ -558,7 +558,7 @@ A character **cannot do a work he does not know.** He knows a work by:
     TRAITS table gets a **"Can't be with"** column next to *Opposite*.
 
     **New trait idea (owner, 2026-12-31): Dissociative Identity.** A person with this trait can have **multiple
-    personalities**. Details open. Proposals (not decided):
+    personalities**. **Decided 2027-01-01** (owner accepted all seven proposals; the player can have it):
     1. **What a personality holds:** its own personality traits and concept values; the clash rule holds
        **inside** each personality, not across them. Body traits, work experience and skills are **shared** (one
        body); a personality may refuse to use a skill.
@@ -572,7 +572,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     5. **Perception:** others see different traits on different days and are confused; an Observant watcher or
        someone close may slowly understand.
     6. **Who:** AI-played characters first (the AI writes both sides); a simple rule-run version (trait sets and
-       switching only) is possible. **The player?** Open: the game might take control during a switch.
+       switching only) is possible. **The player can have it too** (owner, 2027-01-01): during a switch the game
+       takes control (the other personality is played for him), and he may lose an evening and learn later what
+       "the other one" did.
     7. **Tone:** written with care, as a way a hurt person survives, not as a "madman" or "evil twin" trick.
     Still open: the full list of works (the table proposed in chat: Soldiering, Crafts, Land, Trade, Care, Office,
     Shadow, Faith), and whether Fighting is one work or one per weapon.
@@ -757,6 +759,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2026-12-31:** Q11 part: the chances table and the clash list ("Can't be with" column) accepted (owner). New
   trait idea: **Dissociative Identity**, multiple personalities (owner); details open.
+
+- **2027-01-01:** Q11 part: **Dissociative Identity**: all seven proposals accepted; the **player** can have it
+  too (the game takes control during a switch) (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
