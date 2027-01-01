@@ -456,7 +456,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-01) Q14 part: a large or turning-point break gives a **memory that never fades**, a
     **life goal** (A12), and a **period of vulnerability** (people he looks up to change him more easily; a trusted
     leader's speech can steady the militia) (owner)
-  - [ ] Q14 the details (proposals): life goal certain at a turning point, 60% after large; window 7 / 30 days; ×2
+  - [x] **Solved** (2027-01-01) Q14 part: life goal certain at a turning point, 60% after a large break (option b)
+    (owner)
+  - [ ] Q14 the details (proposals): window 7 / 30 days; ×2
     from people he looks up to; the `rally` action; the paths table (Craven, Cold, violence-hater, rage) and the
     violence-hater's name
   - [x] **Solved** (2026-12-31) part of Q15: titles **depend on the job**; posts kept in memory **and** as an

@@ -654,8 +654,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     3. **A period of vulnerability:** for a while he is **changed more easily by the people he looks up to**.
        After the first battle most of the militia are afraid, but if their leader, **trusted** by his soldiers,
        makes a speech to encourage them, they may pull themselves together again.
-    Proposals (not decided): the life goal is **certain at a turning point** and uses A12's **60%** after a large
-    break (so life goals stay few); the window lasts **7 days** (large) or **30 days** (turning point); changes
+    **Life goal (owner, 2027-01-01, option b, the current A12 design):** **certain at a turning point**; A12's
+    **60%** after a large break (so life goals stay few); if he already has one, A12's rule to change it applies.
+    Proposals (not decided): the window lasts **7 days** (large) or **30 days** (turning point); changes
     from people he looks up to (high opinion and trust) are **×2** in it; a new group action **`rally`**
     (Socializing): each listener's chance by the leader's Socializing level, the listener's trust in him and his
     fame; success = courage +10 (×2 in the window); it works both ways (a Cold sergeant pushes towards Cold, a
@@ -874,6 +875,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2027-01-01:** Q14 part: a large or turning-point break gives a **memory that never fades**, a **life goal**
   (not "job"), and a **period of vulnerability** in which the people he looks up to change him more easily (a
   trusted leader's speech can steady afraid militia) (owner). Numbers and `rally` are proposals.
+
+- **2027-01-01:** Q14 part: the life goal after a break: certain at a turning point, 60% after a large break
+  (option b, A12's design) (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
