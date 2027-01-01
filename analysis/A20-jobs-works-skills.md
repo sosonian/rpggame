@@ -641,6 +641,10 @@ A character **cannot do a work he does not know.** He knows a work by:
     [A21](A21-default-knowledge-and-known-events.md). **2026-12-18:** **when** a hard moment is rolled is decided in
     [A21 §9.3](A21-default-knowledge-and-known-events.md): one roll per person **after each fight** (the worst thing
     he lived or saw), each night in a siege, each week in a plague (owner). Still open here: the four steps.
+    **2027-01-01 (owner):** **most young people are changed by their first battle** when they see others die in
+    front of them: it matches the real world (so the high chance, e.g. 91% for a 17-year-old, is right). But
+    **not all become Craven**: some become **Craven**, some **Cold**, some a **violence-hater**. How the break picks
+    the change is open (proposal in chat: one roll by his traits, like the Socializing chances table).
 15. ~~**Self-recognition details** (§4.4a)~~: **Decided 2026-12-31:** titles **depend on the job**, no fixed maximum,
     at most **3** in common knowledge; posts are memories **and** identification documents; only **known** titles;
     effects follow the step; praise counted by the **receiver's traits**; **love bias** (lover +20, friend +10,
@@ -844,6 +848,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2027-01-01:** Q13 part: Chosen One has a **small story meaning** (owner); what it is, is a proposal.
 
 - **2027-01-01:** the rest of Q13 is **left for later**: Chosen One is an add-on, not the main part (owner).
+
+- **2027-01-01:** Q14 part: most young people are changed by their first battle; the change differs: Craven,
+  Cold, or a violence-hater (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

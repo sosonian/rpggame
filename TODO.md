@@ -451,6 +451,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     roll decides "broken"; one hard moment per person per battle? (proposal, A20 §4.2). The tagging base is
     accepted; known event types moved to [A21](analysis/A21-default-knowledge-and-known-events.md) (owner, 2026-12-17)
     **When** it is rolled is decided in A21 Q11 (one roll per person after each fight) (owner, 2026-12-18)
+  - [x] **Solved** (2027-01-01) Q14 part: most young people are changed by their first battle (real); not all become
+    Craven: some Craven, some Cold, some a violence-hater (owner)
+  - [ ] Q14 how a break picks the change (proposal: one roll by his traits, like the Socializing table)
   - [x] **Solved** (2026-12-31) part of Q15: titles **depend on the job**; posts kept in memory **and** as an
     **identification document**, so he knows title from post (owner, A20 §4.4a)
   - [x] **Solved** (2026-12-31) part of Q15: **no fixed maximum**; common knowledge holds **at most 3** titles per
