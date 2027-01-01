@@ -474,7 +474,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-02) Q14 part: two types of strategy (a better choice, a plan; A19 §4.4.1); Steadying
     the Shaken: **`examine` first** (wounded or Stiff?), then **five steps**; each finished step raises the chance to
     recover, **at most 60%** (owner)
-  - [ ] Q14 the skill's numbers (untrained 10% recover / 60% worse; how much each step adds; when the roll happens;
+  - [x] **Solved** (2027-01-02) Q14 part: **every step rolls once** with the chance built so far (owner)
+  - [ ] Q14 the skill's numbers (untrained 10% recover / 60% worse; how much each step adds; is 60% per roll or per try;
     trust, rank, under fire) and Rest Behind the Line (proposals)
   - [ ] Q14 **next:** the two intents *find comfort* and *understand what happened* (owner's idea: "what happened
     to me?"), proposals saved in A20 Q14: use them?

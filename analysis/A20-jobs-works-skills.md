@@ -731,7 +731,8 @@ A character **cannot do a work he does not know.** He knows a work by:
     **Changed (owner, 2027-01-02):** the first step (*look him over*) is **removed from the skill**. Instead, before
     using the skill he **must `examine`** the person first, to tell whether he is **wounded** or **Stiff**. So the
     plan has **five steps**: reach him → give your word → ask plain things → before, now, next → give one task.
-    **Each finished step raises the chance to recover**, up to at most **60%**.
+    **Each finished step raises the chance to recover**, up to at most **60%**. **Every step rolls once** (owner,
+    2027-01-02): after each step, one roll with the chance built so far; if he recovers, the plan ends there.
     New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
     experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
     goal, window, path roll.
