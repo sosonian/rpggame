@@ -739,6 +739,13 @@ A character **cannot do a work he does not know.** He knows a work by:
     with it. **Also accepted (owner, 2027-01-02):** a clumsy step +1.5%; a step is done well with 50% + skill
     experience × 0.5 (at most 95%); under heavy fire each step ×0.75; untrained `yell` or `shake`: 10% recover, 60%
     worse, 30% no change; a second try starts again at 0; after two failures he is taken away from the fight.
+    **Without the skill (owner, 2027-01-02, option b):** the actions are open to everyone, but the player sees them
+    only **by chance** (ACTIONS §2.4): the habits (`yell`, `shake`, soft comfort) score high in a panic, the step
+    options low (Patient, Cautious, Kind raise it; high Stress lowers it; a **memory of seeing** someone do it raises
+    it). A rule-run character without the skill has no plan, so the steps in order happen only by luck. **Anyone
+    who does one of the steps correctly still gets a chance to recover the person** (owner): each correct step
+    adds **half** (+2.25%; "give your word" with trust or rank +4.5%) and rolls once. Doing the steps gives a
+    chance to **learn the skill** (A19: by doing, by seeing).
     New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
     experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
     goal, window, path roll.
@@ -984,6 +991,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-02:** Q14 part: the rest of Steadying the Shaken's numbers accepted (clumsy +1.5%, done well 50% +
   exp × 0.5, under fire ×0.75, untrained 10 / 60 / 30, two tries) (owner).
+
+- **2027-01-02:** Q14 part: without the skill, the step actions are open but shown only by chance; **any correct
+  step still gives a chance to recover** (half: +2.25%), and doing them may teach the skill (owner, option b).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

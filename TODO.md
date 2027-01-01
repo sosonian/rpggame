@@ -479,7 +479,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     well; "give your word" +9% with trust or an equal or higher rank (52% / 62% for a perfect try) (owner)
   - [x] **Solved** (2027-01-02) Q14 part: the rest of the skill's numbers (clumsy +1.5%, done well 50% + exp × 0.5,
     under fire ×0.75, untrained 10 / 60 / 30, two tries, then away from the fight) (owner)
-  - [ ] Q14 can someone **without** the skill do the five steps? And Rest Behind the Line (proposal)
+  - [x] **Solved** (2027-01-02) Q14 part: **without the skill**: the step actions are open but shown only by chance
+    (ACTIONS §2.4); any correct step still gives a chance to recover (half: +2.25%); doing them may teach the skill
+    (owner)
+  - [ ] Q14 Rest Behind the Line, the advanced strategy (proposal)
   - [ ] Q14 **next:** the two intents *find comfort* and *understand what happened* (owner's idea: "what happened
     to me?"), proposals saved in A20 Q14: use them?
   - [ ] Q14 the details (proposals): window 7 / 30 days; ×2
