@@ -459,6 +459,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-01) Q14 part: life goal certain at a turning point, 60% after a large break (option b)
     (owner)
   - [x] **Solved** (2027-01-01) Q14 part: in the window the character also **seeks help himself** (owner)
+  - [x] **Solved** (2027-01-02) Q14 part: **in-battle trauma responses** (Fight, Flight, Freeze, Fawn): Stiffness
+    50% for the inexperienced (crying = Afraid level 3); Dissociation (flight, reflex fight, surrender); both in the
+    **Event state** group; chances by experience and traits, ways out, rout spreading, after-effects (owner)
+  - [ ] Q14 the player and trauma responses (most players want to be a hero); does Sad level 3 also show crying?
   - [ ] Q14 **next:** the two intents *find comfort* and *understand what happened* (owner's idea: "what happened
     to me?"), proposals saved in A20 Q14: use them?
   - [ ] Q14 the details (proposals): window 7 / 30 days; ×2

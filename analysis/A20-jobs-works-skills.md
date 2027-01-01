@@ -678,6 +678,23 @@ A character **cannot do a work he does not know.** He knows a work by:
       path, a better-self life goal; *"a traitor opened the gate"* → a story hook. **Answers can be false**
       (rumour, a lie, a Schemer): stored as **perception**. The unfading memory keeps a **reason**, and a new
       reason later **reinterprets** it. Others may ask the player *"Was it my fault?"*.
+    **In-battle trauma responses (owner, 2027-01-02; the real-world four responses: Fight, Flight, Freeze,
+    Fawn):** when someone **sees a teammate killed** in battle and has **no fighting or battle experience**:
+    - **50%** gain **Stiffness** (Freeze): he can't do anything; he may also cry (**crying** = a visible sign of
+      **Afraid level 3**, owner).
+    - A **smaller chance** (proposal 15%) of **Dissociation**, then a second roll for its form: most **run from the
+      battlefield** (Flight, `desert`) and ignore every command; some **fight by conditioned reflex** (Fight) and
+      ignore every command; some **surrender** (Fawn).
+    - **Stiffness and Dissociation go into the Event state group** (TRAITS §2.6): removed when the battle is over.
+    - **Accepted proposals (owner, 2027-01-02):** the roll is **immediate** (not the after-fight roll); chances ×
+      Blooded 0.5, Battle-hardened 0.25, Veteran 0.1, Brave 0.5, Craven 1.5, young 1.3; the form: Craven or
+      Cautious → Flight, Impulsive, Vengeful or Cruel → Fight, Humble, Trusting or Shy → Fawn. **Ways out:** a
+      trusted leader shouting his name or a friend grabbing him may clear Stiffness; a wound or an enemy in front
+      of him may turn Freeze into Flight or Fight; **seeing others run raises the chance** for those near (a rout;
+      Stress is morale in Chapter 1). **After:** Freeze, Flight or Fawn make the after-fight roll **worse** and give
+      the memory a reason (*"I froze while Tom died"*); Flight = desertion (shame, punishment); Fawn = prisoner
+      (ransom, questioning, changing sides); Fight by reflex may count as holding (a hero by accident).
+    - Open: whether Sad level 3 also shows crying; **the player** (most want to be a hero).
     New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
     experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
     goal, window, path roll.
@@ -897,6 +914,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-01:** Q14: in the window the character also **seeks help himself** (owner); the intents *find
   comfort* and *understand what happened* (the owner's idea) are proposals saved in Q14.
+
+- **2027-01-02:** Q14 part: **in-battle trauma responses** (Fight, Flight, Freeze, Fawn): Stiffness 50% for the
+  inexperienced, crying = Afraid level 3; Dissociation (flight, reflex fight, surrender); both in the **Event
+  state** group; chances, ways out, rout spreading and after-effects accepted (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
