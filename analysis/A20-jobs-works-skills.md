@@ -610,6 +610,9 @@ A character **cannot do a work he does not know.** He knows a work by:
     he passed; skill experience +20 a year for skills used; maybe trait-change rolls too.
 13. **The trait Chosen One** (§4.2): what else does it do, besides showing exact numbers? Can only the player have
     it?
+    **Partly decided 2027-01-01:** **only the player** can have it, and only **by chance**: he **might** get it, it is
+    not sure (owner). Still open: when the chance comes (at character creation, or during play), how big it is,
+    and whether it does anything else ((a) nothing, (b) a price, (c) a story meaning).
 14. **Detecting a hard moment by rules** (§4.2, proposal): outcomes tagged with kind and size in the data; the
     rules find who lived, saw or heard it; the A09 spill roll decides "broken"; **one hard moment per person per
     battle** (the worst thing he saw); AI only for what an AI-played character blames?
@@ -799,6 +802,8 @@ A character **cannot do a work he does not know.** He knows a work by:
   (owner).
 
 - **2027-01-01:** **Chapter 2 starts 1 year after Chapter 1** (owner; Q12).
+
+- **2027-01-01:** Q13 part: **only the player** can have Chosen One, and only **by chance** (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
