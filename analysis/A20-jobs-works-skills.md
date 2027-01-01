@@ -707,6 +707,19 @@ A character **cannot do a work he does not know.** He knows a work by:
       4. He can **build a hero at creation**: background and traits (an old soldier's son, Blooded, Brave) lower
          the chance to freeze.
       A "Legend / Real" setting (the player's fear chances halved) was offered and **not chosen**.
+    **A strategy skill for recovering others (owner, 2027-01-02):** the modern *Psychological Combat Casualty
+    Care* (references/iCOVER.md), with a name that fits the late Middle Ages (proposal: **Steadying the Shaken**).
+    Who learns it knows how to bring others back from **Stiffness** or **Dissociation**. **Untrained help (owner):
+    yelling, shaking or comforting** a frozen person gives a **low chance to recover** and a **very high chance to
+    make it worse** (proposal: 10% recover, 60% worse, 30% no change); this **replaces** the earlier "a trusted
+    leader shouting his name may clear Stiffness". Proposal: six steps, about one minute, from iCOVER: **look him
+    over** (not wounded; empty eyes, stiff, no answer) → **reach him** (eye level, grip his arm, say his name) →
+    **give your word** (*"I won't leave you"*; stronger if rank is equal or higher, or he trusts the helper) →
+    **ask plain things** (*"Who am I? What is in your hand?"*) → **before, now, next** → **give one task**
+    (*"Pick up the spear!"*); two failed tries → take him away from the fight. Advanced strategy (proposal): **Rest
+    Behind the Line** (BICEPS: short, at once, near his unit, expect recovery, simple needs, watched).
+    **The steps are separate actions (owner, 2027-01-02, option b):** new actions such as **`examine`** and
+    **`promise`**, which other works will use too (the helper does the steps one by one).
     New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
     experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
     goal, window, path roll.
@@ -934,6 +947,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2027-01-02:** Q14 part: Sad level 3 also shows crying (grief, after the battle); the player always gets a
   chance (at least 20%) to break free from a freeze, rewarded as holding; he can build a hero at creation; no
   Legend / Real setting (owner accepted).
+
+- **2027-01-02:** Q14 part: a **strategy skill** to recover others from Stiffness or Dissociation (modern PCCC /
+  iCOVER, a medieval name); untrained yelling, shaking or comforting: low chance to recover, very high chance to
+  make it worse; the six steps are **separate actions** (`examine`, `promise`, …), used by other works too (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

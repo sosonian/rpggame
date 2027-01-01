@@ -465,6 +465,11 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-02) Q14 part: Sad level 3 also shows crying (grief, after the battle); the player always
     gets a chance (at least 20%) to break free, rewarded as holding (Hero of a battle); builds a hero at creation;
     no Legend / Real setting (owner accepted)
+  - [x] **Solved** (2027-01-02) Q14 part: a **strategy skill** (modern PCCC / iCOVER) to recover others from
+    Stiffness or Dissociation; untrained yelling, shaking, comforting: low chance to recover, very high chance of
+    worse; the steps are **separate actions** (`examine`, `promise`…) used by other works too (owner)
+  - [ ] Q14 the strategy skill's details: name (Steadying the Shaken?), six steps, numbers (10% / 60%), success
+    numbers, the new actions list, Rest Behind the Line (proposals)
   - [ ] Q14 **next:** the two intents *find comfort* and *understand what happened* (owner's idea: "what happened
     to me?"), proposals saved in A20 Q14: use them?
   - [ ] Q14 the details (proposals): window 7 / 30 days; ×2
