@@ -462,7 +462,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-02) Q14 part: **in-battle trauma responses** (Fight, Flight, Freeze, Fawn): Stiffness
     50% for the inexperienced (crying = Afraid level 3); Dissociation (flight, reflex fight, surrender); both in the
     **Event state** group; chances by experience and traits, ways out, rout spreading, after-effects (owner)
-  - [ ] Q14 the player and trauma responses (most players want to be a hero); does Sad level 3 also show crying?
+  - [x] **Solved** (2027-01-02) Q14 part: Sad level 3 also shows crying (grief, after the battle); the player always
+    gets a chance (at least 20%) to break free, rewarded as holding (Hero of a battle); builds a hero at creation;
+    no Legend / Real setting (owner accepted)
   - [ ] Q14 **next:** the two intents *find comfort* and *understand what happened* (owner's idea: "what happened
     to me?"), proposals saved in A20 Q14: use them?
   - [ ] Q14 the details (proposals): window 7 / 30 days; ×2

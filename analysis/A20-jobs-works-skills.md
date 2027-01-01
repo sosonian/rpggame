@@ -694,7 +694,19 @@ A character **cannot do a work he does not know.** He knows a work by:
       Stress is morale in Chapter 1). **After:** Freeze, Flight or Fawn make the after-fight roll **worse** and give
       the memory a reason (*"I froze while Tom died"*); Flight = desertion (shame, punishment); Fawn = prisoner
       (ransom, questioning, changing sides); Fight by reflex may count as holding (a hero by accident).
-    - Open: whether Sad level 3 also shows crying; **the player** (most want to be a hero).
+    - **Sad level 3 also shows crying** (owner accepted, 2027-01-02), at another time and for another reason: in the
+      battle it is fear (Afraid 3: shaking, sobbing, unable to move); after it, grief (Sad 3: quiet tears at the
+      grave). The emotion's **reason** tells others which.
+    - **The player (owner accepted, 2027-01-02):** the same rules, but a real hero feels fear and acts anyway:
+      1. If he freezes, he always gets a **chance to break free**: one or two options by chance (*"Breathe… look at
+         the banner"*, *"Grab Tom's spear"*); success by his traits, **never below 20%**, higher with Brave,
+         Blooded or a trusted leader near.
+      2. **Breaking free** counts as **holding**, with a bonus: courage rises, a better chance of **Hero of a
+         battle**, and reputation from those who saw it.
+      3. If he fails, the normal rules apply (freeze, flight, surrender); one life, no second try.
+      4. He can **build a hero at creation**: background and traits (an old soldier's son, Blooded, Brave) lower
+         the chance to freeze.
+      A "Legend / Real" setting (the player's fear chances halved) was offered and **not chosen**.
     New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
     experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
     goal, window, path roll.
@@ -918,6 +930,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2027-01-02:** Q14 part: **in-battle trauma responses** (Fight, Flight, Freeze, Fawn): Stiffness 50% for the
   inexperienced, crying = Afraid level 3; Dissociation (flight, reflex fight, surrender); both in the **Event
   state** group; chances, ways out, rout spreading and after-effects accepted (owner).
+
+- **2027-01-02:** Q14 part: Sad level 3 also shows crying (grief, after the battle); the player always gets a
+  chance (at least 20%) to break free from a freeze, rewarded as holding; he can build a hero at creation; no
+  Legend / Real setting (owner accepted).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
