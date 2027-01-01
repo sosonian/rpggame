@@ -645,6 +645,25 @@ A character **cannot do a work he does not know.** He knows a work by:
     front of them: it matches the real world (so the high chance, e.g. 91% for a 17-year-old, is right). But
     **not all become Craven**: some become **Craven**, some **Cold**, some a **violence-hater**. How the break picks
     the change is open (proposal in chat: one roll by his traits, like the Socializing chances table).
+    **The owner's change to the steps (2027-01-01):** when a hard moment **breaks** him at **large** or **turning
+    point** size:
+    1. **It becomes a memory that never fades** (MEMORIES.md already has "Life-changing: almost never fades").
+    2. **It gives him a life goal** (A12 §3.9; the owner's word is *life goal*, not *job*): **revenge** if his lover
+       was killed; **become a powerful man** if the lord took his parents' farm; **never be cheated again** if he
+       lost all his savings to a cheat.
+    3. **A period of vulnerability:** for a while he is **changed more easily by the people he looks up to**.
+       After the first battle most of the militia are afraid, but if their leader, **trusted** by his soldiers,
+       makes a speech to encourage them, they may pull themselves together again.
+    Proposals (not decided): the life goal is **certain at a turning point** and uses A12's **60%** after a large
+    break (so life goals stay few); the window lasts **7 days** (large) or **30 days** (turning point); changes
+    from people he looks up to (high opinion and trust) are **×2** in it; a new group action **`rally`**
+    (Socializing): each listener's chance by the leader's Socializing level, the listener's trust in him and his
+    fame; success = courage +10 (×2 in the window); it works both ways (a Cold sergeant pushes towards Cold, a
+    gentle priest towards the violence-hater path). The break's path roll (Craven, Cold, violence-hater, rage) gives
+    the first direction; the window can change it.
+    New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
+    experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
+    goal, window, path roll.
 15. ~~**Self-recognition details** (§4.4a)~~: **Decided 2026-12-31:** titles **depend on the job**, no fixed maximum,
     at most **3** in common knowledge; posts are memories **and** identification documents; only **known** titles;
     effects follow the step; praise counted by the **receiver's traits**; **love bias** (lover +20, friend +10,
@@ -851,6 +870,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-01:** Q14 part: most young people are changed by their first battle; the change differs: Craven,
   Cold, or a violence-hater (owner).
+
+- **2027-01-01:** Q14 part: a large or turning-point break gives a **memory that never fades**, a **life goal**
+  (not "job"), and a **period of vulnerability** in which the people he looks up to change him more easily (a
+  trusted leader's speech can steady afraid militia) (owner). Numbers and `rally` are proposals.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

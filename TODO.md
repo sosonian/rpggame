@@ -453,7 +453,12 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     **When** it is rolled is decided in A21 Q11 (one roll per person after each fight) (owner, 2026-12-18)
   - [x] **Solved** (2027-01-01) Q14 part: most young people are changed by their first battle (real); not all become
     Craven: some Craven, some Cold, some a violence-hater (owner)
-  - [ ] Q14 how a break picks the change (proposal: one roll by his traits, like the Socializing table)
+  - [x] **Solved** (2027-01-01) Q14 part: a large or turning-point break gives a **memory that never fades**, a
+    **life goal** (A12), and a **period of vulnerability** (people he looks up to change him more easily; a trusted
+    leader's speech can steady the militia) (owner)
+  - [ ] Q14 the details (proposals): life goal certain at a turning point, 60% after large; window 7 / 30 days; ×2
+    from people he looks up to; the `rally` action; the paths table (Craven, Cold, violence-hater, rage) and the
+    violence-hater's name
   - [x] **Solved** (2026-12-31) part of Q15: titles **depend on the job**; posts kept in memory **and** as an
     **identification document**, so he knows title from post (owner, A20 §4.4a)
   - [x] **Solved** (2026-12-31) part of Q15: **no fixed maximum**; common knowledge holds **at most 3** titles per
