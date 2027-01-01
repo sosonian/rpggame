@@ -430,7 +430,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q12 the rest (**later, after Chapter 1 is published**, owner): the jump for rule-run and AI-played
     characters, skills and traits (proposals saved in A20 Q12)
   - [x] **Solved** (2027-01-01) Q13 part: **only the player** can have Chosen One, and only **by chance** (owner)
-  - [ ] Q13 the rest: when the chance comes (creation or play), how big, and does it do anything else?
+  - [x] **Solved** (2027-01-01) Q13 part: the chance comes **both** at character creation and, rarely, in play
+    (owner)
+  - [ ] Q13 the rest: how big are the chances, and does it do anything else?
   - [ ] Q14 detecting a hard moment by rules: tagged outcomes (kind, size); who lived, saw, heard it; the A09 spill
     roll decides "broken"; one hard moment per person per battle? (proposal, A20 §4.2). The tagging base is
     accepted; known event types moved to [A21](analysis/A21-default-knowledge-and-known-events.md) (owner, 2026-12-17)
