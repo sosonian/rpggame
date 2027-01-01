@@ -424,7 +424,10 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     personality; confused perception; AI-played first; tone); the **player** can have it too (owner)
   - [x] **Solved** (2027-01-01) Q11 the rest: the list of works (Soldiering, Crafts, Land, Trade, Social, Care,
     Office, Shadow, Faith); Fighting = one work plus weapon know-how skills (option C) (owner). **Q11 decided**
-  - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
+  - [x] **Solved** (2027-01-01) Q12 part: at the jump the **player** goes on building his character with options,
+    like the character creation, limited by what he experienced in Chapter 1 (owner)
+  - [ ] Q12 the rest (**later, after Chapter 1 is published**, owner): the jump for rule-run and AI-played
+    characters, skills and traits (proposals saved in A20 Q12)
   - [ ] Q13 the trait **Chosen One**: what else does it do? Only the player?
   - [ ] Q14 detecting a hard moment by rules: tagged outcomes (kind, size); who lived, saw, heard it; the A09 spill
     roll decides "broken"; one hard moment per person per battle? (proposal, A20 §4.2). The tagging base is

@@ -601,6 +601,13 @@ A character **cannot do a work he does not know.** He knows a work by:
       spearman with a sword is clumsy but not helpless.
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
     did, plus a few skill chances?
+    **Partly decided 2027-01-01 (owner): the player** gets options at the jump, **like the character creation** of
+    Chapter 1: he goes on building his character years later, but **limited by and based on what the character
+    experienced in Chapter 1**. **The rest is left for later** (owner): Chapter 1 must be published first, "this
+    is the real deal". Saved proposals for then (not decided): rule-run characters take the work of their job or
+    post at the end of the chapter; AI-played ones from a short AI summary of their years; experience in one
+    calculation (main work at the default pace, side works 20%, unused works fade); one roll per skill whose level
+    he passed; skill experience +20 a year for skills used; maybe trait-change rolls too.
 13. **The trait Chosen One** (§4.2): what else does it do, besides showing exact numbers? Can only the player have
     it?
 14. **Detecting a hard moment by rules** (§4.2, proposal): outcomes tagged with kind and size in the data; the
@@ -786,6 +793,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-01:** Q11 the rest: the list of works accepted; **Fighting** = one work plus weapon know-how skills
   (option C) (owner). **Q11 is now decided.**
+
+- **2027-01-01:** Q12 part: at the jump the **player** goes on building his character with options, like the
+  character creation, limited by what he experienced in Chapter 1; the rest **after Chapter 1 is published**
+  (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
