@@ -243,8 +243,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
      reactions: an all-top character may **not** have a great, touching story, and is **not always welcome** to
      other characters (e.g. Jealous, Envious, suspicious).
   4. There are **hidden attributes**, not shown to the player.
-  5. **Chosen One** (A20 Q13, 2027-01-01): if the random total lands at the very top or the very bottom (e.g. of 90:
-     85–90 or 5–10), a **1% chance** of the trait Chosen One.
+  5. **Chosen One** (A20 Q13, 2027-01-01): only if the random total lands at the very top or the very bottom can
+     the player get the trait Chosen One.
   6. **The total is rolled once, evenly** (owner, 2027-01-01), from 0 to a maximum **not yet decided** (90 was an
      example). Chosen One aims at **1 in 100 players overall**: bands = the top and bottom **2.5%** of the range,
      **20%** chance inside (owner).
@@ -437,8 +437,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-01) Q13 part: **only the player** can have Chosen One, and only **by chance** (owner)
   - [x] **Solved** (2027-01-01) Q13 part: the chance comes **both** at character creation and, rarely, in play
     (owner)
-  - [x] **Solved** (2027-01-01) Q13 part: at creation a **1% chance** only if the attribute total lands in the top
-    or bottom band; the total is rolled once, evenly (maximum not decided); aim **1 in 100 players overall**
+  - [x] **Solved** (2027-01-01) Q13 part: at creation a chance only if the attribute total lands in the top or
+    bottom band (first 1% inside, then corrected to 1 in 100 overall); the total is rolled once, evenly (maximum not decided); aim **1 in 100 players overall**
     (owner)
   - [x] **Solved** (2027-01-01) Q13 part: **narrow bands**: top and bottom 2.5% of the range, 20% chance inside
     (1 in 100 overall) (owner)

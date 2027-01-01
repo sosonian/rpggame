@@ -614,7 +614,7 @@ A character **cannot do a work he does not know.** He knows a work by:
     not sure (owner). **When (owner, 2027-01-01): both**: a small chance at **character creation**, and a rare
     chance **during play** (e.g. surviving a very hard moment, a strange dream at a shrine, meeting a mystic).
     **At creation (owner, 2027-01-01):** only a player whose random **total of attribute points** (TODO §1f) lands
-    at the **very top or the very bottom** gets a **1% chance**. E.g. if the total can be up to 90: the top band
+    at the **very top or the very bottom** gets a chance (first said 1%; corrected below). E.g. if the total can be up to 90: the top band
     is **85–90**, the bottom band **5–10**. So both the luckiest and the unluckiest start can be "chosen".
     **Corrected (owner, 2027-01-01):** the aim is **1 in 100 players overall**. The total is **rolled once,
     evenly**, from 0 to the maximum; **the maximum is not decided** (90 was only an example). So the bands and the
