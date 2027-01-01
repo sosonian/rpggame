@@ -613,7 +613,10 @@ A character **cannot do a work he does not know.** He knows a work by:
     **Partly decided 2027-01-01:** **only the player** can have it, and only **by chance**: he **might** get it, it is
     not sure (owner). **When (owner, 2027-01-01): both**: a small chance at **character creation**, and a rare
     chance **during play** (e.g. surviving a very hard moment, a strange dream at a shrine, meeting a mystic).
-    Still open: how big the chances are, and whether it does anything else ((a) nothing, (b) a price, (c) a story
+    **At creation (owner, 2027-01-01):** only a player whose random **total of attribute points** (TODO §1f) lands
+    at the **very top or the very bottom** gets a **1% chance**. E.g. if the total can be up to 90: the top band
+    is **85–90**, the bottom band **5–10**. So both the luckiest and the unluckiest start can be "chosen".
+    Still open: the chance during play, and whether it does anything else ((a) nothing, (b) a price, (c) a story
     meaning).
 14. **Detecting a hard moment by rules** (§4.2, proposal): outcomes tagged with kind and size in the data; the
     rules find who lived, saw or heard it; the A09 spill roll decides "broken"; **one hard moment per person per
@@ -809,6 +812,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-01:** Q13 part: the chance for Chosen One comes **both** at character creation and, rarely, during
   play (owner).
+
+- **2027-01-01:** Q13 part: at creation, a **1% chance** of Chosen One only if the random attribute total lands in
+  the **top or bottom band** (e.g. of 90: 85–90 or 5–10) (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

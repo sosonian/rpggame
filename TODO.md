@@ -243,6 +243,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
      reactions: an all-top character may **not** have a great, touching story, and is **not always welcome** to
      other characters (e.g. Jealous, Envious, suspicious).
   4. There are **hidden attributes**, not shown to the player.
+  5. **Chosen One** (A20 Q13, 2027-01-01): if the random total lands at the very top or the very bottom (e.g. of 90:
+     85–90 or 5–10), a **1% chance** of the trait Chosen One.
 - **Also to decide here:** age at start (16+; sex-related content only if 18+ and chosen, A15), man or woman,
   starting position (STORY.md §2), looks (a top level such as **Beautiful**, A15 §4.5), traits, the attraction
   preference and hidden desire (A14).
@@ -432,7 +434,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-01) Q13 part: **only the player** can have Chosen One, and only **by chance** (owner)
   - [x] **Solved** (2027-01-01) Q13 part: the chance comes **both** at character creation and, rarely, in play
     (owner)
-  - [ ] Q13 the rest: how big are the chances, and does it do anything else?
+  - [x] **Solved** (2027-01-01) Q13 part: at creation a **1% chance** only if the attribute total lands in the top
+    or bottom band (e.g. of 90: 85–90 or 5–10) (owner)
+  - [ ] Q13 the rest: the chance during play; does it do anything else?
   - [ ] Q14 detecting a hard moment by rules: tagged outcomes (kind, size); who lived, saw, heard it; the A09 spill
     roll decides "broken"; one hard moment per person per battle? (proposal, A20 §4.2). The tagging base is
     accepted; known event types moved to [A21](analysis/A21-default-knowledge-and-known-events.md) (owner, 2026-12-17)
