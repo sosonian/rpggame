@@ -422,7 +422,8 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-01) Q11 part: **Dissociative Identity**: all seven proposals (own trait sets, shared
     body and skills; birth or a 5% split at extreme hurt; switching by Stress and stimulus; memories tagged by
     personality; confused perception; AI-played first; tone); the **player** can have it too (owner)
-  - [ ] Q11 the rest: the full list of works; Fighting one work or one per weapon?
+  - [x] **Solved** (2027-01-01) Q11 the rest: the list of works (Soldiering, Crafts, Land, Trade, Social, Care,
+    Office, Shadow, Faith); Fighting = one work plus weapon know-how skills (option C) (owner). **Q11 decided**
   - [ ] Q12 the time jump between chapters: years of experience added at once, plus a few skill chances?
   - [ ] Q13 the trait **Chosen One**: what else does it do? Only the player?
   - [ ] Q14 detecting a hard moment by rules: tagged outcomes (kind, size); who lived, saw, heard it; the A09 spill

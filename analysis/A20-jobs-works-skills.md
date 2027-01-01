@@ -512,8 +512,9 @@ A character **cannot do a work he does not know.** He knows a work by:
       haggle, and senses roughly how low the seller can go (his floor, A18 §7.3).
     - **Advanced Appraising: *Connoisseur*** (needs Appraising 60): guesses within **±10%** (not ±30%), judges goods
       **close to** his own (all metalwork, not only swords), and has a good chance to spot **fakes**.
-11. **Which actions become works** (§4.8): `patrol`, `guard`, `hunt`, `work`, others?
-    **Partly decided 2026-12-31:** the **social actions** also get a **work** of their own, like *Schmoozing*,
+11. ~~**Which actions become works** (§4.8)~~: **Decided 2027-01-01:** the list of works below, with Socializing
+    and Trading; **Fighting** is one work plus **weapon skills** (option C) (owner). The details:
+    **2026-12-31:** the **social actions** also get a **work** of their own, like *Schmoozing*,
     because many careers live by it (owner's examples: PR, a prostitute; in the game: innkeeper, courtesan, envoy,
     priest, con man). **Decided 2026-12-31** (owner):
     - **Name: Socializing.**
@@ -576,8 +577,28 @@ A character **cannot do a work he does not know.** He knows a work by:
        takes control (the other personality is played for him), and he may lose an evening and learn later what
        "the other one" did.
     7. **Tone:** written with care, as a way a hurt person survives, not as a "madman" or "evil twin" trick.
-    Still open: the full list of works (the table proposed in chat: Soldiering, Crafts, Land, Trade, Care, Office,
-    Shadow, Faith), and whether Fighting is one work or one per weapon.
+    **The list of works (owner accepted, 2027-01-01):**
+
+    | Group | Works | Actions inside |
+    |---|---|---|
+    | **Soldiering** | Patrol, Guard, Scout, Escort, **Fighting** | `patrol`; `guard`, `watch`; `scout`; `escort`; `attack`, `brawl`, `challenge`, `ambush` (`train` also gives Fighting experience) |
+    | **Crafts** | One work per craft: Smithing, Carpentry, Baking, Tailoring… | `make`, `repair` with that craft's recipes |
+    | **Land** | Farming, Animal keeping, Hunting, Fishing, Gathering | `farm`, `tend_animals`, `hunt`, `fish`, `gather` |
+    | **Trade** | **Trading** (Q10) | `buy`, `sell`, `barter` |
+    | **Social** | **Socializing** (above) | the social actions listed above |
+    | **Care** | Healing | `treat` |
+    | **Office** | Tax collecting, Keeping order, Messenger | `collect_tax`; `arrest`; `deliver` |
+    | **Shadow** | Thieving, Spying | `steal`, `break_in`, `sneak`, `hide`; `follow`, `eavesdrop`, `search` |
+    | **Faith** | Priestly duties | `pray` and the faith actions (A10) |
+
+    - **Not works:** daily life (`eat`, `sleep`, `go_to`, `rest`, `relax`, `recall`).
+    - **One action can belong to several works** (`make` in Smithing and Carpentry; `watch` in Guard and Spying);
+      the experience goes to the work he is doing at the time.
+    - **`work` becomes "do a work"**: he picks which work (*"patrol the walls"*, *"run my stall"*). A narrow work
+      given by an order (*defend the wall*, Q8) belongs to its group.
+    - **Fighting (option C, owner 2027-01-01):** **one work, Fighting** (general fighting sense), **plus know-how
+      skills per weapon** (*Sword*, *Spear*, *Bow*, *Axe*…), each with its own skill experience (A19 §4.9). A veteran
+      spearman with a sword is clumsy but not helpless.
 12. **The time jump between chapters** (§4.2): experience of the years that passed is added at once, by the work he
     did, plus a few skill chances?
 13. **The trait Chosen One** (§4.2): what else does it do, besides showing exact numbers? Can only the player have
@@ -762,6 +783,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-01:** Q11 part: **Dissociative Identity**: all seven proposals accepted; the **player** can have it
   too (the game takes control during a switch) (owner).
+
+- **2027-01-01:** Q11 the rest: the list of works accepted; **Fighting** = one work plus weapon know-how skills
+  (option C) (owner). **Q11 is now decided.**
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
