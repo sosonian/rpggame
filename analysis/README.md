@@ -46,6 +46,7 @@ WARFARE.md, ITEMS.md) hold only the **agreed design**.
 | A19 | [The skill system: know-how, strategies and perks learned by work](A19-skill-system.md) | 2026-12-14 | **Draft** | — |
 | A20 | [Jobs, works and skills: the job system re-designed](A20-jobs-works-skills.md) | 2026-12-14 | **Draft** | — |
 | A21 | [Default knowledge and known events](A21-default-knowledge-and-known-events.md) | 2026-12-17 (updated 2026-12-31) | Final (§10 opened, Draft) | EVENTS.md §1.8, MEMORIES.md §1.1, TRAITS.md §2.6, IDEAS.md §3.6, PLAN.md §6.11, WARFARE.md §4.1, §4.7, §4.9 |
+| A22 | [Battle and fighting: fear in battle, steadying the shaken, and how fights play](A22-battle-and-fighting.md) | 2027-01-02 | **Draft** | — |
 
 ## Template for a new report
 

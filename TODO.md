@@ -1,6 +1,6 @@
 # To-do: questions not decided yet
 
-The owner's list of open questions from the analysis reports. Updated: **2027-01-01**.
+The owner's list of open questions from the analysis reports. Updated: **2027-01-02**.
 
 - `[ ]` = still open. `[x] **Solved**` = decided (with the date and the answer).
 - When a question is decided, it is marked here **and** recorded in its report.
@@ -282,15 +282,48 @@ Each idea will get its own analysis report (Draft) when the owner asks.
 ### 4. Design the battle system
 - [ ] Continue the battle design in [WARFARE.md](WARFARE.md) (status: in progress). An analysis report where
   options need comparing.
+- [x] **Solved** (2027-01-02): report opened: [A22 — Battle and fighting](analysis/A22-battle-and-fighting.md)
+  (Draft). The battle parts of A20 Q14 and the open questions below moved there (owner).
+- **A22 decided so far** (moved from A20 Q14):
+  - [x] **Solved** (2027-01-02) **in-battle trauma responses** (Fight, Flight, Freeze, Fawn): Stiffness
+    50% for the inexperienced (crying = Afraid level 3); Dissociation (flight, reflex fight, surrender); both in the
+    **Event state** group; chances by experience and traits, ways out, rout spreading, after-effects (owner)
+  - [x] **Solved** (2027-01-02) Sad level 3 also shows crying (grief, after the battle); the player always
+    gets a chance (at least 20%) to break free, rewarded as holding (Hero of a battle); builds a hero at creation;
+    no Legend / Real setting (owner accepted)
+  - [x] **Solved** (2027-01-02) a **strategy skill** (modern PCCC / iCOVER) to recover others from
+    Stiffness or Dissociation; untrained yelling, shaking, comforting: low chance to recover, very high chance of
+    worse; the steps are **separate actions** (`examine`, `promise`…) used by other works too (owner)
+  - [x] **Solved** (2027-01-02) name **Steadying the Shaken**; it **creates a plan** for the steps (pause
+    and resume, slip into habit); new actions `examine`, `hold`, `promise`, `yell`, `shake`; questions as talk
+    options (owner)
+  - [x] **Solved** (2027-01-02) two types of strategy (a better choice, a plan; A19 §4.4.1); Steadying
+    the Shaken: **`examine` first** (wounded or Stiff?), then **five steps**; each finished step raises the chance to
+    recover, **at most 60%** (owner)
+  - [x] **Solved** (2027-01-02) **every step rolls once** with the chance built so far (owner)
+  - [x] **Solved** (2027-01-02) 60% is the top for the **whole try**, even with trust: +4.5% per step done
+    well; "give your word" +9% with trust or an equal or higher rank (52% / 62% for a perfect try) (owner)
+  - [x] **Solved** (2027-01-02) the rest of the skill's numbers (clumsy +1.5%, done well 50% + exp × 0.5,
+    under fire ×0.75, untrained 10 / 60 / 30, two tries, then away from the fight) (owner)
+  - [x] **Solved** (2027-01-02) **without the skill**: the step actions are open but shown only by chance
+    (ACTIONS §2.4); any correct step still gives a chance to recover (half: +2.25%); doing them may teach the skill
+    (owner)
+- **A22 still open** ([A22 §6](analysis/A22-battle-and-fighting.md)):
+  - [ ] Q1 Rest Behind the Line (the advanced strategy): use it (after-fight roll ×0.7, recovery ×2)?
+  - [ ] Q2 the break paths (Craven, Cold, violence-hater, rage) and a name for the violence-hater
+  - [ ] Q3 the leader's speech `rally`
+  - [ ] Q4 Dissociation's chance: 15%?
+  - [ ] Q5 who knows Steadying the Shaken in Chapter 1 (a few; opened by Fighting or Healing, or taught)
+  - [ ] Q6 the fighting questions below (A22 §4.6)
 - **Already decided** ([WARFARE.md §1](WARFARE.md)):
   - battles run in real time, on the same map;
   - a 2D prototype, 2.5D in the final game;
   - the player is always one person;
   - melee and ranged attacks;
   - Chapter 1 ends with about 300–400 men in total.
-- **Open questions** ([WARFARE.md §8](WARFARE.md)):
+- **Open questions** ([WARFARE.md §8](WARFARE.md); analysed in [A22 §4.6](analysis/A22-battle-and-fighting.md)):
   - [ ] Q1 Controls in battle: mouse, keyboard, or both?
-  - [ ] Q2 How deadly for the player? Knocked down, rescued or captured instead of dying?
+  - [ ] Q2 How deadly for the player? (~~knocked down or killed~~: decided, WARFARE decision 13) How often a hit kills?
   - [ ] Q3 How detailed is melee: facing, formations, blocking and dodging, or simpler?
   - [ ] Q4 Equipment, machines and items in the Chapter 1 battle? Horses?
   - [ ] Q5 Pause or slow time in battle?
@@ -299,6 +332,7 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q8 Can the player change role during a battle?
   - [ ] Q9 Duels between named characters: same system or a special one?
   - [ ] Q10 Civilian roles: real-time actions, short choice events, or both?
+  - [ ] Q11 Fatigue: how running, fighting and heavy armour tire soldiers (WARFARE §4.4, TBD)
 - **Links to check:**
   - ~~morale~~: **Stress replaces morale** (owner, 2026-12-18, WARFARE.md decision 11); still to check: the A09
     outcome spill (for example, being maimed in battle);
@@ -459,35 +493,11 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-01) Q14 part: life goal certain at a turning point, 60% after a large break (option b)
     (owner)
   - [x] **Solved** (2027-01-01) Q14 part: in the window the character also **seeks help himself** (owner)
-  - [x] **Solved** (2027-01-02) Q14 part: **in-battle trauma responses** (Fight, Flight, Freeze, Fawn): Stiffness
-    50% for the inexperienced (crying = Afraid level 3); Dissociation (flight, reflex fight, surrender); both in the
-    **Event state** group; chances by experience and traits, ways out, rout spreading, after-effects (owner)
-  - [x] **Solved** (2027-01-02) Q14 part: Sad level 3 also shows crying (grief, after the battle); the player always
-    gets a chance (at least 20%) to break free, rewarded as holding (Hero of a battle); builds a hero at creation;
-    no Legend / Real setting (owner accepted)
-  - [x] **Solved** (2027-01-02) Q14 part: a **strategy skill** (modern PCCC / iCOVER) to recover others from
-    Stiffness or Dissociation; untrained yelling, shaking, comforting: low chance to recover, very high chance of
-    worse; the steps are **separate actions** (`examine`, `promise`…) used by other works too (owner)
-  - [x] **Solved** (2027-01-02) Q14 part: name **Steadying the Shaken**; it **creates a plan** for the steps (pause
-    and resume, slip into habit); new actions `examine`, `hold`, `promise`, `yell`, `shake`; questions as talk
-    options (owner)
-  - [x] **Solved** (2027-01-02) Q14 part: two types of strategy (a better choice, a plan; A19 §4.4.1); Steadying
-    the Shaken: **`examine` first** (wounded or Stiff?), then **five steps**; each finished step raises the chance to
-    recover, **at most 60%** (owner)
-  - [x] **Solved** (2027-01-02) Q14 part: **every step rolls once** with the chance built so far (owner)
-  - [x] **Solved** (2027-01-02) Q14 part: 60% is the top for the **whole try**, even with trust: +4.5% per step done
-    well; "give your word" +9% with trust or an equal or higher rank (52% / 62% for a perfect try) (owner)
-  - [x] **Solved** (2027-01-02) Q14 part: the rest of the skill's numbers (clumsy +1.5%, done well 50% + exp × 0.5,
-    under fire ×0.75, untrained 10 / 60 / 30, two tries, then away from the fight) (owner)
-  - [x] **Solved** (2027-01-02) Q14 part: **without the skill**: the step actions are open but shown only by chance
-    (ACTIONS §2.4); any correct step still gives a chance to recover (half: +2.25%); doing them may teach the skill
-    (owner)
-  - [ ] Q14 Rest Behind the Line, the advanced strategy (proposal)
+  - [x] **Moved** (2027-01-02) the battle parts of Q14 (trauma responses, Steadying the Shaken, Rest Behind the
+    Line, break paths, `rally`) → [A22](analysis/A22-battle-and-fighting.md), see section 4 (owner)
   - [ ] Q14 **next:** the two intents *find comfort* and *understand what happened* (owner's idea: "what happened
     to me?"), proposals saved in A20 Q14: use them?
-  - [ ] Q14 the details (proposals): window 7 / 30 days; ×2
-    from people he looks up to; the `rally` action; the paths table (Craven, Cold, violence-hater, rage) and the
-    violence-hater's name
+  - [ ] Q14 the details (proposals): window 7 / 30 days; ×2 from people he looks up to
   - [x] **Solved** (2026-12-31) part of Q15: titles **depend on the job**; posts kept in memory **and** as an
     **identification document**, so he knows title from post (owner, A20 §4.4a)
   - [x] **Solved** (2026-12-31) part of Q15: **no fixed maximum**; common knowledge holds **at most 3** titles per

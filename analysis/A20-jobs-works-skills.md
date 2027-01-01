@@ -644,7 +644,7 @@ A character **cannot do a work he does not know.** He knows a work by:
     **2027-01-01 (owner):** **most young people are changed by their first battle** when they see others die in
     front of them: it matches the real world (so the high chance, e.g. 91% for a 17-year-old, is right). But
     **not all become Craven**: some become **Craven**, some **Cold**, some a **violence-hater**. How the break picks
-    the change is open (proposal in chat: one roll by his traits, like the Socializing chances table).
+    the change is open: now in [A22 §4.4](A22-battle-and-fighting.md) (the break paths).
     **The owner's change to the steps (2027-01-01):** when a hard moment **breaks** him at **large** or **turning
     point** size:
     1. **It becomes a memory that never fades** (MEMORIES.md already has "Life-changing: almost never fades").
@@ -657,11 +657,8 @@ A character **cannot do a work he does not know.** He knows a work by:
     **Life goal (owner, 2027-01-01, option b, the current A12 design):** **certain at a turning point**; A12's
     **60%** after a large break (so life goals stay few); if he already has one, A12's rule to change it applies.
     Proposals (not decided): the window lasts **7 days** (large) or **30 days** (turning point); changes
-    from people he looks up to (high opinion and trust) are **×2** in it; a new group action **`rally`**
-    (Socializing): each listener's chance by the leader's Socializing level, the listener's trust in him and his
-    fame; success = courage +10 (×2 in the window); it works both ways (a Cold sergeant pushes towards Cold, a
-    gentle priest towards the violence-hater path). The break's path roll (Craven, Cold, violence-hater, rage) gives
-    the first direction; the window can change it.
+    from people he looks up to (high opinion and trust) are **×2** in it. The leader's speech (**`rally`**) and the
+    break's path roll are in [A22 §4.4–§4.5](A22-battle-and-fighting.md); the window can change the path.
     **The character seeks help himself (owner, 2027-01-01);** proposals saved (not decided):
     - **Intent "find comfort"** (A12 intent): each day in the window a chance to act on it (50%; Gregarious 70%,
       Shy 30%, Proud 20%). Traits pick where: the person he looks up to or loves (`talk_to`, new action
@@ -678,74 +675,9 @@ A character **cannot do a work he does not know.** He knows a work by:
       path, a better-self life goal; *"a traitor opened the gate"* → a story hook. **Answers can be false**
       (rumour, a lie, a Schemer): stored as **perception**. The unfading memory keeps a **reason**, and a new
       reason later **reinterprets** it. Others may ask the player *"Was it my fault?"*.
-    **In-battle trauma responses (owner, 2027-01-02; the real-world four responses: Fight, Flight, Freeze,
-    Fawn):** when someone **sees a teammate killed** in battle and has **no fighting or battle experience**:
-    - **50%** gain **Stiffness** (Freeze): he can't do anything; he may also cry (**crying** = a visible sign of
-      **Afraid level 3**, owner).
-    - A **smaller chance** (proposal 15%) of **Dissociation**, then a second roll for its form: most **run from the
-      battlefield** (Flight, `desert`) and ignore every command; some **fight by conditioned reflex** (Fight) and
-      ignore every command; some **surrender** (Fawn).
-    - **Stiffness and Dissociation go into the Event state group** (TRAITS §2.6): removed when the battle is over.
-    - **Accepted proposals (owner, 2027-01-02):** the roll is **immediate** (not the after-fight roll); chances ×
-      Blooded 0.5, Battle-hardened 0.25, Veteran 0.1, Brave 0.5, Craven 1.5, young 1.3; the form: Craven or
-      Cautious → Flight, Impulsive, Vengeful or Cruel → Fight, Humble, Trusting or Shy → Fawn. **Ways out:** a
-      trusted leader shouting his name or a friend grabbing him may clear Stiffness; a wound or an enemy in front
-      of him may turn Freeze into Flight or Fight; **seeing others run raises the chance** for those near (a rout;
-      Stress is morale in Chapter 1). **After:** Freeze, Flight or Fawn make the after-fight roll **worse** and give
-      the memory a reason (*"I froze while Tom died"*); Flight = desertion (shame, punishment); Fawn = prisoner
-      (ransom, questioning, changing sides); Fight by reflex may count as holding (a hero by accident).
-    - **Sad level 3 also shows crying** (owner accepted, 2027-01-02), at another time and for another reason: in the
-      battle it is fear (Afraid 3: shaking, sobbing, unable to move); after it, grief (Sad 3: quiet tears at the
-      grave). The emotion's **reason** tells others which.
-    - **The player (owner accepted, 2027-01-02):** the same rules, but a real hero feels fear and acts anyway:
-      1. If he freezes, he always gets a **chance to break free**: one or two options by chance (*"Breathe… look at
-         the banner"*, *"Grab Tom's spear"*); success by his traits, **never below 20%**, higher with Brave,
-         Blooded or a trusted leader near.
-      2. **Breaking free** counts as **holding**, with a bonus: courage rises, a better chance of **Hero of a
-         battle**, and reputation from those who saw it.
-      3. If he fails, the normal rules apply (freeze, flight, surrender); one life, no second try.
-      4. He can **build a hero at creation**: background and traits (an old soldier's son, Blooded, Brave) lower
-         the chance to freeze.
-      A "Legend / Real" setting (the player's fear chances halved) was offered and **not chosen**.
-    **A strategy skill for recovering others (owner, 2027-01-02):** the modern *Psychological Combat Casualty
-    Care* (references/iCOVER.md), with a name that fits the late Middle Ages (proposal: **Steadying the Shaken**).
-    Who learns it knows how to bring others back from **Stiffness** or **Dissociation**. **Untrained help (owner):
-    yelling, shaking or comforting** a frozen person gives a **low chance to recover** and a **very high chance to
-    make it worse** (proposal: 10% recover, 60% worse, 30% no change); this **replaces** the earlier "a trusted
-    leader shouting his name may clear Stiffness". Proposal: six steps, about one minute, from iCOVER: **look him
-    over** (not wounded; empty eyes, stiff, no answer) → **reach him** (eye level, grip his arm, say his name) →
-    **give your word** (*"I won't leave you"*; stronger if rank is equal or higher, or he trusts the helper) →
-    **ask plain things** (*"Who am I? What is in your hand?"*) → **before, now, next** → **give one task**
-    (*"Pick up the spear!"*); two failed tries → take him away from the fight. Advanced strategy (proposal): **Rest
-    Behind the Line** (BICEPS: short, at once, near his unit, expect recovery, simple needs, watched).
-    **The steps are separate actions (owner, 2027-01-02, option b):** new actions such as **`examine`** and
-    **`promise`**, which other works will use too (the helper does the steps one by one).
-    **Decided 2027-01-02 (owner):** the name is **Steadying the Shaken**. The skill **creates a plan** (A08) for the
-    steps: the six steps in order, `done_when` = he is no longer Stiff; **paused, not deleted**, when danger
-    interrupts (back to the same step, or to *reach him* if too long passed); it ends early on success (then
-    *give one task*); a novice may **slip into the habit** before each step (A19: chosen 20% at first). **New
-    actions:** **`examine`** (look a person over), **`hold`** (physical contact, e.g. grip an arm), **`promise`**,
-    **`yell`** and **`shake`** (separate, because other works and situations use them too; used without the
-    skill they give the bad numbers). The plain questions and "before, now, next" are talk options inside
-    `talk_to` and `tell`. Plan strategies are a type of strategy: [A19 §4.4.1](A19-skill-system.md) (owner accepted).
-    **Changed (owner, 2027-01-02):** the first step (*look him over*) is **removed from the skill**. Instead, before
-    using the skill he **must `examine`** the person first, to tell whether he is **wounded** or **Stiff**. So the
-    plan has **five steps**: reach him → give your word → ask plain things → before, now, next → give one task.
-    **Each finished step raises the chance to recover**, up to at most **60%**. **Every step rolls once** (owner,
-    2027-01-02): after each step, one roll with the chance built so far; if he recovers, the plan ends there.
-    **60% is the top for the whole try** (owner, 2027-01-02, option b), **even with trust** (owner, option b):
-    each step done well adds **+4.5%**; **"give your word"** adds **double (+9%)** if the person **trusts** the
-    helper or the helper's **rank is equal or higher**. A perfect try: about **52%** without trust, about **62%**
-    with it. **Also accepted (owner, 2027-01-02):** a clumsy step +1.5%; a step is done well with 50% + skill
-    experience × 0.5 (at most 95%); under heavy fire each step ×0.75; untrained `yell` or `shake`: 10% recover, 60%
-    worse, 30% no change; a second try starts again at 0; after two failures he is taken away from the fight.
-    **Without the skill (owner, 2027-01-02, option b):** the actions are open to everyone, but the player sees them
-    only **by chance** (ACTIONS §2.4): the habits (`yell`, `shake`, soft comfort) score high in a panic, the step
-    options low (Patient, Cautious, Kind raise it; high Stress lowers it; a **memory of seeing** someone do it raises
-    it). A rule-run character without the skill has no plan, so the steps in order happen only by luck. **Anyone
-    who does one of the steps correctly still gets a chance to recover the person** (owner): each correct step
-    adds **half** (+2.25%; "give your word" with trust or rank +4.5%) and rolls once. Doing the steps gives a
-    chance to **learn the skill** (A19: by doing, by seeing).
+    **Moved to [A22](A22-battle-and-fighting.md) (owner, 2027-01-02):** the **in-battle trauma responses** (Fight,
+    Flight, Freeze, Fawn: Stiffness, Dissociation), the strategy skill **Steadying the Shaken** and **Rest Behind the
+    Line** (A22 §4.1–§4.3), the **break paths** (Craven, Cold, violence-hater, rage) and **`rally`** (A22 §4.4–§4.5).
     New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
     experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
     goal, window, path roll.
@@ -994,6 +926,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-02:** Q14 part: without the skill, the step actions are open but shown only by chance; **any correct
   step still gives a chance to recover** (half: +2.25%), and doing them may teach the skill (owner, option b).
+
+- **2027-01-02:** the battle parts of Q14 (trauma responses, Steadying the Shaken, Rest Behind the Line, break
+  paths, `rally`) **moved to [A22](A22-battle-and-fighting.md)** (owner). The general hard-moment rules stay here.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*
