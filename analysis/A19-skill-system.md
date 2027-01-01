@@ -114,6 +114,16 @@ businessmen choose better.
 This makes the game **show** that a character is experienced, without AI: an old trader runs his stall better than a
 new one. The player sees it too: a skilled seller's stall is full on the last day before the market.
 
+#### 4.4.1 Two types of strategy (owner accepted, 2027-01-02)
+
+| Type | What it does | Examples |
+|---|---|---|
+| **A better choice** | Replaces **one decision** with a better rule | *Stock until the next market day*; *Buy cheap after the harvest*; *Read the buyer* |
+| **A plan** | Creates an **A08 plan**: steps in order, with a `done_when` | *Steadying the Shaken* (A20 Q14); *Organize a patrol team* (choose men → set routes and times → send them → hear the reports); *Hold the shield wall* (form the line → lock shields → step together on the order) |
+
+Both follow the same rules: doubt at first (chosen 20%, rising to 90% with successes, §4.9), skill experience and
+advanced versions. For a **plan**, the doubt works **per step**: a novice may slip back into the habit halfway.
+
 ### 4.5 Skill trees: one skill needs another (owner's rule; example is a proposal)
 Example from the work *Smithing*:
 
@@ -230,6 +240,9 @@ gets better in weeks. So the player sees short-term progress in his skills.
   experience may teach an **advanced skill** (owner). Written into §4.3 and §4.9.
 - **2026-12-16:** **a skill is not limited to one work**, in **both** ways: it can be **learned** from several works,
   and once learned it can be **used** in any work where it fits (owner). Written into §3 and §4.2.
+
+- **2027-01-02:** **two types of strategy**: a **better choice** (one decision) and a **plan** (an A08 plan of steps;
+  the doubt works per step) (owner accepted; from A20 Q14, *Steadying the Shaken*). Written into §4.4.1.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

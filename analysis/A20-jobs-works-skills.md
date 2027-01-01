@@ -727,7 +727,11 @@ A character **cannot do a work he does not know.** He knows a work by:
     actions:** **`examine`** (look a person over), **`hold`** (physical contact, e.g. grip an arm), **`promise`**,
     **`yell`** and **`shake`** (separate, because other works and situations use them too; used without the
     skill they give the bad numbers). The plain questions and "before, now, next" are talk options inside
-    `talk_to` and `tell`.
+    `talk_to` and `tell`. Plan strategies are a type of strategy: [A19 §4.4.1](A19-skill-system.md) (owner accepted).
+    **Changed (owner, 2027-01-02):** the first step (*look him over*) is **removed from the skill**. Instead, before
+    using the skill he **must `examine`** the person first, to tell whether he is **wounded** or **Stiff**. So the
+    plan has **five steps**: reach him → give your word → ask plain things → before, now, next → give one task.
+    **Each finished step raises the chance to recover**, up to at most **60%**.
     New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
     experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
     goal, window, path roll.
@@ -962,6 +966,10 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-02:** Q14 part: **Steadying the Shaken** creates a plan for the steps (pause and resume, slip into
   habit); new actions `examine`, `hold`, `promise`, `yell`, `shake`; questions as talk options (owner).
+
+- **2027-01-02:** Q14 part: two types of strategy accepted (A19 §4.4.1); *look him over* removed from Steadying the
+  Shaken: he must **`examine`** first (wounded or Stiff?); five steps; each finished step raises the chance to
+  recover, **at most 60%** (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

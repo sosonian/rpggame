@@ -471,8 +471,11 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-02) Q14 part: name **Steadying the Shaken**; it **creates a plan** for the steps (pause
     and resume, slip into habit); new actions `examine`, `hold`, `promise`, `yell`, `shake`; questions as talk
     options (owner)
-  - [ ] Q14 the skill's numbers (untrained 10% recover / 60% worse; success 30% + exp × 0.6, ×1.2 trust or rank,
-    ×0.8 under fire) and Rest Behind the Line (proposals)
+  - [x] **Solved** (2027-01-02) Q14 part: two types of strategy (a better choice, a plan; A19 §4.4.1); Steadying
+    the Shaken: **`examine` first** (wounded or Stiff?), then **five steps**; each finished step raises the chance to
+    recover, **at most 60%** (owner)
+  - [ ] Q14 the skill's numbers (untrained 10% recover / 60% worse; how much each step adds; when the roll happens;
+    trust, rank, under fire) and Rest Behind the Line (proposals)
   - [ ] Q14 **next:** the two intents *find comfort* and *understand what happened* (owner's idea: "what happened
     to me?"), proposals saved in A20 Q14: use them?
   - [ ] Q14 the details (proposals): window 7 / 30 days; ×2
