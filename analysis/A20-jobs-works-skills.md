@@ -621,6 +621,10 @@ A character **cannot do a work he does not know.** He knows a work by:
     chance inside them must give 1% together (band share × chance inside = 1%). **Narrow bands (owner,
     2027-01-01):** the **top 2.5% and bottom 2.5% of the range** (5% of players), with a **20%** chance inside.
     With a maximum of 90: about 0–2 and 88–90.
+    **It has a small story meaning** (owner, 2027-01-01): he is "touched by fate" in the world. Proposal for what
+    that means in Chapter 1 (not decided): a **Mystic** or a priest who meets him has a chance to **sense**
+    something (*"There is something on you, child"*), which gives them a perception of him, not the truth; a few
+    story events (a dream, an omen) may react to it; it gives **no power** besides the sight of numbers.
     **How the player gains it during play is left for later**, maybe after Chapter 1 is published (owner,
     2027-01-01). Saved proposal: rare moments (near breaking, a dream at a shrine, a mystic, near death), about 1%
     each, at most once per chapter, shown by a short scene.
@@ -833,6 +837,8 @@ A character **cannot do a work he does not know.** He knows a work by:
 
 - **2027-01-01:** Q13 part: **narrow bands**: top and bottom **2.5%** of the range, **20%** chance inside, 1 in 100
   players overall (owner).
+
+- **2027-01-01:** Q13 part: Chosen One has a **small story meaning** (owner); what it is, is a proposal.
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

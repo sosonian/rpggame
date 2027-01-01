@@ -442,7 +442,9 @@ Each idea will get its own analysis report (Draft) when the owner asks.
     (owner)
   - [x] **Solved** (2027-01-01) Q13 part: **narrow bands**: top and bottom 2.5% of the range, 20% chance inside
     (1 in 100 overall) (owner)
-  - [ ] Q13 can the player refuse the sight, turn it on and off, or must he keep it? Does it do anything else?
+  - [x] **Solved** (2027-01-01) Q13 part: Chosen One has a **small story meaning** (owner)
+  - [ ] Q13 what the story meaning is (proposal: a Mystic or priest may sense it; a few events react; no power);
+    can the player refuse the sight, turn it on and off, or must he keep it?
   - [ ] Q13 later (maybe after Chapter 1 is published, owner): how the player gains Chosen One during play
   - [ ] Q13 the rest: the chance during play; does it do anything else?
   - [ ] Q14 detecting a hard moment by rules: tagged outcomes (kind, size); who lived, saw, heard it; the A09 spill
