@@ -720,6 +720,14 @@ A character **cannot do a work he does not know.** He knows a work by:
     Behind the Line** (BICEPS: short, at once, near his unit, expect recovery, simple needs, watched).
     **The steps are separate actions (owner, 2027-01-02, option b):** new actions such as **`examine`** and
     **`promise`**, which other works will use too (the helper does the steps one by one).
+    **Decided 2027-01-02 (owner):** the name is **Steadying the Shaken**. The skill **creates a plan** (A08) for the
+    steps: the six steps in order, `done_when` = he is no longer Stiff; **paused, not deleted**, when danger
+    interrupts (back to the same step, or to *reach him* if too long passed); it ends early on success (then
+    *give one task*); a novice may **slip into the habit** before each step (A19: chosen 20% at first). **New
+    actions:** **`examine`** (look a person over), **`hold`** (physical contact, e.g. grip an arm), **`promise`**,
+    **`yell`** and **`shake`** (separate, because other works and situations use them too; used without the
+    skill they give the bad numbers). The plain questions and "before, now, next" are talk options inside
+    `talk_to` and `tell`.
     New four steps (proposal): tag; find who it touches; roll the break; apply: not broken → trait and work
     experience; broken small or medium → the value turns; broken large or turning point → unfading memory, life
     goal, window, path roll.
@@ -951,6 +959,9 @@ A character **cannot do a work he does not know.** He knows a work by:
 - **2027-01-02:** Q14 part: a **strategy skill** to recover others from Stiffness or Dissociation (modern PCCC /
   iCOVER, a medieval name); untrained yelling, shaking or comforting: low chance to recover, very high chance to
   make it worse; the six steps are **separate actions** (`examine`, `promise`, …), used by other works too (owner).
+
+- **2027-01-02:** Q14 part: **Steadying the Shaken** creates a plan for the steps (pause and resume, slip into
+  habit); new actions `examine`, `hold`, `promise`, `yell`, `shake`; questions as talk options (owner).
 
 ## 8. Changes made to the plan documents
 *(None yet: this report is a Draft.)*

@@ -468,8 +468,11 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [x] **Solved** (2027-01-02) Q14 part: a **strategy skill** (modern PCCC / iCOVER) to recover others from
     Stiffness or Dissociation; untrained yelling, shaking, comforting: low chance to recover, very high chance of
     worse; the steps are **separate actions** (`examine`, `promise`…) used by other works too (owner)
-  - [ ] Q14 the strategy skill's details: name (Steadying the Shaken?), six steps, numbers (10% / 60%), success
-    numbers, the new actions list, Rest Behind the Line (proposals)
+  - [x] **Solved** (2027-01-02) Q14 part: name **Steadying the Shaken**; it **creates a plan** for the steps (pause
+    and resume, slip into habit); new actions `examine`, `hold`, `promise`, `yell`, `shake`; questions as talk
+    options (owner)
+  - [ ] Q14 the skill's numbers (untrained 10% recover / 60% worse; success 30% + exp × 0.6, ×1.2 trust or rank,
+    ×0.8 under fire) and Rest Behind the Line (proposals)
   - [ ] Q14 **next:** the two intents *find comfort* and *understand what happened* (owner's idea: "what happened
     to me?"), proposals saved in A20 Q14: use them?
   - [ ] Q14 the details (proposals): window 7 / 30 days; ×2
