@@ -1,6 +1,6 @@
 # To-do: questions not decided yet
 
-The owner's list of open questions from the analysis reports. Updated: **2027-01-02**.
+The owner's list of open questions from the analysis reports. Updated: **2027-01-03**.
 
 - `[ ]` = still open. `[x] **Solved**` = decided (with the date and the answer).
 - When a question is decided, it is marked here **and** recorded in its report.
@@ -315,6 +315,15 @@ Each idea will get its own analysis report (Draft) when the owner asks.
   - [ ] Q4 Dissociation's chance: 15%?
   - [ ] Q5 who knows Steadying the Shaken in Chapter 1 (a few; opened by Fighting or Healing, or taught)
   - [ ] Q6 the fighting questions below (A22 §4.6)
+- [x] **Solved** (2027-01-03): report opened: [A23 — 2.5D or a 3D engine](analysis/A23-2-5d-or-3d.md) (Draft): the
+  owner wants fighters to **show** parry, dodge and combat positioning. Proposal: **B**, a 3D engine with a fixed,
+  angled camera; rules decide, animation shows; a performance test (400 animated soldiers) first.
+  - [ ] A23 Q1 which option: A 2.5D sprites, B 3D fixed camera, C 3D free camera?
+  - [ ] A23 Q2 the camera: zoom only, or can the player turn it?
+  - [ ] A23 Q3 art style: stylized low-poly or more realistic?
+  - [ ] A23 Q4 the player's fights: commands and stances by the rules, or timing on top?
+  - [ ] A23 Q5 the performance test before the art?
+  - [ ] A23 Q6 the D6 battle prototype: pure 2D, or simple 3D?
 - **Already decided** ([WARFARE.md §1](WARFARE.md)):
   - battles run in real time, on the same map;
   - a 2D prototype, 2.5D in the final game;
